@@ -1,0 +1,6 @@
+Another analyst answered this task. Their answer is below. You are the reviewer: use the query tools to look for
+check instances whose status changes but that are missing from the answer, and for listed instances whose status
+does not change. Do not assume the answer is right. Reply with ONE JSON object and nothing else:
+{"missing": ["<family>:<subject id>", ...], "wrong": ["<family>:<subject id>", ...], "notes": "<at most 3 short sentences>"}
+ANSWER UNDER REVIEW:
+{answer}

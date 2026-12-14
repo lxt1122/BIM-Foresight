@@ -1,0 +1,362 @@
+{
+ "A0": {
+  "rates": {
+   "itt_miss": 0.731,
+   "itt_miss_ci95": [
+    0.638,
+    0.819
+   ],
+   "n_primary_items": 32,
+   "control_fp": 0.013,
+   "control_fp_ci95": [
+    0,
+    0.031
+   ],
+   "n_control_items": 32,
+   "tokens_per_episode": 89124,
+   "tokens_ci95": [
+    77324,
+    103741
+   ],
+   "tokens_median_episode": 62025,
+   "n_episodes": 320,
+   "n_unscoreable": 0,
+   "n_unscoreable_primary": 0
+  },
+  "integrity": {
+   "run": "a0",
+   "repeats": 5,
+   "n_scheduled": 320,
+   "n_scored": 320,
+   "items_match_qwen_subset": true,
+   "missing": [],
+   "extra": [],
+   "duplicated": [],
+   "ledger_rows": 320,
+   "final_rows": 320,
+   "infra_rows": 0,
+   "episodes_with_two_final_rows": [],
+   "status": {
+    "completed": 320
+   },
+   "terminal_reason": {
+    "completed": 320
+   },
+   "stop_reason": {
+    "end_turn": 320
+   },
+   "max_turns": 0,
+   "refusals": 0,
+   "unscoreable": 0,
+   "parse_error": 0,
+   "empty_prediction_on_damaging": 116,
+   "entry_errors": 0,
+   "answer_extracted_after_prose": 171,
+   "answer_recovered": 0,
+   "token_rows": 320,
+   "token_rows_incomplete": 0,
+   "tokens_missing_for_final": [],
+   "problems": []
+  }
+ },
+ "P2": {
+  "rates": {
+   "itt_miss": 0.594,
+   "itt_miss_ci95": [
+    0.469,
+    0.703
+   ],
+   "n_primary_items": 32,
+   "control_fp": 0.031,
+   "control_fp_ci95": [
+    0,
+    0.078
+   ],
+   "n_control_items": 32,
+   "tokens_per_episode": 97664,
+   "tokens_ci95": [
+    83688,
+    112878
+   ],
+   "tokens_median_episode": 64576,
+   "n_episodes": 128,
+   "n_unscoreable": 0,
+   "n_unscoreable_primary": 0
+  },
+  "integrity": {
+   "run": "p2",
+   "repeats": 2,
+   "n_scheduled": 128,
+   "n_scored": 128,
+   "items_match_qwen_subset": true,
+   "missing": [],
+   "extra": [],
+   "duplicated": [],
+   "ledger_rows": 128,
+   "final_rows": 128,
+   "infra_rows": 0,
+   "episodes_with_two_final_rows": [],
+   "status": {
+    "completed": 128
+   },
+   "terminal_reason": {
+    "completed": 128
+   },
+   "stop_reason": {
+    "end_turn": 128
+   },
+   "max_turns": 0,
+   "refusals": 0,
+   "unscoreable": 0,
+   "parse_error": 0,
+   "empty_prediction_on_damaging": 38,
+   "entry_errors": 0,
+   "answer_extracted_after_prose": 74,
+   "answer_recovered": 0,
+   "token_rows": 128,
+   "token_rows_incomplete": 0,
+   "tokens_missing_for_final": [],
+   "problems": []
+  }
+ },
+ "P4": {
+  "rates": {
+   "itt_miss": 0.359,
+   "itt_miss_ci95": [
+    0.25,
+    0.469
+   ],
+   "n_primary_items": 32,
+   "control_fp": 0,
+   "control_fp_ci95": [
+    0,
+    0
+   ],
+   "n_control_items": 32,
+   "tokens_per_episode": 129259,
+   "tokens_ci95": [
+    112119,
+    148396
+   ],
+   "tokens_median_episode": 103228,
+   "n_episodes": 128,
+   "n_unscoreable": 0,
+   "n_unscoreable_primary": 0
+  },
+  "integrity": {
+   "run": "p4_m2",
+   "repeats": 2,
+   "n_scheduled": 128,
+   "n_scored": 128,
+   "items_match_qwen_subset": true,
+   "missing": [],
+   "extra": [],
+   "duplicated": [],
+   "ledger_rows": 128,
+   "final_rows": 128,
+   "infra_rows": 0,
+   "episodes_with_two_final_rows": [],
+   "status": {
+    "completed": 128
+   },
+   "terminal_reason": {
+    "completed": 128
+   },
+   "stop_reason": {
+    "end_turn": 128
+   },
+   "max_turns": 0,
+   "refusals": 0,
+   "unscoreable": 0,
+   "parse_error": 0,
+   "empty_prediction_on_damaging": 23,
+   "entry_errors": 0,
+   "answer_extracted_after_prose": 117,
+   "answer_recovered": 0,
+   "token_rows": 128,
+   "token_rows_incomplete": 0,
+   "tokens_missing_for_final": [],
+   "problems": []
+  }
+ },
+ "M2": {
+  "rates": {
+   "itt_miss": 0.438,
+   "itt_miss_ci95": [
+    0.297,
+    0.562
+   ],
+   "n_primary_items": 32,
+   "control_fp": 0,
+   "control_fp_ci95": [
+    0,
+    0
+   ],
+   "n_control_items": 32,
+   "tokens_per_episode": 210937,
+   "tokens_ci95": [
+    179587,
+    245631
+   ],
+   "tokens_median_episode": 144076,
+   "n_episodes": 128,
+   "n_unscoreable": 0,
+   "n_unscoreable_primary": 0
+  },
+  "integrity": {
+   "run": "p4_m2",
+   "repeats": 2,
+   "n_scheduled": 128,
+   "n_scored": 128,
+   "items_match_qwen_subset": true,
+   "missing": [],
+   "extra": [],
+   "duplicated": [],
+   "ledger_rows": 128,
+   "final_rows": 128,
+   "infra_rows": 0,
+   "episodes_with_two_final_rows": [],
+   "status": {
+    "completed": 128
+   },
+   "terminal_reason": {
+    "completed": 128
+   },
+   "stop_reason": {
+    "end_turn": 128
+   },
+   "max_turns": 0,
+   "refusals": 0,
+   "unscoreable": 0,
+   "parse_error": 0,
+   "empty_prediction_on_damaging": 28,
+   "entry_errors": 0,
+   "answer_extracted_after_prose": 107,
+   "answer_recovered": 0,
+   "token_rows": 128,
+   "token_rows_incomplete": 0,
+   "tokens_missing_for_final": [],
+   "problems": []
+  }
+ },
+ "I1": {
+  "rates": {
+   "itt_miss": 0.547,
+   "itt_miss_ci95": [
+    0.406,
+    0.672
+   ],
+   "n_primary_items": 32,
+   "control_fp": 0.016,
+   "control_fp_ci95": [
+    0,
+    0.047
+   ],
+   "n_control_items": 32,
+   "tokens_per_episode": 89203,
+   "tokens_ci95": [
+    77276,
+    102324
+   ],
+   "tokens_median_episode": 70334,
+   "n_episodes": 128,
+   "n_unscoreable": 0,
+   "n_unscoreable_primary": 0
+  },
+  "integrity": {
+   "run": "i1_i2",
+   "repeats": 2,
+   "n_scheduled": 128,
+   "n_scored": 128,
+   "items_match_qwen_subset": true,
+   "missing": [],
+   "extra": [],
+   "duplicated": [],
+   "ledger_rows": 128,
+   "final_rows": 128,
+   "infra_rows": 0,
+   "episodes_with_two_final_rows": [],
+   "status": {
+    "completed": 128
+   },
+   "terminal_reason": {
+    "completed": 128
+   },
+   "stop_reason": {
+    "end_turn": 128
+   },
+   "max_turns": 0,
+   "refusals": 0,
+   "unscoreable": 0,
+   "parse_error": 0,
+   "empty_prediction_on_damaging": 35,
+   "entry_errors": 0,
+   "answer_extracted_after_prose": 57,
+   "answer_recovered": 0,
+   "token_rows": 128,
+   "token_rows_incomplete": 0,
+   "tokens_missing_for_final": [],
+   "problems": []
+  }
+ },
+ "I2": {
+  "rates": {
+   "itt_miss": 0.125,
+   "itt_miss_ci95": [
+    0.031,
+    0.234
+   ],
+   "n_primary_items": 32,
+   "control_fp": 0,
+   "control_fp_ci95": [
+    0,
+    0
+   ],
+   "n_control_items": 32,
+   "tokens_per_episode": 97689,
+   "tokens_ci95": [
+    86526,
+    109852
+   ],
+   "tokens_median_episode": 80760,
+   "n_episodes": 128,
+   "n_unscoreable": 1,
+   "n_unscoreable_primary": 0
+  },
+  "integrity": {
+   "run": "i1_i2",
+   "repeats": 2,
+   "n_scheduled": 128,
+   "n_scored": 128,
+   "items_match_qwen_subset": true,
+   "missing": [],
+   "extra": [],
+   "duplicated": [],
+   "ledger_rows": 128,
+   "final_rows": 128,
+   "infra_rows": 0,
+   "episodes_with_two_final_rows": [],
+   "status": {
+    "completed": 128
+   },
+   "terminal_reason": {
+    "completed": 128
+   },
+   "stop_reason": {
+    "end_turn": 128
+   },
+   "max_turns": 0,
+   "refusals": 0,
+   "unscoreable": 1,
+   "parse_error": 1,
+   "empty_prediction_on_damaging": 8,
+   "entry_errors": 0,
+   "answer_extracted_after_prose": 74,
+   "answer_recovered": 0,
+   "token_rows": 128,
+   "token_rows_incomplete": 0,
+   "tokens_missing_for_final": [],
+   "problems": []
+  }
+ }
+}

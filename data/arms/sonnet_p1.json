@@ -1,0 +1,15 @@
+[
+ {
+  "arm": "P1",
+  "repeats": 2,
+  "note": "explicit chain of thought (prompts/P1_suffix.txt + P1_system.txt)",
+  "user_suffix": "\n\nREASONING FORMAT (this replaces \"reply with ONE JSON object and nothing else\" above):\nwhen you have finished querying, first think step by step and write out your reasoning.\nThen end your reply with the ONE JSON object in the OUTPUT format above.\nOnly the last JSON object in your reply is scored.",
+  "system_suffix": "\n\nFor this task variant the reply format is different: before the final JSON object, write out your reasoning\nstep by step in plain text. The reply must still end with the one JSON object; only that final object is scored."
+ },
+ {
+  "arm": "P2",
+  "repeats": 2,
+  "note": "generic impact checklist + no-assume (prompts/P2_suffix.txt)",
+  "user_suffix": "\n\nIMPACT CHECKLIST (work through it before you answer):\n1. List the elements the edit changes directly.\n2. For each changed element, use the query tools to find every element and space whose\n   geometry or derived values depend on it; repeat for those until nothing new is added.\n3. For each rule R1-R7, check every instance whose inputs appear in that list.\n4. Do not assume that a check instance is unaffected: decide each one from values you\n   obtained with the tools, recomputed with the post-edit values.\nThen reply in the OUTPUT format above."
+ }
+]

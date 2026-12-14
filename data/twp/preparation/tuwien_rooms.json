@@ -1,0 +1,4625 @@
+{
+ "model": "TU Wien escape-route test model (prepared)",
+ "prepared_sha256": "ac3ba702ced52f789c1aa4115e91a82c8a0dd27af774cdc68810c68c477bb1d4",
+ "building_frame": {
+  "rotation_deg": 39.9,
+  "note": "polygon_building_frame = world polygon rotated by -rotation_deg about the world origin (walls then run along x and y)"
+ },
+ "counts": {
+  "excluded": 51,
+  "room": 46,
+  "corridor": 9,
+  "stair": 5
+ },
+ "excluded_reasons": {
+  "lift shaft, not a room": 6,
+  "parking garage": 1,
+  "garage ramp": 1,
+  "parking stall": 8,
+  "service shaft, not a room": 19,
+  "outdoor terrace": 6,
+  "outdoor balcony": 4,
+  "check 1 fails on the prepared model": 6
+ },
+ "spaces": [
+  {
+   "guid": "08nxhG0219q9PDrWKNJjom",
+   "number": null,
+   "name": "Schacht",
+   "storey": "DA",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.174,
+   "area_qto": 0.1742830363,
+   "area_rederived": 0.437,
+   "err_vs_footprint": 1.51
+  },
+  {
+   "guid": "0PIIYgdCL2eAWCUK02zmz9",
+   "number": null,
+   "name": "Schacht",
+   "storey": "DA",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.27,
+   "area_qto": 0.269809024974,
+   "area_rederived": 0.689,
+   "err_vs_footprint": 1.5547
+  },
+  {
+   "guid": "1xFhgXylX3vg9kzGu1wdRl",
+   "number": "A_1_E2_A01_001",
+   "name": "Gang",
+   "storey": "DG1",
+   "cls": "corridor",
+   "reason": "",
+   "area_footprint": 7.562,
+   "area_qto": 7.56248358906,
+   "area_rederived": 7.562,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "0khZEyN6f8heJWwZ0GrdK4",
+   "number": null,
+   "name": "Gang",
+   "storey": "DG1",
+   "cls": "corridor",
+   "reason": "",
+   "area_footprint": 3.231,
+   "area_qto": 3.23075024952,
+   "area_rederived": 3.231,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "25FuxebzD2wvqk5YMG18vX",
+   "number": null,
+   "name": "Aufzug",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "lift shaft, not a room",
+   "area_footprint": 2.634,
+   "area_qto": 2.63383125408,
+   "area_rederived": 2.625,
+   "err_vs_footprint": -0.0033
+  },
+  {
+   "guid": "2rXqbtL4rFBuIQ8Y1N3U_I",
+   "number": null,
+   "name": "Balkon",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "outdoor balcony",
+   "area_footprint": 10.25,
+   "area_qto": 7.05396634692,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "3LsJ8fXGnEUe3GE2xNrT3R",
+   "number": null,
+   "name": "Balkon",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "outdoor balcony",
+   "area_footprint": 33.647,
+   "area_qto": 28.8045079707,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "2OoHxo5Xj4KBvLKDrH6$dU",
+   "number": null,
+   "name": "Schacht 1",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.427,
+   "area_qto": 0.42724894211,
+   "area_rederived": 0.427,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "3B1ocW8VzFuBA2pEoy9KYz",
+   "number": null,
+   "name": "Schacht 2",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.223,
+   "area_qto": 0.222581318651,
+   "area_rederived": 0.223,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "24cOrkkq904BvzI6P6o9k5",
+   "number": null,
+   "name": "Schacht 3",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.431,
+   "area_qto": 0.430623493446,
+   "area_rederived": 0.246,
+   "err_vs_footprint": -0.4278
+  },
+  {
+   "guid": "0X3M59eS18Bgmaa0EDtePb",
+   "number": null,
+   "name": "Schacht 4",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.474,
+   "area_qto": 0.474273178614,
+   "area_rederived": 0.474,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3V8_2gxL17RvJaTKEzPxgJ",
+   "number": null,
+   "name": "Schacht 5",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.283,
+   "area_qto": 0.282847872269,
+   "area_rederived": 0.283,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "296QwBr4X949BqauNAZK11",
+   "number": null,
+   "name": "Wohnküche",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "check 1 fails on the prepared model: no closed face around the seed (room open to the exterior / missing boundary)",
+   "area_footprint": 32.717,
+   "area_qto": 32.7168527584,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "3iCBIg2y94geNw5dgD_Yh6",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "check 1 fails on the prepared model: no closed face around the seed (room open to the exterior / missing boundary)",
+   "area_footprint": 13.05,
+   "area_qto": 15.4876524116,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "05EQt9n318cenZnuAXclI3",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "DG1",
+   "cls": "excluded",
+   "reason": "check 1 fails on the prepared model: no closed face around the seed (room open to the exterior / missing boundary)",
+   "area_footprint": 11.651,
+   "area_qto": 14.5779188249,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "01TRCmBNX52e8lxTLy5tq_",
+   "number": null,
+   "name": "Bad",
+   "storey": "DG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 6.194,
+   "area_qto": 6.19423005208,
+   "area_rederived": 6.194,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3oaQDUQar4d9ubpQxLywwo",
+   "number": null,
+   "name": "Bad",
+   "storey": "DG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 5.011,
+   "area_qto": 5.01068150745,
+   "area_rederived": 5.011,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2vz1tjmXv4CPhxpgEdekDm",
+   "number": null,
+   "name": "Bad",
+   "storey": "DG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 5.608,
+   "area_qto": 5.60849811508,
+   "area_rederived": 5.609,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "2ochS5m1D4wwEnNoYjBxAt",
+   "number": null,
+   "name": "HW",
+   "storey": "DG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 2.965,
+   "area_qto": 2.96500224469,
+   "area_rederived": 2.965,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "0m7cNpm_550Ql$EJi5Pmf4",
+   "number": null,
+   "name": "HW",
+   "storey": "DG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 2.761,
+   "area_qto": 2.76122005413,
+   "area_rederived": 2.761,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3KlwidggL4cvD9MNVZ8q0B",
+   "number": null,
+   "name": "Vorr.",
+   "storey": "DG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 10.667,
+   "area_qto": 10.6665092116,
+   "area_rederived": 10.667,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "3MCfTULCLDEhFPqWN_Fkp$",
+   "number": null,
+   "name": "Vorr.",
+   "storey": "DG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 8.427,
+   "area_qto": 8.42722151497,
+   "area_rederived": 8.465,
+   "err_vs_footprint": 0.0045
+  },
+  {
+   "guid": "1a1utn_R9AbwZkEYJvDfSO",
+   "number": null,
+   "name": "WC",
+   "storey": "DG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 1.827,
+   "area_qto": 1.82724035081,
+   "area_rederived": 1.827,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "12wAJSCVD7ER7s0hVPAfnz",
+   "number": null,
+   "name": "Wohnküche",
+   "storey": "DG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 34.714,
+   "area_qto": 34.7136714789,
+   "area_rederived": 34.714,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2XCu2s_hfAMgQrv1sfHNc4",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "DG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 15.651,
+   "area_qto": 15.650766306,
+   "area_rederived": 15.651,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1jPkcu9BX0XQPJUsfg96K5",
+   "number": "A_1_E2_A01_003",
+   "name": "Treppenlauf",
+   "storey": "DG1",
+   "cls": "stair",
+   "reason": "stair flight: circulation, route exit",
+   "area_footprint": 8.832,
+   "area_qto": 8.83240409003,
+   "area_rederived": 8.832,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "0x18s_7f985hp8DCVNPiDP",
+   "number": "A_1_E3_A01_001",
+   "name": "Gang",
+   "storey": "DG2",
+   "cls": "corridor",
+   "reason": "",
+   "area_footprint": 5.689,
+   "area_qto": 5.68897774871,
+   "area_rederived": 5.689,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+   "number": null,
+   "name": "Gang",
+   "storey": "DG2",
+   "cls": "corridor",
+   "reason": "",
+   "area_footprint": 12.053,
+   "area_qto": 12.0528315991,
+   "area_rederived": 12.052,
+   "err_vs_footprint": -0.0001
+  },
+  {
+   "guid": "0oryJKQwr2YwDJPM$Un2f3",
+   "number": null,
+   "name": "Aufzug",
+   "storey": "DG2",
+   "cls": "excluded",
+   "reason": "lift shaft, not a room",
+   "area_footprint": 2.634,
+   "area_qto": 2.63383125408,
+   "area_rederived": 2.626,
+   "err_vs_footprint": -0.003
+  },
+  {
+   "guid": "3d4LthDOn2nP28WhPcTEK7",
+   "number": null,
+   "name": "Bad",
+   "storey": "DG2",
+   "cls": "excluded",
+   "reason": "check 1 fails on the prepared model: no closed face around the seed (room open to the exterior / missing boundary)",
+   "area_footprint": 10.156,
+   "area_qto": 14.1449870786,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "0RylawvdD08g1dPNppLJ2h",
+   "number": null,
+   "name": "HW",
+   "storey": "DG2",
+   "cls": "excluded",
+   "reason": "check 1 fails on the prepared model: smaller: an extra element cuts the space or the space footprint overlaps walls (re-derived 6.17 m2 vs footprint 6.51 m2)",
+   "area_footprint": 6.507,
+   "area_qto": 6.5068809437,
+   "area_rederived": 6.174,
+   "err_vs_footprint": -0.0511
+  },
+  {
+   "guid": "0qougnI9r5wvxLbNqGxfrz",
+   "number": null,
+   "name": "Schacht",
+   "storey": "DG2",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.818,
+   "area_qto": 1.02715700055,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "37JkjdDzX3AAi5YwxRK$dC",
+   "number": null,
+   "name": "Schacht",
+   "storey": "DG2",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.174,
+   "area_qto": 0.1742830363,
+   "area_rederived": 0.174,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2tz1NpDRP6rPsdfiT6XjoL",
+   "number": null,
+   "name": "Terrasse",
+   "storey": "DG2",
+   "cls": "excluded",
+   "reason": "outdoor terrace",
+   "area_footprint": 8.397,
+   "area_qto": 4.84106487206,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "34vSCPI4T5zRhpEuzSGKS1",
+   "number": null,
+   "name": "Terrasse",
+   "storey": "DG2",
+   "cls": "excluded",
+   "reason": "outdoor terrace",
+   "area_footprint": 24.191,
+   "area_qto": 18.6551515903,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "0AQIJ$EuDBOQBkBG6LzxHI",
+   "number": null,
+   "name": "Terrasse",
+   "storey": "DG2",
+   "cls": "excluded",
+   "reason": "outdoor terrace",
+   "area_footprint": 9.844,
+   "area_qto": 5.38649074497,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "2mCIUTQaf90A7q$Ll6Ud14",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "DG2",
+   "cls": "excluded",
+   "reason": "check 1 fails on the prepared model: no closed face around the seed (room open to the exterior / missing boundary)",
+   "area_footprint": 13.309,
+   "area_qto": 17.1957842389,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "29jDs_nhX2yeGZuzPeddQk",
+   "number": null,
+   "name": "WC",
+   "storey": "DG2",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 1.891,
+   "area_qto": 1.8906746811,
+   "area_rederived": 1.891,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "3HXPWWm399QxgykeoqSQTp",
+   "number": null,
+   "name": "Wohnküche",
+   "storey": "DG2",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 42.055,
+   "area_qto": 42.0554749765,
+   "area_rederived": 42.187,
+   "err_vs_footprint": 0.0031
+  },
+  {
+   "guid": "3ckEsz8DnBOuVUUaYnCHYG",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "DG2",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 19.205,
+   "area_qto": 19.2049315658,
+   "area_rederived": 19.205,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1K9gIF5mT9SOCTO4eAKd6q",
+   "number": "A_1_E3_A01_003",
+   "name": "Treppenlauf",
+   "storey": "DG2",
+   "cls": "stair",
+   "reason": "stair flight: circulation, route exit",
+   "area_footprint": 10.397,
+   "area_qto": 10.3974548367,
+   "area_rederived": 8.81,
+   "err_vs_footprint": -0.1527
+  },
+  {
+   "guid": "1mDF3PHFz6GAcCed3ct7FI",
+   "number": "A_1_E0_A01_001",
+   "name": "Gang",
+   "storey": "EG",
+   "cls": "corridor",
+   "reason": "",
+   "area_footprint": 7.903,
+   "area_qto": 7.90333601684,
+   "area_rederived": 7.903,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3Pz7ETaoTA9QoCEAdZya3D",
+   "number": null,
+   "name": "Gang",
+   "storey": "EG",
+   "cls": "corridor",
+   "reason": "",
+   "area_footprint": 3.231,
+   "area_qto": 3.23075024952,
+   "area_rederived": 3.231,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "0mUYZag0LEFOQ6qPd3CZ2M",
+   "number": null,
+   "name": "Aufzug",
+   "storey": "EG",
+   "cls": "excluded",
+   "reason": "lift shaft, not a room",
+   "area_footprint": 2.634,
+   "area_qto": 2.63383125408,
+   "area_rederived": 2.634,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1zuVDDKTjEwRr2qrv1_7qD",
+   "number": null,
+   "name": "Schacht 1",
+   "storey": "EG",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.428,
+   "area_qto": 0.428025419031,
+   "area_rederived": 0.428,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1nJS1sulX2HwfIxMArbqa0",
+   "number": null,
+   "name": "Schacht 2",
+   "storey": "EG",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.223,
+   "area_qto": 0.222581318651,
+   "area_rederived": 0.223,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "2AnO1xTNDE2vnvtoWSwuPa",
+   "number": null,
+   "name": "Schacht 3",
+   "storey": "EG",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.432,
+   "area_qto": 0.431564182659,
+   "area_rederived": 0.247,
+   "err_vs_footprint": -0.4274
+  },
+  {
+   "guid": "2AJm0oJGn7vQrnI1U0sgpi",
+   "number": null,
+   "name": "Schacht 4",
+   "storey": "EG",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.474,
+   "area_qto": 0.474273178614,
+   "area_rederived": 0.474,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1zbj5Qh2TFUPLM$9UoXaXQ",
+   "number": null,
+   "name": "Schacht 5",
+   "storey": "EG",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.283,
+   "area_qto": 0.282847872269,
+   "area_rederived": 0.283,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "0HuOPqQf1CJBw0Ee4ayDlp",
+   "number": null,
+   "name": "Terrasse",
+   "storey": "EG",
+   "cls": "excluded",
+   "reason": "outdoor terrace",
+   "area_footprint": 52.676,
+   "area_qto": 52.6759556401,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "2pkWnmEu9FxQCNSNmrDsNp",
+   "number": null,
+   "name": "Terrasse",
+   "storey": "EG",
+   "cls": "excluded",
+   "reason": "outdoor terrace",
+   "area_footprint": 36.355,
+   "area_qto": 36.354721275,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "0m9DK39FX6UOJXOFae3JrX",
+   "number": null,
+   "name": "Terrasse",
+   "storey": "EG",
+   "cls": "excluded",
+   "reason": "outdoor terrace",
+   "area_footprint": 7.999,
+   "area_qto": 7.9986544348,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "1bs1TN8m903QZZdjTP3csa",
+   "number": null,
+   "name": "Bad",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 6.193,
+   "area_qto": 6.19330912702,
+   "area_rederived": 6.193,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2M2xoBssb99wj_h46suHMz",
+   "number": null,
+   "name": "Bad",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 5.011,
+   "area_qto": 5.01068148533,
+   "area_rederived": 5.011,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "0K2y9h$GvAkO_5flBr25I3",
+   "number": null,
+   "name": "Bad",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 5.608,
+   "area_qto": 5.60849811512,
+   "area_rederived": 5.609,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "0_p7ACXuP1VxneiKtcqubA",
+   "number": null,
+   "name": "HW",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 2.969,
+   "area_qto": 2.96895190237,
+   "area_rederived": 2.969,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3QrPUMPbP5yuvU5eYSMWaw",
+   "number": null,
+   "name": "HW",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 2.761,
+   "area_qto": 2.76122005413,
+   "area_rederived": 2.761,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2KDJ1MRFfDoBODqhNDWzet",
+   "number": null,
+   "name": "Müll",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 4.951,
+   "area_qto": 4.95080629823,
+   "area_rederived": 4.951,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1hRh9rUCbDPwLG0KJ2MIvL",
+   "number": null,
+   "name": "Vorr.",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 10.661,
+   "area_qto": 10.6606009934,
+   "area_rederived": 10.661,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "06pIPYtxH80RQ3nZ7QQyNf",
+   "number": null,
+   "name": "Vorr.",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 8.429,
+   "area_qto": 8.42929724653,
+   "area_rederived": 8.429,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "19edvl6lL8hBzWjPW3$aJl",
+   "number": null,
+   "name": "WC",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 1.827,
+   "area_qto": 1.82724035081,
+   "area_rederived": 1.827,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3jZsk5m7j9iQ00vVSop8cy",
+   "number": null,
+   "name": "Wohnküche",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 34.128,
+   "area_qto": 34.1284222844,
+   "area_rederived": 34.128,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3qjIbsfa14Hev3h2cHc10D",
+   "number": null,
+   "name": "Wohnküche",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 34.345,
+   "area_qto": 34.3451719443,
+   "area_rederived": 34.345,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1dfN1r3P9AehOnJ4GptxAp",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 13.465,
+   "area_qto": 13.4652545279,
+   "area_rederived": 13.465,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2_n6AntvPA29XJFV$V9WMI",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 13.487,
+   "area_qto": 13.4868929955,
+   "area_rederived": 13.487,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "0lyf6J9eDDahUwhHtE_sg4",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 15.651,
+   "area_qto": 15.6507663062,
+   "area_rederived": 15.651,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2u0my2cevDvPcB4tbPOPmq",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "EG",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 14.578,
+   "area_qto": 14.5779188249,
+   "area_rederived": 14.578,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3VVhjt2bv0HegICitEWrP8",
+   "number": "A_1_E0_A01_003",
+   "name": "Treppenlauf",
+   "storey": "EG",
+   "cls": "stair",
+   "reason": "stair flight: circulation, route exit",
+   "area_footprint": 8.488,
+   "area_qto": 8.48762347264,
+   "area_rederived": 8.488,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "0Md_qk5wn4RRzuOEPx8h$j",
+   "number": "A_1_E1_A01_001",
+   "name": "Gang",
+   "storey": "OG1",
+   "cls": "corridor",
+   "reason": "",
+   "area_footprint": 7.559,
+   "area_qto": 7.55855548778,
+   "area_rederived": 7.559,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3mnSox3bP7qBDaxAigrzkz",
+   "number": null,
+   "name": "Gang",
+   "storey": "OG1",
+   "cls": "corridor",
+   "reason": "",
+   "area_footprint": 3.231,
+   "area_qto": 3.23075024952,
+   "area_rederived": 3.231,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "21yBcpaB90Gh_S0sKIsAIw",
+   "number": null,
+   "name": "Aufzug",
+   "storey": "OG1",
+   "cls": "excluded",
+   "reason": "lift shaft, not a room",
+   "area_footprint": 2.634,
+   "area_qto": 2.63383125408,
+   "area_rederived": 2.634,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "3icrQzZ9TE9PQ1539Wsriu",
+   "number": null,
+   "name": "Balkon",
+   "storey": "OG1",
+   "cls": "excluded",
+   "reason": "outdoor balcony",
+   "area_footprint": 10.222,
+   "area_qto": 7.21409630913,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "23tX$bRfj7YR5tuqWMin34",
+   "number": null,
+   "name": "Balkon",
+   "storey": "OG1",
+   "cls": "excluded",
+   "reason": "outdoor balcony",
+   "area_footprint": 20.866,
+   "area_qto": 16.0176357993,
+   "area_rederived": null,
+   "err_vs_footprint": null
+  },
+  {
+   "guid": "05VBFDMEn51wyKdahHPuaf",
+   "number": null,
+   "name": "Schacht 1",
+   "storey": "OG1",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.428,
+   "area_qto": 0.428025419031,
+   "area_rederived": 0.428,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "20COKQ9q52BA$FZNSjgx54",
+   "number": null,
+   "name": "Schacht 2",
+   "storey": "OG1",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.223,
+   "area_qto": 0.222581318651,
+   "area_rederived": 0.223,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "1xyyxBgeb9z8E49tNQabvp",
+   "number": null,
+   "name": "Schacht 3",
+   "storey": "OG1",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.432,
+   "area_qto": 0.431637258279,
+   "area_rederived": 0.247,
+   "err_vs_footprint": -0.4274
+  },
+  {
+   "guid": "0f1usyOPv4MPrMoGGRGf4E",
+   "number": null,
+   "name": "Schacht 4",
+   "storey": "OG1",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.474,
+   "area_qto": 0.474273178614,
+   "area_rederived": 0.474,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1zsMPJiEDDruyoM5ptAPv0",
+   "number": null,
+   "name": "Schacht 5",
+   "storey": "OG1",
+   "cls": "excluded",
+   "reason": "service shaft, not a room",
+   "area_footprint": 0.283,
+   "area_qto": 0.282847872269,
+   "area_rederived": 0.283,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "1LFLBHb1b2R9SyenDUrwjX",
+   "number": null,
+   "name": "Bad",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 6.224,
+   "area_qto": 6.22358913065,
+   "area_rederived": 6.224,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1m98yhs2X4mQSn$PNRBnqx",
+   "number": null,
+   "name": "Bad",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 7.127,
+   "area_qto": 7.12705532491,
+   "area_rederived": 7.127,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2sFHBf0C93mO9_16V$BtG$",
+   "number": null,
+   "name": "Bad",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 7.331,
+   "area_qto": 7.33076708331,
+   "area_rederived": 7.331,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "3wjjRFJMrAowmm2msLcMjy",
+   "number": null,
+   "name": "HW",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 2.969,
+   "area_qto": 2.96895190237,
+   "area_rederived": 2.969,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "0nUsYnUirCfuADQRrU9jNl",
+   "number": null,
+   "name": "HW",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 2.761,
+   "area_qto": 2.76122005413,
+   "area_rederived": 2.761,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2mh9z6Bd99egUGPaY3IDQ5",
+   "number": null,
+   "name": "Vorr.",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 10.66,
+   "area_qto": 10.6598345335,
+   "area_rederived": 10.66,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "3_Nw$RjYLAI8EdErBS$Saj",
+   "number": null,
+   "name": "Vorr.",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 8.429,
+   "area_qto": 8.42929724653,
+   "area_rederived": 8.429,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "0iiG7mvLDCpuTwVtElcNBi",
+   "number": null,
+   "name": "WC",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 1.827,
+   "area_qto": 1.82724035081,
+   "area_rederived": 1.827,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "0T_j7vaDLC_OW5Kx5zR93U",
+   "number": null,
+   "name": "Wohnküche",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 34.128,
+   "area_qto": 34.1284222844,
+   "area_rederived": 34.128,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "2AxXfbQI17fh5cLNajE0Pq",
+   "number": null,
+   "name": "Wohnküche",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 42.179,
+   "area_qto": 42.1785607995,
+   "area_rederived": 42.179,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "05KnGV$z54U9o$H5vgueGO",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 13.465,
+   "area_qto": 13.4652545279,
+   "area_rederived": 13.465,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2cLbZ_Io54FQOlBSo2fzIJ",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 13.487,
+   "area_qto": 13.4868929955,
+   "area_rederived": 13.487,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3rFnAI2hT1y8lDFW1BFK95",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 20.008,
+   "area_qto": 20.0077844563,
+   "area_rederived": 20.008,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1Mt10mW$r50xXAlVv3oUHS",
+   "number": null,
+   "name": "Zimmer",
+   "storey": "OG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 18.5,
+   "area_qto": 18.5004775787,
+   "area_rederived": 18.5,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2ZWRO$Ynz9nhCjzXKTKOHA",
+   "number": "A_1_E1_A01_003",
+   "name": "Treppenlauf",
+   "storey": "OG1",
+   "cls": "stair",
+   "reason": "stair flight: circulation, route exit",
+   "area_footprint": 8.832,
+   "area_qto": 8.83240409003,
+   "area_rederived": 8.832,
+   "err_vs_footprint": 0.0
+  },
+  {
+   "guid": "3gUAiLbvj8s8ApRsdcC4lh",
+   "number": "A_1_U1_A01_011",
+   "name": "Gang",
+   "storey": "UG1",
+   "cls": "corridor",
+   "reason": "",
+   "area_footprint": 8.236,
+   "area_qto": 8.2362896991,
+   "area_rederived": 8.236,
+   "err_vs_footprint": -0.0001
+  },
+  {
+   "guid": "3ZH5jX_AH4OOah3MOEJwNm",
+   "number": null,
+   "name": "Aufzug",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "lift shaft, not a room",
+   "area_footprint": 2.641,
+   "area_qto": 2.64111189349,
+   "area_rederived": 2.641,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1m4c$phjbFWho7o9ffAUrB",
+   "number": "A_1_U1_A01_010",
+   "name": "Garage",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "parking garage: merged with parking stalls (separated only by virtual boundaries)",
+   "area_footprint": 235.553,
+   "area_qto": 235.552748884,
+   "area_rederived": 267.849,
+   "err_vs_footprint": 0.1371
+  },
+  {
+   "guid": "0DDpKJGAn3FAMw3$7rJzUk",
+   "number": "A_1_U1_A01_009",
+   "name": "Rampe",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "garage ramp: separated from the stalls only by virtual boundaries",
+   "area_footprint": 37.867,
+   "area_qto": 95.0264243977,
+   "area_rederived": 267.849,
+   "err_vs_footprint": 6.0733
+  },
+  {
+   "guid": "277zlJ045DKAqRGaBt$VaV",
+   "number": "A_1_U1_A01_003",
+   "name": "Stellplatz",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "parking stall: separated from its neighbours only by virtual boundaries",
+   "area_footprint": 14.378,
+   "area_qto": 14.3784424551,
+   "area_rederived": 267.849,
+   "err_vs_footprint": 17.6285
+  },
+  {
+   "guid": "1eedo6u6rBoPXGEHcwAVQe",
+   "number": "A_1_U1_A01_004",
+   "name": "Stellplatz",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "parking stall: separated from its neighbours only by virtual boundaries",
+   "area_footprint": 14.217,
+   "area_qto": 14.2171889953,
+   "area_rederived": 267.849,
+   "err_vs_footprint": 17.8398
+  },
+  {
+   "guid": "0rvpyWStv9LRGHnggQTpuc",
+   "number": "A_1_U1_A01_008",
+   "name": "Stellplatz",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "parking stall: separated from its neighbours only by virtual boundaries",
+   "area_footprint": 15.654,
+   "area_qto": 15.653513191,
+   "area_rederived": 267.849,
+   "err_vs_footprint": 16.1111
+  },
+  {
+   "guid": "1NfyAHq_b0Vvkyq1a60SIY",
+   "number": "A_1_U1_A01_005",
+   "name": "Stellplatz",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "parking stall: separated from its neighbours only by virtual boundaries",
+   "area_footprint": 15.104,
+   "area_qto": 15.1042707739,
+   "area_rederived": 267.849,
+   "err_vs_footprint": 16.7333
+  },
+  {
+   "guid": "0EOJuuFBv1BP3Ex$ERjpZM",
+   "number": "A_1_U1_A01_001",
+   "name": "Stellplatz",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "parking stall: separated from its neighbours only by virtual boundaries",
+   "area_footprint": 14.683,
+   "area_qto": 14.6834901602,
+   "area_rederived": 267.849,
+   "err_vs_footprint": 17.2415
+  },
+  {
+   "guid": "293Zapz2b3vwJOQQgLcKgp",
+   "number": "A_1_U1_A01_006",
+   "name": "Stellplatz",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "parking stall: separated from its neighbours only by virtual boundaries",
+   "area_footprint": 15.902,
+   "area_qto": 15.9020006866,
+   "area_rederived": 267.849,
+   "err_vs_footprint": 15.8437
+  },
+  {
+   "guid": "2h4OLdyK15ShRQDVBGI5MM",
+   "number": "A_1_U1_A01_007",
+   "name": "Stellplatz",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "parking stall: separated from its neighbours only by virtual boundaries",
+   "area_footprint": 14.217,
+   "area_qto": 14.2171555122,
+   "area_rederived": 267.849,
+   "err_vs_footprint": 17.8398
+  },
+  {
+   "guid": "0k3GpM6BDD3xWZcfVq$gmM",
+   "number": "A_1_U1_A01_002",
+   "name": "Stellplatz",
+   "storey": "UG1",
+   "cls": "excluded",
+   "reason": "parking stall: separated from its neighbours only by virtual boundaries",
+   "area_footprint": 14.476,
+   "area_qto": 14.4764926406,
+   "area_rederived": 267.849,
+   "err_vs_footprint": 17.5023
+  },
+  {
+   "guid": "1mX6a9$5H4fA0D2hkPwyem",
+   "number": "A_1_U1_A01_015",
+   "name": "E-Technik",
+   "storey": "UG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 4.772,
+   "area_qto": 4.77207178447,
+   "area_rederived": 4.772,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "2c_$zv6ob9tRX5aB2_X9UW",
+   "number": "A_1_U1_A01_013",
+   "name": "Einstellräume",
+   "storey": "UG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 39.806,
+   "area_qto": 39.805618751,
+   "area_rederived": 39.806,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "3XeK7K50r1B9xPk3cXMww3",
+   "number": "A_1_U1_A01_016",
+   "name": "Haustechnik",
+   "storey": "UG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 23.021,
+   "area_qto": 23.021219611,
+   "area_rederived": 23.021,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1BX2fNxmbFVu2D$EK4fKpX",
+   "number": "A_1_U1_A01_014",
+   "name": "KIWA",
+   "storey": "UG1",
+   "cls": "room",
+   "reason": "",
+   "area_footprint": 5.168,
+   "area_qto": 5.16775415659,
+   "area_rederived": 5.168,
+   "err_vs_footprint": -0.0
+  },
+  {
+   "guid": "1qqDHToO9FHe1ZhVOMotgY",
+   "number": "A_1_E0_A01_003",
+   "name": "Treppenlauf",
+   "storey": "UG1",
+   "cls": "stair",
+   "reason": "stair flight: circulation, route exit",
+   "area_footprint": 8.488,
+   "area_qto": 8.48762346713,
+   "area_rederived": 8.501,
+   "err_vs_footprint": 0.0016
+  },
+  {
+   "guid": "0ZNNE4KSLFmR57vffvafYB",
+   "number": null,
+   "name": "Aufzug",
+   "storey": "UG2",
+   "cls": "excluded",
+   "reason": "lift shaft, not a room",
+   "area_footprint": 2.642,
+   "area_qto": 2.64192540452,
+   "area_rederived": 2.641,
+   "err_vs_footprint": -0.0003
+  }
+ ],
+ "corridors": [
+  {
+   "guid": "1xFhgXylX3vg9kzGu1wdRl",
+   "number": "A_1_E2_A01_001",
+   "name": "Gang",
+   "storey": "DG1",
+   "kind": "building corridor / stair lobby",
+   "polygon_source": "re-derived (check 1, variant B)",
+   "area_m2": 7.562,
+   "polygon_world": [
+    [
+     0.664,
+     22.946
+    ],
+    [
+     0.279,
+     22.624
+    ],
+    [
+     -0.593,
+     23.668
+    ],
+    [
+     -0.204,
+     23.993
+    ],
+    [
+     -0.971,
+     24.91
+    ],
+    [
+     0.185,
+     25.876
+    ],
+    [
+     3.106,
+     22.378
+    ],
+    [
+     1.946,
+     21.41
+    ],
+    [
+     0.664,
+     22.946
+    ]
+   ],
+   "polygon_building_frame": [
+    [
+     15.228,
+     17.177
+    ],
+    [
+     14.726,
+     17.178
+    ],
+    [
+     14.726,
+     18.537
+    ],
+    [
+     15.233,
+     18.537
+    ],
+    [
+     15.234,
+     19.733
+    ],
+    [
+     16.74,
+     19.732
+    ],
+    [
+     16.738,
+     15.175
+    ],
+    [
+     15.226,
+     15.176
+    ],
+    [
+     15.228,
+     17.177
+    ]
+   ],
+   "vertices": 8,
+   "rect_share": 0.824,
+   "mrr_m": [
+    2.013,
+    4.557
+   ],
+   "max_inscribed_width_m": 1.811,
+   "bottleneck_width_m": null,
+   "doors": [
+    {
+     "door": "2u6jQd7rT8BwTmwPlkbh18",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "3KlwidggL4cvD9MNVZ8q0B",
+       "name": "Vorr.",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "2HDUsrvmj78eQUXPM_T4sZ",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "3MCfTULCLDEhFPqWN_Fkp$",
+       "name": "Vorr.",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "3AvwXisHr1uQlPwHmhGJaM",
+     "door_name": "Tür-003",
+     "width_m": 1.16,
+     "to": "no second space in the space boundaries (exterior or unbounded side)"
+    }
+   ]
+  },
+  {
+   "guid": "0khZEyN6f8heJWwZ0GrdK4",
+   "number": null,
+   "name": "Gang",
+   "storey": "DG1",
+   "kind": "apartment hall",
+   "polygon_source": "re-derived (check 1, variant B)",
+   "area_m2": 3.231,
+   "polygon_world": [
+    [
+     -3.732,
+     18.894
+    ],
+    [
+     -2.812,
+     19.663
+    ],
+    [
+     -1.084,
+     17.595
+    ],
+    [
+     -2.004,
+     16.827
+    ],
+    [
+     -3.732,
+     18.894
+    ]
+   ],
+   "polygon_building_frame": [
+    [
+     9.257,
+     16.888
+    ],
+    [
+     10.456,
+     16.889
+    ],
+    [
+     10.455,
+     14.194
+    ],
+    [
+     9.256,
+     14.194
+    ],
+    [
+     9.257,
+     16.888
+    ]
+   ],
+   "vertices": 4,
+   "rect_share": 1.0,
+   "mrr_m": [
+    1.199,
+    2.695
+   ],
+   "max_inscribed_width_m": 1.199,
+   "bottleneck_width_m": null,
+   "doors": [
+    {
+     "door": "032XrDE3DBR9$KtvfkNqaH",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "2XCu2s_hfAMgQrv1sfHNc4",
+       "name": "Zimmer",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "0cwZJIrwb43QKdUqMzYso8",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "1a1utn_R9AbwZkEYJvDfSO",
+       "name": "WC",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "2Byu3jVbfF8Pw58aG1MwHD",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "0m7cNpm_550Ql$EJi5Pmf4",
+       "name": "HW",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "0Lk5KUtVP0qwBXDcFhl5ex",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "3oaQDUQar4d9ubpQxLywwo",
+       "name": "Bad",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "1vhs3noab8Ne$Ih84F_MoA",
+     "door_name": "Tür-017",
+     "width_m": 0.99,
+     "to": [
+      {
+       "guid": "12wAJSCVD7ER7s0hVPAfnz",
+       "name": "Wohnküche",
+       "cls": "room"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "guid": "0x18s_7f985hp8DCVNPiDP",
+   "number": "A_1_E3_A01_001",
+   "name": "Gang",
+   "storey": "DG2",
+   "kind": "building corridor / stair lobby",
+   "polygon_source": "re-derived (check 1, variant B)",
+   "area_m2": 5.689,
+   "polygon_world": [
+    [
+     0.185,
+     25.876
+    ],
+    [
+     2.257,
+     23.393
+    ],
+    [
+     0.952,
+     22.303
+    ],
+    [
+     0.518,
+     22.823
+    ],
+    [
+     0.279,
+     22.624
+    ],
+    [
+     -0.593,
+     23.668
+    ],
+    [
+     -0.204,
+     23.993
+    ],
+    [
+     -0.971,
+     24.91
+    ],
+    [
+     0.185,
+     25.876
+    ]
+   ],
+   "polygon_building_frame": [
+    [
+     16.74,
+     19.732
+    ],
+    [
+     16.737,
+     16.499
+    ],
+    [
+     15.037,
+     16.499
+    ],
+    [
+     15.037,
+     17.177
+    ],
+    [
+     14.726,
+     17.177
+    ],
+    [
+     14.726,
+     18.537
+    ],
+    [
+     15.233,
+     18.537
+    ],
+    [
+     15.234,
+     19.733
+    ],
+    [
+     16.74,
+     19.732
+    ]
+   ],
+   "vertices": 8,
+   "rect_share": 0.874,
+   "mrr_m": [
+    2.012,
+    3.234
+   ],
+   "max_inscribed_width_m": 1.898,
+   "bottleneck_width_m": null,
+   "doors": [
+    {
+     "door": "2QZnxpodjFVPFsZ6jOVIBS",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+       "name": "Gang",
+       "cls": "corridor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+   "number": null,
+   "name": "Gang",
+   "storey": "DG2",
+   "kind": "apartment hall",
+   "polygon_source": "re-derived (check 1, variant B)",
+   "area_m2": 12.052,
+   "polygon_world": [
+    [
+     0.919,
+     21.93
+    ],
+    [
+     2.427,
+     23.19
+    ],
+    [
+     3.522,
+     21.878
+    ],
+    [
+     5.689,
+     23.687
+    ],
+    [
+     6.755,
+     22.412
+    ],
+    [
+     5.835,
+     21.643
+    ],
+    [
+     5.574,
+     21.956
+    ],
+    [
+     3.383,
+     20.127
+    ],
+    [
+     2.58,
+     21.088
+    ],
+    [
+     1.005,
+     19.773
+    ],
+    [
+     -0.514,
+     21.584
+    ],
+    [
+     0.5,
+     22.431
+    ],
+    [
+     0.919,
+     21.93
+    ]
+   ],
+   "polygon_building_frame": [
+    [
+     14.772,
+     16.234
+    ],
+    [
+     16.737,
+     16.234
+    ],
+    [
+     16.736,
+     14.525
+    ],
+    [
+     19.559,
+     14.523
+    ],
+    [
+     19.558,
+     12.861
+    ],
+    [
+     18.359,
+     12.861
+    ],
+    [
+     18.36,
+     13.269
+    ],
+    [
+     15.506,
+     13.271
+    ],
+    [
+     15.506,
+     14.523
+    ],
+    [
+     13.454,
+     14.524
+    ],
+    [
+     13.451,
+     16.888
+    ],
+    [
+     14.772,
+     16.887
+    ],
+    [
+     14.772,
+     16.234
+    ]
+   ],
+   "vertices": 12,
+   "rect_share": 0.533,
+   "mrr_m": [
+    3.2,
+    7.066
+   ],
+   "max_inscribed_width_m": 1.805,
+   "bottleneck_width_m": 1.25,
+   "doors": [
+    {
+     "door": "2QZnxpodjFVPFsZ6jOVIBS",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "0x18s_7f985hp8DCVNPiDP",
+       "name": "Gang",
+       "cls": "corridor"
+      }
+     ]
+    },
+    {
+     "door": "1KWwjlg4H5f9qOCxRX_S5N",
+     "door_name": "Tür-021",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "3HXPWWm399QxgykeoqSQTp",
+       "name": "Wohnküche",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "2Yu6TYei18fhRcPu4mPLl3",
+     "door_name": "Tür-018",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "0RylawvdD08g1dPNppLJ2h",
+       "name": "HW",
+       "cls": "excluded"
+      }
+     ]
+    },
+    {
+     "door": "2yf53EbDPALhmcBJHNNT_j",
+     "door_name": "Tür-020",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "3d4LthDOn2nP28WhPcTEK7",
+       "name": "Bad",
+       "cls": "excluded"
+      }
+     ]
+    },
+    {
+     "door": "0H7sej_ZT3cfTLMATdy9a1",
+     "door_name": "Tür-019",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "29jDs_nhX2yeGZuzPeddQk",
+       "name": "WC",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "2BO4ja23PC2hatH_3r_QII",
+     "door_name": "Tür-017",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "2mCIUTQaf90A7q$Ll6Ud14",
+       "name": "Zimmer",
+       "cls": "excluded"
+      }
+     ]
+    },
+    {
+     "door": "01E2wUThj4lBSd9r_vrNTF",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "3ckEsz8DnBOuVUUaYnCHYG",
+       "name": "Zimmer",
+       "cls": "room"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "guid": "1mDF3PHFz6GAcCed3ct7FI",
+   "number": "A_1_E0_A01_001",
+   "name": "Gang",
+   "storey": "EG",
+   "kind": "building corridor / stair lobby",
+   "polygon_source": "re-derived (check 1, variant B)",
+   "area_m2": 7.903,
+   "polygon_world": [
+    [
+     0.664,
+     22.946
+    ],
+    [
+     0.256,
+     22.605
+    ],
+    [
+     -0.616,
+     23.649
+    ],
+    [
+     -0.4,
+     23.829
+    ],
+    [
+     -1.167,
+     24.746
+    ],
+    [
+     0.185,
+     25.876
+    ],
+    [
+     3.106,
+     22.377
+    ],
+    [
+     1.947,
+     21.41
+    ],
+    [
+     0.664,
+     22.946
+    ]
+   ],
+   "polygon_building_frame": [
+    [
+     15.228,
+     17.177
+    ],
+    [
+     14.697,
+     17.178
+    ],
+    [
+     14.697,
+     18.537
+    ],
+    [
+     14.978,
+     18.537
+    ],
+    [
+     14.979,
+     19.733
+    ],
+    [
+     16.74,
+     19.732
+    ],
+    [
+     16.736,
+     15.175
+    ],
+    [
+     15.226,
+     15.176
+    ],
+    [
+     15.228,
+     17.177
+    ]
+   ],
+   "vertices": 8,
+   "rect_share": 0.849,
+   "mrr_m": [
+    2.042,
+    4.557
+   ],
+   "max_inscribed_width_m": 1.934,
+   "bottleneck_width_m": null,
+   "doors": [
+    {
+     "door": "1PXhqHZlb11eglYU$yysPh",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "1hRh9rUCbDPwLG0KJ2MIvL",
+       "name": "Vorr.",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "0lcxAMiMD82QFjk_Zq3Ws4",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "06pIPYtxH80RQ3nZ7QQyNf",
+       "name": "Vorr.",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "0SD6W0MPX0SB68tf33Vnyo",
+     "door_name": "Tür-003",
+     "width_m": 1.16,
+     "to": [
+      {
+       "guid": "0mUYZag0LEFOQ6qPd3CZ2M",
+       "name": "Aufzug",
+       "cls": "excluded"
+      }
+     ]
+    },
+    {
+     "door": "05Uy6XEwH8xQ3S6JVqcjn5",
+     "door_name": "Tür-001",
+     "width_m": 1.25,
+     "to": "no second space in the space boundaries (exterior or unbounded side)"
+    }
+   ]
+  },
+  {
+   "guid": "3Pz7ETaoTA9QoCEAdZya3D",
+   "number": null,
+   "name": "Gang",
+   "storey": "EG",
+   "kind": "apartment hall",
+   "polygon_source": "re-derived (check 1, variant B)",
+   "area_m2": 3.231,
+   "polygon_world": [
+    [
+     -3.732,
+     18.894
+    ],
+    [
+     -2.812,
+     19.663
+    ],
+    [
+     -1.084,
+     17.595
+    ],
+    [
+     -2.004,
+     16.827
+    ],
+    [
+     -3.732,
+     18.894
+    ]
+   ],
+   "polygon_building_frame": [
+    [
+     9.257,
+     16.888
+    ],
+    [
+     10.456,
+     16.889
+    ],
+    [
+     10.455,
+     14.194
+    ],
+    [
+     9.256,
+     14.194
+    ],
+    [
+     9.257,
+     16.888
+    ]
+   ],
+   "vertices": 4,
+   "rect_share": 1.0,
+   "mrr_m": [
+    1.199,
+    2.695
+   ],
+   "max_inscribed_width_m": 1.199,
+   "bottleneck_width_m": null,
+   "doors": [
+    {
+     "door": "1n0Oa9Ilr9W8d2eTHbJwWp",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "0lyf6J9eDDahUwhHtE_sg4",
+       "name": "Zimmer",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "3Ud7ctOM54UeeZCM0vXC9_",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "19edvl6lL8hBzWjPW3$aJl",
+       "name": "WC",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "2GDx0fmSj8getYEh7Sihrk",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "3QrPUMPbP5yuvU5eYSMWaw",
+       "name": "HW",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "1P9IILMp98qP5rdCPf6PoE",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "2M2xoBssb99wj_h46suHMz",
+       "name": "Bad",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "1iytcMWBbDseI2axAoqTQu",
+     "door_name": "Tür-017",
+     "width_m": 0.99,
+     "to": [
+      {
+       "guid": "3qjIbsfa14Hev3h2cHc10D",
+       "name": "Wohnküche",
+       "cls": "room"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "guid": "0Md_qk5wn4RRzuOEPx8h$j",
+   "number": "A_1_E1_A01_001",
+   "name": "Gang",
+   "storey": "OG1",
+   "kind": "building corridor / stair lobby",
+   "polygon_source": "re-derived (check 1, variant B)",
+   "area_m2": 7.559,
+   "polygon_world": [
+    [
+     -0.971,
+     24.91
+    ],
+    [
+     0.185,
+     25.876
+    ],
+    [
+     3.106,
+     22.377
+    ],
+    [
+     1.947,
+     21.41
+    ],
+    [
+     0.664,
+     22.946
+    ],
+    [
+     0.279,
+     22.624
+    ],
+    [
+     -0.593,
+     23.668
+    ],
+    [
+     -0.204,
+     23.993
+    ],
+    [
+     -0.971,
+     24.91
+    ]
+   ],
+   "polygon_building_frame": [
+    [
+     15.234,
+     19.733
+    ],
+    [
+     16.74,
+     19.732
+    ],
+    [
+     16.736,
+     15.175
+    ],
+    [
+     15.226,
+     15.176
+    ],
+    [
+     15.228,
+     17.177
+    ],
+    [
+     14.726,
+     17.178
+    ],
+    [
+     14.726,
+     18.537
+    ],
+    [
+     15.233,
+     18.537
+    ],
+    [
+     15.234,
+     19.733
+    ]
+   ],
+   "vertices": 8,
+   "rect_share": 0.824,
+   "mrr_m": [
+    2.012,
+    4.557
+   ],
+   "max_inscribed_width_m": 1.81,
+   "bottleneck_width_m": null,
+   "doors": [
+    {
+     "door": "0gbq8_Sp9AahJCxQtIEB89",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "2mh9z6Bd99egUGPaY3IDQ5",
+       "name": "Vorr.",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "3_oCsCVhL23OEGiqbRFgag",
+     "door_name": "Tür-003",
+     "width_m": 1.16,
+     "to": [
+      {
+       "guid": "21yBcpaB90Gh_S0sKIsAIw",
+       "name": "Aufzug",
+       "cls": "excluded"
+      }
+     ]
+    },
+    {
+     "door": "0smNbC9RT63hQYTR9a9HkR",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "3_Nw$RjYLAI8EdErBS$Saj",
+       "name": "Vorr.",
+       "cls": "room"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "guid": "3mnSox3bP7qBDaxAigrzkz",
+   "number": null,
+   "name": "Gang",
+   "storey": "OG1",
+   "kind": "apartment hall",
+   "polygon_source": "re-derived (check 1, variant B)",
+   "area_m2": 3.231,
+   "polygon_world": [
+    [
+     -3.732,
+     18.894
+    ],
+    [
+     -2.812,
+     19.663
+    ],
+    [
+     -1.084,
+     17.595
+    ],
+    [
+     -2.004,
+     16.827
+    ],
+    [
+     -3.732,
+     18.894
+    ]
+   ],
+   "polygon_building_frame": [
+    [
+     9.257,
+     16.888
+    ],
+    [
+     10.456,
+     16.889
+    ],
+    [
+     10.455,
+     14.194
+    ],
+    [
+     9.256,
+     14.194
+    ],
+    [
+     9.257,
+     16.888
+    ]
+   ],
+   "vertices": 4,
+   "rect_share": 1.0,
+   "mrr_m": [
+    1.199,
+    2.695
+   ],
+   "max_inscribed_width_m": 1.199,
+   "bottleneck_width_m": null,
+   "doors": [
+    {
+     "door": "30Z6sufwn0MeKGJFSKENkF",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "3rFnAI2hT1y8lDFW1BFK95",
+       "name": "Zimmer",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "3S0hxazVX5NOC82Dh5eXzL",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "0iiG7mvLDCpuTwVtElcNBi",
+       "name": "WC",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "29yGMA13f41RtkwgG6IyK3",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "0nUsYnUirCfuADQRrU9jNl",
+       "name": "HW",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "3ggSY5mOb3mgVgQZnGutGc",
+     "door_name": "Tür-016",
+     "width_m": 0.89,
+     "to": [
+      {
+       "guid": "1m98yhs2X4mQSn$PNRBnqx",
+       "name": "Bad",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "0MRViuvUvF4Bk2_8VlNJRb",
+     "door_name": "Tür-017",
+     "width_m": 0.99,
+     "to": [
+      {
+       "guid": "2AxXfbQI17fh5cLNajE0Pq",
+       "name": "Wohnküche",
+       "cls": "room"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "guid": "3gUAiLbvj8s8ApRsdcC4lh",
+   "number": "A_1_U1_A01_011",
+   "name": "Gang",
+   "storey": "UG1",
+   "kind": "building corridor / stair lobby",
+   "polygon_source": "re-derived (check 1, variant B)",
+   "area_m2": 8.236,
+   "polygon_world": [
+    [
+     3.245,
+     22.212
+    ],
+    [
+     2.086,
+     21.244
+    ],
+    [
+     0.664,
+     22.946
+    ],
+    [
+     0.256,
+     22.605
+    ],
+    [
+     -0.616,
+     23.649
+    ],
+    [
+     -0.4,
+     23.829
+    ],
+    [
+     -1.169,
+     24.749
+    ],
+    [
+     0.182,
+     25.878
+    ],
+    [
+     3.245,
+     22.212
+    ]
+   ],
+   "polygon_building_frame": [
+    [
+     16.737,
+     14.959
+    ],
+    [
+     15.227,
+     14.96
+    ],
+    [
+     15.228,
+     17.177
+    ],
+    [
+     14.697,
+     17.178
+    ],
+    [
+     14.697,
+     18.537
+    ],
+    [
+     14.978,
+     18.537
+    ],
+    [
+     14.979,
+     19.737
+    ],
+    [
+     16.739,
+     19.736
+    ],
+    [
+     16.737,
+     14.959
+    ]
+   ],
+   "vertices": 8,
+   "rect_share": 0.845,
+   "mrr_m": [
+    2.041,
+    4.777
+   ],
+   "max_inscribed_width_m": 1.933,
+   "bottleneck_width_m": null,
+   "doors": [
+    {
+     "door": "2KKGhhOyP8P8KUaDsgAUId",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "1m4c$phjbFWho7o9ffAUrB",
+       "name": "Garage",
+       "cls": "excluded"
+      }
+     ]
+    },
+    {
+     "door": "3DIs43AVnEh9QmM_$JkiuM",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "1BX2fNxmbFVu2D$EK4fKpX",
+       "name": "KIWA",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "0CwKnCVgDFv8zKPGA0RXjM",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "2c_$zv6ob9tRX5aB2_X9UW",
+       "name": "Einstellräume",
+       "cls": "room"
+      }
+     ]
+    },
+    {
+     "door": "2bhHNSNhL04uN8Z5yP8V4B",
+     "door_name": "Tür-003",
+     "width_m": 1.16,
+     "to": [
+      {
+       "guid": "3ZH5jX_AH4OOah3MOEJwNm",
+       "name": "Aufzug",
+       "cls": "excluded"
+      }
+     ]
+    },
+    {
+     "door": "06B$ITvBPC5AufMAGY9oVE",
+     "door_name": "Tür-001",
+     "width_m": 1.1,
+     "to": [
+      {
+       "guid": "1mX6a9$5H4fA0D2hkPwyem",
+       "name": "E-Technik",
+       "cls": "room"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "r6_room_corridor_doors": [
+  {
+   "room": "1BX2fNxmbFVu2D$EK4fKpX",
+   "room_name": "KIWA",
+   "door": "3DIs43AVnEh9QmM_$JkiuM",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "3jjV25BwfE48Xth0t4lkQD",
+   "corridor": "3gUAiLbvj8s8ApRsdcC4lh",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "2c_$zv6ob9tRX5aB2_X9UW",
+   "room_name": "Einstellräume",
+   "door": "0CwKnCVgDFv8zKPGA0RXjM",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "3jjV25BwfE48Xth0t4lkQD",
+   "corridor": "3gUAiLbvj8s8ApRsdcC4lh",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "1mX6a9$5H4fA0D2hkPwyem",
+   "room_name": "E-Technik",
+   "door": "06B$ITvBPC5AufMAGY9oVE",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "3MVTYWSw5Bx8ShRV6i3jHO",
+   "corridor": "3gUAiLbvj8s8ApRsdcC4lh",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "0lyf6J9eDDahUwhHtE_sg4",
+   "room_name": "Zimmer",
+   "door": "1n0Oa9Ilr9W8d2eTHbJwWp",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "0s8D9MUNz36xePiZOyxyW0",
+   "corridor": "3Pz7ETaoTA9QoCEAdZya3D",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "19edvl6lL8hBzWjPW3$aJl",
+   "room_name": "WC",
+   "door": "3Ud7ctOM54UeeZCM0vXC9_",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "1xxCeuQyP7cB$thMqg43A9",
+   "corridor": "3Pz7ETaoTA9QoCEAdZya3D",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "3QrPUMPbP5yuvU5eYSMWaw",
+   "room_name": "HW",
+   "door": "2GDx0fmSj8getYEh7Sihrk",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "1xxCeuQyP7cB$thMqg43A9",
+   "corridor": "3Pz7ETaoTA9QoCEAdZya3D",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "1hRh9rUCbDPwLG0KJ2MIvL",
+   "room_name": "Vorr.",
+   "door": "1PXhqHZlb11eglYU$yysPh",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "1wq7hPw21Ay9x2mEm4QUFL",
+   "corridor": "1mDF3PHFz6GAcCed3ct7FI",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "06pIPYtxH80RQ3nZ7QQyNf",
+   "room_name": "Vorr.",
+   "door": "0lcxAMiMD82QFjk_Zq3Ws4",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "2MMAeSh5r9lvnw0SJN7DMz",
+   "corridor": "1mDF3PHFz6GAcCed3ct7FI",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "2M2xoBssb99wj_h46suHMz",
+   "room_name": "Bad",
+   "door": "1P9IILMp98qP5rdCPf6PoE",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "2YNfDvjpn0Eh4jCBWv9CR8",
+   "corridor": "3Pz7ETaoTA9QoCEAdZya3D",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "3qjIbsfa14Hev3h2cHc10D",
+   "room_name": "Wohnküche",
+   "door": "1iytcMWBbDseI2axAoqTQu",
+   "door_name": "Tür-017",
+   "width_m": 0.99,
+   "host_wall": "2pMcEDOXLBXfGLcCuitDFQ",
+   "corridor": "3Pz7ETaoTA9QoCEAdZya3D",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "3rFnAI2hT1y8lDFW1BFK95",
+   "room_name": "Zimmer",
+   "door": "30Z6sufwn0MeKGJFSKENkF",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "10531jDSz6YfmtNnkhSh0J",
+   "corridor": "3mnSox3bP7qBDaxAigrzkz",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "0iiG7mvLDCpuTwVtElcNBi",
+   "room_name": "WC",
+   "door": "3S0hxazVX5NOC82Dh5eXzL",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3JcK2P6LH1vPS0lXpoSNLu",
+   "corridor": "3mnSox3bP7qBDaxAigrzkz",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "0nUsYnUirCfuADQRrU9jNl",
+   "room_name": "HW",
+   "door": "29yGMA13f41RtkwgG6IyK3",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3JcK2P6LH1vPS0lXpoSNLu",
+   "corridor": "3mnSox3bP7qBDaxAigrzkz",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "2mh9z6Bd99egUGPaY3IDQ5",
+   "room_name": "Vorr.",
+   "door": "0gbq8_Sp9AahJCxQtIEB89",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "1awfwuYon9aR6I6jKaPN6c",
+   "corridor": "0Md_qk5wn4RRzuOEPx8h$j",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "3_Nw$RjYLAI8EdErBS$Saj",
+   "room_name": "Vorr.",
+   "door": "0smNbC9RT63hQYTR9a9HkR",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "3JURkm6gDES9BLU_fYCj4R",
+   "corridor": "0Md_qk5wn4RRzuOEPx8h$j",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "1m98yhs2X4mQSn$PNRBnqx",
+   "room_name": "Bad",
+   "door": "3ggSY5mOb3mgVgQZnGutGc",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3bBmCt_bvAWxh5DQeRDw6N",
+   "corridor": "3mnSox3bP7qBDaxAigrzkz",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "2AxXfbQI17fh5cLNajE0Pq",
+   "room_name": "Wohnküche",
+   "door": "0MRViuvUvF4Bk2_8VlNJRb",
+   "door_name": "Tür-017",
+   "width_m": 0.99,
+   "host_wall": "15b8hMYtf0bQrCpin_gUyu",
+   "corridor": "3mnSox3bP7qBDaxAigrzkz",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "2XCu2s_hfAMgQrv1sfHNc4",
+   "room_name": "Zimmer",
+   "door": "032XrDE3DBR9$KtvfkNqaH",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "2ft479EJHBh8$mWsFFUP7t",
+   "corridor": "0khZEyN6f8heJWwZ0GrdK4",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "1a1utn_R9AbwZkEYJvDfSO",
+   "room_name": "WC",
+   "door": "0cwZJIrwb43QKdUqMzYso8",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3QlEejBWjElP9RjWc0cZRZ",
+   "corridor": "0khZEyN6f8heJWwZ0GrdK4",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "0m7cNpm_550Ql$EJi5Pmf4",
+   "room_name": "HW",
+   "door": "2Byu3jVbfF8Pw58aG1MwHD",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3QlEejBWjElP9RjWc0cZRZ",
+   "corridor": "0khZEyN6f8heJWwZ0GrdK4",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "3KlwidggL4cvD9MNVZ8q0B",
+   "room_name": "Vorr.",
+   "door": "2u6jQd7rT8BwTmwPlkbh18",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "2zFWZSmqX8TAvB36x7NuT0",
+   "corridor": "1xFhgXylX3vg9kzGu1wdRl",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "3MCfTULCLDEhFPqWN_Fkp$",
+   "room_name": "Vorr.",
+   "door": "2HDUsrvmj78eQUXPM_T4sZ",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "23aSAhMFH8Qgnn$lCPluPs",
+   "corridor": "1xFhgXylX3vg9kzGu1wdRl",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "3oaQDUQar4d9ubpQxLywwo",
+   "room_name": "Bad",
+   "door": "0Lk5KUtVP0qwBXDcFhl5ex",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "2b$B_Zi8D4_f6Y1ge5PzS_",
+   "corridor": "0khZEyN6f8heJWwZ0GrdK4",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "12wAJSCVD7ER7s0hVPAfnz",
+   "room_name": "Wohnküche",
+   "door": "1vhs3noab8Ne$Ih84F_MoA",
+   "door_name": "Tür-017",
+   "width_m": 0.99,
+   "host_wall": "19kS4qkqzCY843PpdpO_K0",
+   "corridor": "0khZEyN6f8heJWwZ0GrdK4",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "3HXPWWm399QxgykeoqSQTp",
+   "room_name": "Wohnküche",
+   "door": "1KWwjlg4H5f9qOCxRX_S5N",
+   "door_name": "Tür-021",
+   "width_m": 0.89,
+   "host_wall": "1RUxHawJD3hf66adM_h0Jo",
+   "corridor": "1ytdm3Hbv7hgXXk8NHUpwE",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "29jDs_nhX2yeGZuzPeddQk",
+   "room_name": "WC",
+   "door": "0H7sej_ZT3cfTLMATdy9a1",
+   "door_name": "Tür-019",
+   "width_m": 0.89,
+   "host_wall": "2i9ldfA$LBLuOUTRdTUa8j",
+   "corridor": "1ytdm3Hbv7hgXXk8NHUpwE",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  },
+  {
+   "room": "3ckEsz8DnBOuVUUaYnCHYG",
+   "room_name": "Zimmer",
+   "door": "01E2wUThj4lBSd9r_vrNTF",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "0VInEHj797HONGGrMYuQiu",
+   "corridor": "1ytdm3Hbv7hgXXk8NHUpwE",
+   "corridor_name": "Gang",
+   "geometric_check": true
+  }
+ ],
+ "rooms_without_corridor_door": [
+  "Bad DG1",
+  "Bad DG1",
+  "Bad EG",
+  "Bad EG",
+  "Bad OG1",
+  "Bad OG1",
+  "HW DG1",
+  "HW EG",
+  "HW OG1",
+  "Haustechnik UG1",
+  "Müll EG",
+  "Wohnküche EG",
+  "Wohnküche OG1",
+  "Zimmer EG",
+  "Zimmer EG",
+  "Zimmer EG",
+  "Zimmer OG1",
+  "Zimmer OG1",
+  "Zimmer OG1"
+ ],
+ "all_door_links": [
+  {
+   "door": "2KKGhhOyP8P8KUaDsgAUId",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "32v5FPL6L7kRvO9z$X0ESv",
+   "spaces": [
+    {
+     "guid": "1m4c$phjbFWho7o9ffAUrB",
+     "name": "Garage",
+     "cls": "excluded"
+    },
+    {
+     "guid": "3gUAiLbvj8s8ApRsdcC4lh",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "1m4c$phjbFWho7o9ffAUrB": true,
+    "3gUAiLbvj8s8ApRsdcC4lh": true
+   }
+  },
+  {
+   "door": "3DIs43AVnEh9QmM_$JkiuM",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "3jjV25BwfE48Xth0t4lkQD",
+   "spaces": [
+    {
+     "guid": "1BX2fNxmbFVu2D$EK4fKpX",
+     "name": "KIWA",
+     "cls": "room"
+    },
+    {
+     "guid": "3gUAiLbvj8s8ApRsdcC4lh",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "1BX2fNxmbFVu2D$EK4fKpX": true,
+    "3gUAiLbvj8s8ApRsdcC4lh": true
+   }
+  },
+  {
+   "door": "0CwKnCVgDFv8zKPGA0RXjM",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "3jjV25BwfE48Xth0t4lkQD",
+   "spaces": [
+    {
+     "guid": "2c_$zv6ob9tRX5aB2_X9UW",
+     "name": "Einstellräume",
+     "cls": "room"
+    },
+    {
+     "guid": "3gUAiLbvj8s8ApRsdcC4lh",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "2c_$zv6ob9tRX5aB2_X9UW": true,
+    "3gUAiLbvj8s8ApRsdcC4lh": true
+   }
+  },
+  {
+   "door": "2bhHNSNhL04uN8Z5yP8V4B",
+   "door_name": "Tür-003",
+   "width_m": 1.16,
+   "host_wall": "3jjV25BwfE48Xth0t4lkQD",
+   "spaces": [
+    {
+     "guid": "3ZH5jX_AH4OOah3MOEJwNm",
+     "name": "Aufzug",
+     "cls": "excluded"
+    },
+    {
+     "guid": "3gUAiLbvj8s8ApRsdcC4lh",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "3ZH5jX_AH4OOah3MOEJwNm": true,
+    "3gUAiLbvj8s8ApRsdcC4lh": true
+   }
+  },
+  {
+   "door": "06B$ITvBPC5AufMAGY9oVE",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "3MVTYWSw5Bx8ShRV6i3jHO",
+   "spaces": [
+    {
+     "guid": "1mX6a9$5H4fA0D2hkPwyem",
+     "name": "E-Technik",
+     "cls": "room"
+    },
+    {
+     "guid": "3gUAiLbvj8s8ApRsdcC4lh",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "1mX6a9$5H4fA0D2hkPwyem": true,
+    "3gUAiLbvj8s8ApRsdcC4lh": true
+   }
+  },
+  {
+   "door": "0k1zBMMrr7CAQ0QxiMAXL7",
+   "door_name": "Tür-002",
+   "width_m": 1.1,
+   "host_wall": "16EpsRJuv479FFbHiLLthB",
+   "spaces": [
+    {
+     "guid": "1mX6a9$5H4fA0D2hkPwyem",
+     "name": "E-Technik",
+     "cls": "room"
+    },
+    {
+     "guid": "3XeK7K50r1B9xPk3cXMww3",
+     "name": "Haustechnik",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1mX6a9$5H4fA0D2hkPwyem": true,
+    "3XeK7K50r1B9xPk3cXMww3": true
+   }
+  },
+  {
+   "door": "2PnhCwlIn5EO7aFM_RkLB3",
+   "door_name": "Tür-002",
+   "width_m": 2.0,
+   "host_wall": "1_kJYVuSr9J9MmUEZo4ZQt",
+   "spaces": [
+    {
+     "guid": "0HuOPqQf1CJBw0Ee4ayDlp",
+     "name": "Terrasse",
+     "cls": "excluded"
+    },
+    {
+     "guid": "1dfN1r3P9AehOnJ4GptxAp",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0HuOPqQf1CJBw0Ee4ayDlp": false,
+    "1dfN1r3P9AehOnJ4GptxAp": true
+   }
+  },
+  {
+   "door": "2gRk9QVXTDX9YcTUKTtdtS",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "1tpTHgLKv0rx6lOmKM5_n1",
+   "spaces": [
+    {
+     "guid": "1dfN1r3P9AehOnJ4GptxAp",
+     "name": "Zimmer",
+     "cls": "room"
+    },
+    {
+     "guid": "1hRh9rUCbDPwLG0KJ2MIvL",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1dfN1r3P9AehOnJ4GptxAp": true,
+    "1hRh9rUCbDPwLG0KJ2MIvL": true
+   }
+  },
+  {
+   "door": "2_0EZA1NTEofZ4afwjs0Wj",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "1tpTHgLKv0rx6lOmKM5_n1",
+   "spaces": [
+    {
+     "guid": "1hRh9rUCbDPwLG0KJ2MIvL",
+     "name": "Vorr.",
+     "cls": "room"
+    },
+    {
+     "guid": "2_n6AntvPA29XJFV$V9WMI",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1hRh9rUCbDPwLG0KJ2MIvL": true,
+    "2_n6AntvPA29XJFV$V9WMI": true
+   }
+  },
+  {
+   "door": "0oncCaDYb5JRd2G9UQrNES",
+   "door_name": "Tür-002",
+   "width_m": 2.0,
+   "host_wall": "1_kJYVuSr9J9MmUEZo4ZQt",
+   "spaces": [
+    {
+     "guid": "0HuOPqQf1CJBw0Ee4ayDlp",
+     "name": "Terrasse",
+     "cls": "excluded"
+    },
+    {
+     "guid": "2_n6AntvPA29XJFV$V9WMI",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0HuOPqQf1CJBw0Ee4ayDlp": false,
+    "2_n6AntvPA29XJFV$V9WMI": true
+   }
+  },
+  {
+   "door": "0111bIZi11C8AR7VcPnFEd",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "3zMOJfjTf3_A0H0tDbe1CZ",
+   "spaces": [
+    {
+     "guid": "0HuOPqQf1CJBw0Ee4ayDlp",
+     "name": "Terrasse",
+     "cls": "excluded"
+    },
+    {
+     "guid": "0lyf6J9eDDahUwhHtE_sg4",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0HuOPqQf1CJBw0Ee4ayDlp": false,
+    "0lyf6J9eDDahUwhHtE_sg4": true
+   }
+  },
+  {
+   "door": "1gidbJscf7IB6XdjeIf8xI",
+   "door_name": "Tür-002",
+   "width_m": 2.0,
+   "host_wall": "3zMOJfjTf3_A0H0tDbe1CZ",
+   "spaces": [
+    {
+     "guid": "0HuOPqQf1CJBw0Ee4ayDlp",
+     "name": "Terrasse",
+     "cls": "excluded"
+    },
+    {
+     "guid": "0lyf6J9eDDahUwhHtE_sg4",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0HuOPqQf1CJBw0Ee4ayDlp": false,
+    "0lyf6J9eDDahUwhHtE_sg4": true
+   }
+  },
+  {
+   "door": "1n0Oa9Ilr9W8d2eTHbJwWp",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "0s8D9MUNz36xePiZOyxyW0",
+   "spaces": [
+    {
+     "guid": "0lyf6J9eDDahUwhHtE_sg4",
+     "name": "Zimmer",
+     "cls": "room"
+    },
+    {
+     "guid": "3Pz7ETaoTA9QoCEAdZya3D",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "0lyf6J9eDDahUwhHtE_sg4": true,
+    "3Pz7ETaoTA9QoCEAdZya3D": true
+   }
+  },
+  {
+   "door": "37S0O_HpTBAxCJ7yZm96l2",
+   "door_name": "Tür-015",
+   "width_m": 0.89,
+   "host_wall": "1dDxlQoPT2_OoXM1I9fuQ$",
+   "spaces": [
+    {
+     "guid": "06pIPYtxH80RQ3nZ7QQyNf",
+     "name": "Vorr.",
+     "cls": "room"
+    },
+    {
+     "guid": "0_p7ACXuP1VxneiKtcqubA",
+     "name": "HW",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "06pIPYtxH80RQ3nZ7QQyNf": true,
+    "0_p7ACXuP1VxneiKtcqubA": true
+   }
+  },
+  {
+   "door": "35JjqNAWj4JQ6XU5XQ1GCs",
+   "door_name": "Tür-001",
+   "width_m": 0.96,
+   "host_wall": "38$0k$pmL1c8eBK0FUVwmB",
+   "spaces": [
+    {
+     "guid": "06pIPYtxH80RQ3nZ7QQyNf",
+     "name": "Vorr.",
+     "cls": "room"
+    },
+    {
+     "guid": "3jZsk5m7j9iQ00vVSop8cy",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "06pIPYtxH80RQ3nZ7QQyNf": true,
+    "3jZsk5m7j9iQ00vVSop8cy": true
+   }
+  },
+  {
+   "door": "0yu3TnhyP6YenWNho3Ornk",
+   "door_name": "Tür-001",
+   "width_m": 3.28169,
+   "host_wall": "1_kJYVuSr9J9MmUEZo4ZQt",
+   "spaces": [
+    {
+     "guid": "3jZsk5m7j9iQ00vVSop8cy",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "3jZsk5m7j9iQ00vVSop8cy": true
+   }
+  },
+  {
+   "door": "3Ud7ctOM54UeeZCM0vXC9_",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "1xxCeuQyP7cB$thMqg43A9",
+   "spaces": [
+    {
+     "guid": "19edvl6lL8hBzWjPW3$aJl",
+     "name": "WC",
+     "cls": "room"
+    },
+    {
+     "guid": "3Pz7ETaoTA9QoCEAdZya3D",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "19edvl6lL8hBzWjPW3$aJl": true,
+    "3Pz7ETaoTA9QoCEAdZya3D": true
+   }
+  },
+  {
+   "door": "2GDx0fmSj8getYEh7Sihrk",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "1xxCeuQyP7cB$thMqg43A9",
+   "spaces": [
+    {
+     "guid": "3Pz7ETaoTA9QoCEAdZya3D",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "3QrPUMPbP5yuvU5eYSMWaw",
+     "name": "HW",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "3Pz7ETaoTA9QoCEAdZya3D": true,
+    "3QrPUMPbP5yuvU5eYSMWaw": true
+   }
+  },
+  {
+   "door": "1T51LI8$TAJQoOwtaQre0m",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "0Cxa1GFKPEzBwrkrYKLa0X",
+   "spaces": [
+    {
+     "guid": "1bs1TN8m903QZZdjTP3csa",
+     "name": "Bad",
+     "cls": "room"
+    },
+    {
+     "guid": "1hRh9rUCbDPwLG0KJ2MIvL",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1bs1TN8m903QZZdjTP3csa": true,
+    "1hRh9rUCbDPwLG0KJ2MIvL": true
+   }
+  },
+  {
+   "door": "3oFGXBwwD3_A0LfRDa9aKK",
+   "door_name": "Tür-017",
+   "width_m": 0.99,
+   "host_wall": "1j4kuizN97gw7R$mYmCLb2",
+   "spaces": [
+    {
+     "guid": "1hRh9rUCbDPwLG0KJ2MIvL",
+     "name": "Vorr.",
+     "cls": "room"
+    },
+    {
+     "guid": "3qjIbsfa14Hev3h2cHc10D",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1hRh9rUCbDPwLG0KJ2MIvL": true,
+    "3qjIbsfa14Hev3h2cHc10D": true
+   }
+  },
+  {
+   "door": "1PXhqHZlb11eglYU$yysPh",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "1wq7hPw21Ay9x2mEm4QUFL",
+   "spaces": [
+    {
+     "guid": "1hRh9rUCbDPwLG0KJ2MIvL",
+     "name": "Vorr.",
+     "cls": "room"
+    },
+    {
+     "guid": "1mDF3PHFz6GAcCed3ct7FI",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "1hRh9rUCbDPwLG0KJ2MIvL": true,
+    "1mDF3PHFz6GAcCed3ct7FI": true
+   }
+  },
+  {
+   "door": "0lcxAMiMD82QFjk_Zq3Ws4",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "2MMAeSh5r9lvnw0SJN7DMz",
+   "spaces": [
+    {
+     "guid": "06pIPYtxH80RQ3nZ7QQyNf",
+     "name": "Vorr.",
+     "cls": "room"
+    },
+    {
+     "guid": "1mDF3PHFz6GAcCed3ct7FI",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "06pIPYtxH80RQ3nZ7QQyNf": true,
+    "1mDF3PHFz6GAcCed3ct7FI": true
+   }
+  },
+  {
+   "door": "0SD6W0MPX0SB68tf33Vnyo",
+   "door_name": "Tür-003",
+   "width_m": 1.16,
+   "host_wall": "1Yyfbdo5TAUQ_WwQ1aLbGq",
+   "spaces": [
+    {
+     "guid": "0mUYZag0LEFOQ6qPd3CZ2M",
+     "name": "Aufzug",
+     "cls": "excluded"
+    },
+    {
+     "guid": "1mDF3PHFz6GAcCed3ct7FI",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "0mUYZag0LEFOQ6qPd3CZ2M": true,
+    "1mDF3PHFz6GAcCed3ct7FI": true
+   }
+  },
+  {
+   "door": "05Uy6XEwH8xQ3S6JVqcjn5",
+   "door_name": "Tür-001",
+   "width_m": 1.25,
+   "host_wall": "36IM0nx818dQ0Sd$ZGoxir",
+   "spaces": [
+    {
+     "guid": "1mDF3PHFz6GAcCed3ct7FI",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "1mDF3PHFz6GAcCed3ct7FI": true
+   }
+  },
+  {
+   "door": "1P9IILMp98qP5rdCPf6PoE",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "2YNfDvjpn0Eh4jCBWv9CR8",
+   "spaces": [
+    {
+     "guid": "2M2xoBssb99wj_h46suHMz",
+     "name": "Bad",
+     "cls": "room"
+    },
+    {
+     "guid": "3Pz7ETaoTA9QoCEAdZya3D",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "2M2xoBssb99wj_h46suHMz": true,
+    "3Pz7ETaoTA9QoCEAdZya3D": true
+   }
+  },
+  {
+   "door": "1iytcMWBbDseI2axAoqTQu",
+   "door_name": "Tür-017",
+   "width_m": 0.99,
+   "host_wall": "2pMcEDOXLBXfGLcCuitDFQ",
+   "spaces": [
+    {
+     "guid": "3Pz7ETaoTA9QoCEAdZya3D",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "3qjIbsfa14Hev3h2cHc10D",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "3Pz7ETaoTA9QoCEAdZya3D": true,
+    "3qjIbsfa14Hev3h2cHc10D": true
+   }
+  },
+  {
+   "door": "0m1uZ7DMLCQhOtrC653R0D",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "0qnq1Ttjf73PBxDWwE_rBb",
+   "spaces": [
+    {
+     "guid": "06pIPYtxH80RQ3nZ7QQyNf",
+     "name": "Vorr.",
+     "cls": "room"
+    },
+    {
+     "guid": "2u0my2cevDvPcB4tbPOPmq",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "06pIPYtxH80RQ3nZ7QQyNf": true,
+    "2u0my2cevDvPcB4tbPOPmq": true
+   }
+  },
+  {
+   "door": "1cADxh7N1Ce8VTcmAHezip",
+   "door_name": "Tür-014",
+   "width_m": 0.89,
+   "host_wall": "0qnq1Ttjf73PBxDWwE_rBb",
+   "spaces": [
+    {
+     "guid": "06pIPYtxH80RQ3nZ7QQyNf",
+     "name": "Vorr.",
+     "cls": "room"
+    },
+    {
+     "guid": "0K2y9h$GvAkO_5flBr25I3",
+     "name": "Bad",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "06pIPYtxH80RQ3nZ7QQyNf": true,
+    "0K2y9h$GvAkO_5flBr25I3": true
+   }
+  },
+  {
+   "door": "3QH3pM7UD2Bh4wj14EcP5F",
+   "door_name": "Tür-002",
+   "width_m": 2.0,
+   "host_wall": "36IM0nx818dQ0Sd$ZGoxir",
+   "spaces": [
+    {
+     "guid": "2u0my2cevDvPcB4tbPOPmq",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "2u0my2cevDvPcB4tbPOPmq": true
+   }
+  },
+  {
+   "door": "1eCN6s2if1HhU9_qHhyO1B",
+   "door_name": "Tür-001",
+   "width_m": 3.63198,
+   "host_wall": "1_kJYVuSr9J9MmUEZo4ZQt",
+   "spaces": [
+    {
+     "guid": "0HuOPqQf1CJBw0Ee4ayDlp",
+     "name": "Terrasse",
+     "cls": "excluded"
+    },
+    {
+     "guid": "3qjIbsfa14Hev3h2cHc10D",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0HuOPqQf1CJBw0Ee4ayDlp": false,
+    "3qjIbsfa14Hev3h2cHc10D": true
+   }
+  },
+  {
+   "door": "26ohm8Icb1D9VOwT4TbyXm",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "3zMOJfjTf3_A0H0tDbe1CZ",
+   "spaces": [
+    {
+     "guid": "0HuOPqQf1CJBw0Ee4ayDlp",
+     "name": "Terrasse",
+     "cls": "excluded"
+    },
+    {
+     "guid": "3qjIbsfa14Hev3h2cHc10D",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0HuOPqQf1CJBw0Ee4ayDlp": false,
+    "3qjIbsfa14Hev3h2cHc10D": true
+   }
+  },
+  {
+   "door": "3yXwK5xYf7t8s3Soze6S77",
+   "door_name": "Tür-002",
+   "width_m": 2.0,
+   "host_wall": "3zMOJfjTf3_A0H0tDbe1CZ",
+   "spaces": [
+    {
+     "guid": "0HuOPqQf1CJBw0Ee4ayDlp",
+     "name": "Terrasse",
+     "cls": "excluded"
+    },
+    {
+     "guid": "3qjIbsfa14Hev3h2cHc10D",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0HuOPqQf1CJBw0Ee4ayDlp": false,
+    "3qjIbsfa14Hev3h2cHc10D": true
+   }
+  },
+  {
+   "door": "3edh_vQS94NBX9OCQoEwrX",
+   "door_name": "Tür-001",
+   "width_m": 4.441,
+   "host_wall": "2fl09cazD6uOObLXvsQwF_",
+   "spaces": [
+    {
+     "guid": "2KDJ1MRFfDoBODqhNDWzet",
+     "name": "Müll",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "2KDJ1MRFfDoBODqhNDWzet": true
+   }
+  },
+  {
+   "door": "1anauOsk5ACueiKgHnQbBz",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3y3mh1wFT4PeU$KNmmgmx9",
+   "spaces": [
+    {
+     "guid": "05KnGV$z54U9o$H5vgueGO",
+     "name": "Zimmer",
+     "cls": "room"
+    },
+    {
+     "guid": "2mh9z6Bd99egUGPaY3IDQ5",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "05KnGV$z54U9o$H5vgueGO": true,
+    "2mh9z6Bd99egUGPaY3IDQ5": true
+   }
+  },
+  {
+   "door": "0SYCpW_Nf0y9X_wgJFwrW_",
+   "door_name": "Tür-002",
+   "width_m": 2.0,
+   "host_wall": "1HtCAoIo54K96NGHBQl4DM",
+   "spaces": [
+    {
+     "guid": "23tX$bRfj7YR5tuqWMin34",
+     "name": "Balkon",
+     "cls": "excluded"
+    },
+    {
+     "guid": "2cLbZ_Io54FQOlBSo2fzIJ",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "23tX$bRfj7YR5tuqWMin34": false,
+    "2cLbZ_Io54FQOlBSo2fzIJ": true
+   }
+  },
+  {
+   "door": "2HJbaWBkj5B8yDk5VUCmEU",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3y3mh1wFT4PeU$KNmmgmx9",
+   "spaces": [
+    {
+     "guid": "2cLbZ_Io54FQOlBSo2fzIJ",
+     "name": "Zimmer",
+     "cls": "room"
+    },
+    {
+     "guid": "2mh9z6Bd99egUGPaY3IDQ5",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "2cLbZ_Io54FQOlBSo2fzIJ": true,
+    "2mh9z6Bd99egUGPaY3IDQ5": true
+   }
+  },
+  {
+   "door": "30Z6sufwn0MeKGJFSKENkF",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "10531jDSz6YfmtNnkhSh0J",
+   "spaces": [
+    {
+     "guid": "3mnSox3bP7qBDaxAigrzkz",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "3rFnAI2hT1y8lDFW1BFK95",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "3mnSox3bP7qBDaxAigrzkz": true,
+    "3rFnAI2hT1y8lDFW1BFK95": true
+   }
+  },
+  {
+   "door": "3Oi9XTn_nBOx6hRptpPQ7_",
+   "door_name": "Tür-015",
+   "width_m": 0.89,
+   "host_wall": "2IamUxwvDAQeFJyGMogf90",
+   "spaces": [
+    {
+     "guid": "3_Nw$RjYLAI8EdErBS$Saj",
+     "name": "Vorr.",
+     "cls": "room"
+    },
+    {
+     "guid": "3wjjRFJMrAowmm2msLcMjy",
+     "name": "HW",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "3_Nw$RjYLAI8EdErBS$Saj": true,
+    "3wjjRFJMrAowmm2msLcMjy": true
+   }
+  },
+  {
+   "door": "1UqsI99tr6_BDaD5DuchhS",
+   "door_name": "Tür-001",
+   "width_m": 0.96,
+   "host_wall": "3Ef6V7I9jDQgtBs498szhl",
+   "spaces": [
+    {
+     "guid": "0T_j7vaDLC_OW5Kx5zR93U",
+     "name": "Wohnküche",
+     "cls": "room"
+    },
+    {
+     "guid": "3_Nw$RjYLAI8EdErBS$Saj",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0T_j7vaDLC_OW5Kx5zR93U": true,
+    "3_Nw$RjYLAI8EdErBS$Saj": true
+   }
+  },
+  {
+   "door": "2zcBEYZHf1B8hE54lkJEUY",
+   "door_name": "Tür-001",
+   "width_m": 3.22,
+   "host_wall": "0eQ04cQX59GfjuPSSUiAPl",
+   "spaces": [
+    {
+     "guid": "0T_j7vaDLC_OW5Kx5zR93U",
+     "name": "Wohnküche",
+     "cls": "room"
+    },
+    {
+     "guid": "3icrQzZ9TE9PQ1539Wsriu",
+     "name": "Balkon",
+     "cls": "excluded"
+    }
+   ],
+   "geometric_check": {
+    "0T_j7vaDLC_OW5Kx5zR93U": true,
+    "3icrQzZ9TE9PQ1539Wsriu": false
+   }
+  },
+  {
+   "door": "3S0hxazVX5NOC82Dh5eXzL",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3JcK2P6LH1vPS0lXpoSNLu",
+   "spaces": [
+    {
+     "guid": "0iiG7mvLDCpuTwVtElcNBi",
+     "name": "WC",
+     "cls": "room"
+    },
+    {
+     "guid": "3mnSox3bP7qBDaxAigrzkz",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "0iiG7mvLDCpuTwVtElcNBi": true,
+    "3mnSox3bP7qBDaxAigrzkz": true
+   }
+  },
+  {
+   "door": "29yGMA13f41RtkwgG6IyK3",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3JcK2P6LH1vPS0lXpoSNLu",
+   "spaces": [
+    {
+     "guid": "0nUsYnUirCfuADQRrU9jNl",
+     "name": "HW",
+     "cls": "room"
+    },
+    {
+     "guid": "3mnSox3bP7qBDaxAigrzkz",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "0nUsYnUirCfuADQRrU9jNl": true,
+    "3mnSox3bP7qBDaxAigrzkz": true
+   }
+  },
+  {
+   "door": "2ayL4oHIv1TflyroSfyLg7",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "1LC_31lwDEphcqA$opn$so",
+   "spaces": [
+    {
+     "guid": "1LFLBHb1b2R9SyenDUrwjX",
+     "name": "Bad",
+     "cls": "room"
+    },
+    {
+     "guid": "2mh9z6Bd99egUGPaY3IDQ5",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1LFLBHb1b2R9SyenDUrwjX": true,
+    "2mh9z6Bd99egUGPaY3IDQ5": true
+   }
+  },
+  {
+   "door": "0gbq8_Sp9AahJCxQtIEB89",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "1awfwuYon9aR6I6jKaPN6c",
+   "spaces": [
+    {
+     "guid": "0Md_qk5wn4RRzuOEPx8h$j",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "2mh9z6Bd99egUGPaY3IDQ5",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0Md_qk5wn4RRzuOEPx8h$j": true,
+    "2mh9z6Bd99egUGPaY3IDQ5": true
+   }
+  },
+  {
+   "door": "0VaFEDquHDyepQSamQCaXL",
+   "door_name": "Tür-017",
+   "width_m": 0.99,
+   "host_wall": "3qg9Kg0xL3DfdjYt1OlmG3",
+   "spaces": [
+    {
+     "guid": "2AxXfbQI17fh5cLNajE0Pq",
+     "name": "Wohnküche",
+     "cls": "room"
+    },
+    {
+     "guid": "2mh9z6Bd99egUGPaY3IDQ5",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "2AxXfbQI17fh5cLNajE0Pq": true,
+    "2mh9z6Bd99egUGPaY3IDQ5": true
+   }
+  },
+  {
+   "door": "3_oCsCVhL23OEGiqbRFgag",
+   "door_name": "Tür-003",
+   "width_m": 1.16,
+   "host_wall": "3$si6FGrb1_92lu4$TWuXF",
+   "spaces": [
+    {
+     "guid": "0Md_qk5wn4RRzuOEPx8h$j",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "21yBcpaB90Gh_S0sKIsAIw",
+     "name": "Aufzug",
+     "cls": "excluded"
+    }
+   ],
+   "geometric_check": {
+    "0Md_qk5wn4RRzuOEPx8h$j": true,
+    "21yBcpaB90Gh_S0sKIsAIw": true
+   }
+  },
+  {
+   "door": "0smNbC9RT63hQYTR9a9HkR",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "3JURkm6gDES9BLU_fYCj4R",
+   "spaces": [
+    {
+     "guid": "0Md_qk5wn4RRzuOEPx8h$j",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "3_Nw$RjYLAI8EdErBS$Saj",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0Md_qk5wn4RRzuOEPx8h$j": true,
+    "3_Nw$RjYLAI8EdErBS$Saj": true
+   }
+  },
+  {
+   "door": "3ggSY5mOb3mgVgQZnGutGc",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3bBmCt_bvAWxh5DQeRDw6N",
+   "spaces": [
+    {
+     "guid": "1m98yhs2X4mQSn$PNRBnqx",
+     "name": "Bad",
+     "cls": "room"
+    },
+    {
+     "guid": "3mnSox3bP7qBDaxAigrzkz",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "1m98yhs2X4mQSn$PNRBnqx": true,
+    "3mnSox3bP7qBDaxAigrzkz": true
+   }
+  },
+  {
+   "door": "0MRViuvUvF4Bk2_8VlNJRb",
+   "door_name": "Tür-017",
+   "width_m": 0.99,
+   "host_wall": "15b8hMYtf0bQrCpin_gUyu",
+   "spaces": [
+    {
+     "guid": "2AxXfbQI17fh5cLNajE0Pq",
+     "name": "Wohnküche",
+     "cls": "room"
+    },
+    {
+     "guid": "3mnSox3bP7qBDaxAigrzkz",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "2AxXfbQI17fh5cLNajE0Pq": true,
+    "3mnSox3bP7qBDaxAigrzkz": true
+   }
+  },
+  {
+   "door": "3_GNzLU8rECfWVRlwuyWYL",
+   "door_name": "Tür-014",
+   "width_m": 0.89,
+   "host_wall": "2FYKZEHDX19vx9ScwwgGlS",
+   "spaces": [
+    {
+     "guid": "2sFHBf0C93mO9_16V$BtG$",
+     "name": "Bad",
+     "cls": "room"
+    },
+    {
+     "guid": "3_Nw$RjYLAI8EdErBS$Saj",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "2sFHBf0C93mO9_16V$BtG$": true,
+    "3_Nw$RjYLAI8EdErBS$Saj": true
+   }
+  },
+  {
+   "door": "1ugOa3CV1EQO8G8YZI58Pf",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "2FYKZEHDX19vx9ScwwgGlS",
+   "spaces": [
+    {
+     "guid": "1Mt10mW$r50xXAlVv3oUHS",
+     "name": "Zimmer",
+     "cls": "room"
+    },
+    {
+     "guid": "3_Nw$RjYLAI8EdErBS$Saj",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1Mt10mW$r50xXAlVv3oUHS": true,
+    "3_Nw$RjYLAI8EdErBS$Saj": true
+   }
+  },
+  {
+   "door": "0qXrDJXxH88gEV_WqBBVbf",
+   "door_name": "Tür-001",
+   "width_m": 3.63198,
+   "host_wall": "1HtCAoIo54K96NGHBQl4DM",
+   "spaces": [
+    {
+     "guid": "23tX$bRfj7YR5tuqWMin34",
+     "name": "Balkon",
+     "cls": "excluded"
+    },
+    {
+     "guid": "2AxXfbQI17fh5cLNajE0Pq",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "23tX$bRfj7YR5tuqWMin34": false,
+    "2AxXfbQI17fh5cLNajE0Pq": true
+   }
+  },
+  {
+   "door": "2Kr68t4in3SvqdT92cUOHY",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "0DSbcpDZb7GRnsgXNK5ZUQ",
+   "spaces": [
+    {
+     "guid": "3KlwidggL4cvD9MNVZ8q0B",
+     "name": "Vorr.",
+     "cls": "room"
+    },
+    {
+     "guid": "3iCBIg2y94geNw5dgD_Yh6",
+     "name": "Zimmer",
+     "cls": "excluded"
+    }
+   ],
+   "geometric_check": {
+    "3KlwidggL4cvD9MNVZ8q0B": true,
+    "3iCBIg2y94geNw5dgD_Yh6": false
+   }
+  },
+  {
+   "door": "032XrDE3DBR9$KtvfkNqaH",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "2ft479EJHBh8$mWsFFUP7t",
+   "spaces": [
+    {
+     "guid": "0khZEyN6f8heJWwZ0GrdK4",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "2XCu2s_hfAMgQrv1sfHNc4",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0khZEyN6f8heJWwZ0GrdK4": true,
+    "2XCu2s_hfAMgQrv1sfHNc4": true
+   }
+  },
+  {
+   "door": "3K7_Di5ZX5x8g$CfTWFeoZ",
+   "door_name": "Tür-015",
+   "width_m": 0.89,
+   "host_wall": "3NYfeg_v53$vJozpQl4URo",
+   "spaces": [
+    {
+     "guid": "2ochS5m1D4wwEnNoYjBxAt",
+     "name": "HW",
+     "cls": "room"
+    },
+    {
+     "guid": "3MCfTULCLDEhFPqWN_Fkp$",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "2ochS5m1D4wwEnNoYjBxAt": true,
+    "3MCfTULCLDEhFPqWN_Fkp$": true
+   }
+  },
+  {
+   "door": "1USwKjoGn61gJV5_Z09zyt",
+   "door_name": "Tür-001",
+   "width_m": 3.22,
+   "host_wall": "0JaCWFm_jAYhYFPmxD0hiB",
+   "spaces": [
+    {
+     "guid": "296QwBr4X949BqauNAZK11",
+     "name": "Wohnküche",
+     "cls": "excluded"
+    },
+    {
+     "guid": "2rXqbtL4rFBuIQ8Y1N3U_I",
+     "name": "Balkon",
+     "cls": "excluded"
+    }
+   ],
+   "geometric_check": {
+    "296QwBr4X949BqauNAZK11": false,
+    "2rXqbtL4rFBuIQ8Y1N3U_I": false
+   }
+  },
+  {
+   "door": "15aLJVPRz5gwPwBrtco8qx",
+   "door_name": "Tür-001",
+   "width_m": 0.96,
+   "host_wall": "13TPwTB1L1sR7xnjvGkMAK",
+   "spaces": [
+    {
+     "guid": "296QwBr4X949BqauNAZK11",
+     "name": "Wohnküche",
+     "cls": "excluded"
+    },
+    {
+     "guid": "3MCfTULCLDEhFPqWN_Fkp$",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "296QwBr4X949BqauNAZK11": false,
+    "3MCfTULCLDEhFPqWN_Fkp$": true
+   }
+  },
+  {
+   "door": "0cwZJIrwb43QKdUqMzYso8",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3QlEejBWjElP9RjWc0cZRZ",
+   "spaces": [
+    {
+     "guid": "0khZEyN6f8heJWwZ0GrdK4",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "1a1utn_R9AbwZkEYJvDfSO",
+     "name": "WC",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0khZEyN6f8heJWwZ0GrdK4": true,
+    "1a1utn_R9AbwZkEYJvDfSO": true
+   }
+  },
+  {
+   "door": "2Byu3jVbfF8Pw58aG1MwHD",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3QlEejBWjElP9RjWc0cZRZ",
+   "spaces": [
+    {
+     "guid": "0khZEyN6f8heJWwZ0GrdK4",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "0m7cNpm_550Ql$EJi5Pmf4",
+     "name": "HW",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0khZEyN6f8heJWwZ0GrdK4": true,
+    "0m7cNpm_550Ql$EJi5Pmf4": true
+   }
+  },
+  {
+   "door": "3IT14xanP0ORCTh5_HDA5M",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "3A9vhe6qj6yfHFS5BTAPEq",
+   "spaces": [
+    {
+     "guid": "01TRCmBNX52e8lxTLy5tq_",
+     "name": "Bad",
+     "cls": "room"
+    },
+    {
+     "guid": "3KlwidggL4cvD9MNVZ8q0B",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "01TRCmBNX52e8lxTLy5tq_": true,
+    "3KlwidggL4cvD9MNVZ8q0B": true
+   }
+  },
+  {
+   "door": "3rOT8xp3D52QfhA$b2W_he",
+   "door_name": "Tür-017",
+   "width_m": 0.99,
+   "host_wall": "1WSy6ubZDCFhl1EMLW1JhZ",
+   "spaces": [
+    {
+     "guid": "12wAJSCVD7ER7s0hVPAfnz",
+     "name": "Wohnküche",
+     "cls": "room"
+    },
+    {
+     "guid": "3KlwidggL4cvD9MNVZ8q0B",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "12wAJSCVD7ER7s0hVPAfnz": true,
+    "3KlwidggL4cvD9MNVZ8q0B": true
+   }
+  },
+  {
+   "door": "2u6jQd7rT8BwTmwPlkbh18",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "2zFWZSmqX8TAvB36x7NuT0",
+   "spaces": [
+    {
+     "guid": "1xFhgXylX3vg9kzGu1wdRl",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "3KlwidggL4cvD9MNVZ8q0B",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1xFhgXylX3vg9kzGu1wdRl": true,
+    "3KlwidggL4cvD9MNVZ8q0B": true
+   }
+  },
+  {
+   "door": "2HDUsrvmj78eQUXPM_T4sZ",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "23aSAhMFH8Qgnn$lCPluPs",
+   "spaces": [
+    {
+     "guid": "1xFhgXylX3vg9kzGu1wdRl",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "3MCfTULCLDEhFPqWN_Fkp$",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1xFhgXylX3vg9kzGu1wdRl": true,
+    "3MCfTULCLDEhFPqWN_Fkp$": true
+   }
+  },
+  {
+   "door": "3AvwXisHr1uQlPwHmhGJaM",
+   "door_name": "Tür-003",
+   "width_m": 1.16,
+   "host_wall": "1M_BlhHXbDU8ivjW02E7Gg",
+   "spaces": [
+    {
+     "guid": "1xFhgXylX3vg9kzGu1wdRl",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "1xFhgXylX3vg9kzGu1wdRl": true
+   }
+  },
+  {
+   "door": "0Lk5KUtVP0qwBXDcFhl5ex",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "2b$B_Zi8D4_f6Y1ge5PzS_",
+   "spaces": [
+    {
+     "guid": "0khZEyN6f8heJWwZ0GrdK4",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "3oaQDUQar4d9ubpQxLywwo",
+     "name": "Bad",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0khZEyN6f8heJWwZ0GrdK4": true,
+    "3oaQDUQar4d9ubpQxLywwo": true
+   }
+  },
+  {
+   "door": "1vhs3noab8Ne$Ih84F_MoA",
+   "door_name": "Tür-017",
+   "width_m": 0.99,
+   "host_wall": "19kS4qkqzCY843PpdpO_K0",
+   "spaces": [
+    {
+     "guid": "0khZEyN6f8heJWwZ0GrdK4",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "12wAJSCVD7ER7s0hVPAfnz",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0khZEyN6f8heJWwZ0GrdK4": true,
+    "12wAJSCVD7ER7s0hVPAfnz": true
+   }
+  },
+  {
+   "door": "3bAhDm7LTAtvyp6uH0E7U2",
+   "door_name": "Tür-014",
+   "width_m": 0.89,
+   "host_wall": "08F0hFpKr0HxYyIFq$Qqo6",
+   "spaces": [
+    {
+     "guid": "2vz1tjmXv4CPhxpgEdekDm",
+     "name": "Bad",
+     "cls": "room"
+    },
+    {
+     "guid": "3MCfTULCLDEhFPqWN_Fkp$",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "2vz1tjmXv4CPhxpgEdekDm": true,
+    "3MCfTULCLDEhFPqWN_Fkp$": true
+   }
+  },
+  {
+   "door": "0yNeRArdX6FAKbpyucDjRx",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "08F0hFpKr0HxYyIFq$Qqo6",
+   "spaces": [
+    {
+     "guid": "05EQt9n318cenZnuAXclI3",
+     "name": "Zimmer",
+     "cls": "excluded"
+    },
+    {
+     "guid": "3MCfTULCLDEhFPqWN_Fkp$",
+     "name": "Vorr.",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "05EQt9n318cenZnuAXclI3": false,
+    "3MCfTULCLDEhFPqWN_Fkp$": true
+   }
+  },
+  {
+   "door": "2yBMOhzzX9VgOIUxAiefCC",
+   "door_name": "Tür-001",
+   "width_m": 3.63198,
+   "host_wall": "1kA1rpodD7mwhe5dccGiQT",
+   "spaces": [
+    {
+     "guid": "12wAJSCVD7ER7s0hVPAfnz",
+     "name": "Wohnküche",
+     "cls": "room"
+    },
+    {
+     "guid": "3LsJ8fXGnEUe3GE2xNrT3R",
+     "name": "Balkon",
+     "cls": "excluded"
+    }
+   ],
+   "geometric_check": {
+    "12wAJSCVD7ER7s0hVPAfnz": true,
+    "3LsJ8fXGnEUe3GE2xNrT3R": false
+   }
+  },
+  {
+   "door": "2QZnxpodjFVPFsZ6jOVIBS",
+   "door_name": "Tür-001",
+   "width_m": 1.1,
+   "host_wall": "0trpVRVO5Ed9q2dETETbya",
+   "spaces": [
+    {
+     "guid": "0x18s_7f985hp8DCVNPiDP",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "0x18s_7f985hp8DCVNPiDP": true,
+    "1ytdm3Hbv7hgXXk8NHUpwE": true
+   }
+  },
+  {
+   "door": "1DeUTKWvf1GRJbchYOFcwF",
+   "door_name": "Tür-002",
+   "width_m": 2.0,
+   "host_wall": "00RT21wGLC1BMeB3T8xyri",
+   "spaces": [
+    {
+     "guid": "2tz1NpDRP6rPsdfiT6XjoL",
+     "name": "Terrasse",
+     "cls": "excluded"
+    },
+    {
+     "guid": "3HXPWWm399QxgykeoqSQTp",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "2tz1NpDRP6rPsdfiT6XjoL": false,
+    "3HXPWWm399QxgykeoqSQTp": true
+   }
+  },
+  {
+   "door": "1vaJXlGlr3Xwtu34tMMDL4",
+   "door_name": "Tür-001",
+   "width_m": 3.63198,
+   "host_wall": "2873vw8Db3vgAAZpu2KStL",
+   "spaces": [
+    {
+     "guid": "34vSCPI4T5zRhpEuzSGKS1",
+     "name": "Terrasse",
+     "cls": "excluded"
+    },
+    {
+     "guid": "3HXPWWm399QxgykeoqSQTp",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "34vSCPI4T5zRhpEuzSGKS1": false,
+    "3HXPWWm399QxgykeoqSQTp": true
+   }
+  },
+  {
+   "door": "1KWwjlg4H5f9qOCxRX_S5N",
+   "door_name": "Tür-021",
+   "width_m": 0.89,
+   "host_wall": "1RUxHawJD3hf66adM_h0Jo",
+   "spaces": [
+    {
+     "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "3HXPWWm399QxgykeoqSQTp",
+     "name": "Wohnküche",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1ytdm3Hbv7hgXXk8NHUpwE": true,
+    "3HXPWWm399QxgykeoqSQTp": true
+   }
+  },
+  {
+   "door": "2Yu6TYei18fhRcPu4mPLl3",
+   "door_name": "Tür-018",
+   "width_m": 0.89,
+   "host_wall": "0rJes8jeP26uAPvIQ_GFjQ",
+   "spaces": [
+    {
+     "guid": "0RylawvdD08g1dPNppLJ2h",
+     "name": "HW",
+     "cls": "excluded"
+    },
+    {
+     "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+     "name": "Gang",
+     "cls": "corridor"
+    }
+   ],
+   "geometric_check": {
+    "0RylawvdD08g1dPNppLJ2h": true,
+    "1ytdm3Hbv7hgXXk8NHUpwE": true
+   }
+  },
+  {
+   "door": "2yf53EbDPALhmcBJHNNT_j",
+   "door_name": "Tür-020",
+   "width_m": 0.89,
+   "host_wall": "24b0Rd_xP4FAw_B1IfVXZT",
+   "spaces": [
+    {
+     "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "3d4LthDOn2nP28WhPcTEK7",
+     "name": "Bad",
+     "cls": "excluded"
+    }
+   ],
+   "geometric_check": {
+    "1ytdm3Hbv7hgXXk8NHUpwE": true,
+    "3d4LthDOn2nP28WhPcTEK7": false
+   }
+  },
+  {
+   "door": "0H7sej_ZT3cfTLMATdy9a1",
+   "door_name": "Tür-019",
+   "width_m": 0.89,
+   "host_wall": "2i9ldfA$LBLuOUTRdTUa8j",
+   "spaces": [
+    {
+     "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "29jDs_nhX2yeGZuzPeddQk",
+     "name": "WC",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1ytdm3Hbv7hgXXk8NHUpwE": true,
+    "29jDs_nhX2yeGZuzPeddQk": true
+   }
+  },
+  {
+   "door": "2BO4ja23PC2hatH_3r_QII",
+   "door_name": "Tür-017",
+   "width_m": 0.89,
+   "host_wall": "2CqMJZlLn3ou6Dy7kJcSbw",
+   "spaces": [
+    {
+     "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "2mCIUTQaf90A7q$Ll6Ud14",
+     "name": "Zimmer",
+     "cls": "excluded"
+    }
+   ],
+   "geometric_check": {
+    "1ytdm3Hbv7hgXXk8NHUpwE": true,
+    "2mCIUTQaf90A7q$Ll6Ud14": false
+   }
+  },
+  {
+   "door": "01E2wUThj4lBSd9r_vrNTF",
+   "door_name": "Tür-016",
+   "width_m": 0.89,
+   "host_wall": "0VInEHj797HONGGrMYuQiu",
+   "spaces": [
+    {
+     "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+     "name": "Gang",
+     "cls": "corridor"
+    },
+    {
+     "guid": "3ckEsz8DnBOuVUUaYnCHYG",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "1ytdm3Hbv7hgXXk8NHUpwE": true,
+    "3ckEsz8DnBOuVUUaYnCHYG": true
+   }
+  },
+  {
+   "door": "18pn5_7oT7t85rFiysn_Ai",
+   "door_name": "Tür-002",
+   "width_m": 2.0,
+   "host_wall": "0bM$GUnvv9IxeCAnUqoe7Q",
+   "spaces": [
+    {
+     "guid": "0AQIJ$EuDBOQBkBG6LzxHI",
+     "name": "Terrasse",
+     "cls": "excluded"
+    },
+    {
+     "guid": "3ckEsz8DnBOuVUUaYnCHYG",
+     "name": "Zimmer",
+     "cls": "room"
+    }
+   ],
+   "geometric_check": {
+    "0AQIJ$EuDBOQBkBG6LzxHI": false,
+    "3ckEsz8DnBOuVUUaYnCHYG": true
+   }
+  }
+ ]
+}

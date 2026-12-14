@@ -1,0 +1,106 @@
+{
+ "pointer_in_hand": {
+  "I1": {
+   "primary": {
+    "pointer": {
+     "n": 20,
+     "of": 35,
+     "rate": 0.571
+    },
+    "room_fetched": 3,
+    "host_wall_fetched": 9,
+    "host_wall_related_queried": 3,
+    "corridor_related_returned": 19,
+    "id_in_any_result": 25,
+    "unscoreable": 0
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 20,
+     "of": 34,
+     "rate": 0.588
+    },
+    "room_fetched": 3,
+    "host_wall_fetched": 9,
+    "host_wall_related_queried": 3,
+    "corridor_related_returned": 19,
+    "id_in_any_result": 24,
+    "unscoreable": 0
+   },
+   "route_far": {
+    "pointer": {
+     "n": 0,
+     "of": 1,
+     "rate": 0.0
+    },
+    "room_fetched": 0,
+    "host_wall_fetched": 0,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 0,
+    "id_in_any_result": 1,
+    "unscoreable": 0
+   }
+  },
+  "I2": {
+   "primary": {
+    "pointer": {
+     "n": 7,
+     "of": 8,
+     "rate": 0.875
+    },
+    "room_fetched": 2,
+    "host_wall_fetched": 1,
+    "host_wall_related_queried": 2,
+    "corridor_related_returned": 7,
+    "id_in_any_result": 7,
+    "unscoreable": 0
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 7,
+     "of": 8,
+     "rate": 0.875
+    },
+    "room_fetched": 2,
+    "host_wall_fetched": 1,
+    "host_wall_related_queried": 2,
+    "corridor_related_returned": 7,
+    "id_in_any_result": 7,
+    "unscoreable": 0
+   },
+   "route_far": {
+    "pointer": {
+     "n": 0,
+     "of": 0,
+     "rate": null
+    },
+    "room_fetched": 0,
+    "host_wall_fetched": 0,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 0,
+    "id_in_any_result": 0,
+    "unscoreable": 0
+   }
+  }
+ },
+ "answer_lost": {
+  "I1": {
+   "n_unscoreable": 0,
+   "flip_id_in_reasoning": 0,
+   "flip_id_not_in_reasoning": 0,
+   "control_no_flip": 0,
+   "final_content_empty": 0,
+   "episodes": []
+  },
+  "I2": {
+   "n_unscoreable": 1,
+   "flip_id_in_reasoning": 0,
+   "flip_id_not_in_reasoning": 0,
+   "control_no_flip": 1,
+   "final_content_empty": 0,
+   "episodes": [
+    "H06_ctrl_route_2hop k1"
+   ]
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "configs": {
+  "F8MTP": {
+   "generate_seconds": 3564,
+   "all": {
+    "n": 92,
+    "premature": 3,
+    "rate": 0.033,
+    "length": 4,
+    "stop_with_answer": 85,
+    "contexts_with_premature": 3,
+    "premature_stop_reasons": [
+     "None"
+    ],
+    "premature_last_tokens": [
+     248046
+    ],
+    "mean_tokens": 25559
+   },
+   "MR48": {
+    "n": 52,
+    "premature": 0,
+    "rate": 0.0,
+    "length": 0,
+    "stop_with_answer": 52,
+    "contexts_with_premature": 0,
+    "premature_stop_reasons": [],
+    "premature_last_tokens": [],
+    "mean_tokens": 8376
+   },
+   "TWP": {
+    "n": 40,
+    "premature": 3,
+    "rate": 0.075,
+    "length": 4,
+    "stop_with_answer": 33,
+    "contexts_with_premature": 3,
+    "premature_stop_reasons": [
+     "None"
+    ],
+    "premature_last_tokens": [
+     248046
+    ],
+    "mean_tokens": 47896
+   }
+  },
+  "F8": {
+   "generate_seconds": 7445,
+   "all": {
+    "n": 92,
+    "premature": 1,
+    "rate": 0.011,
+    "length": 4,
+    "stop_with_answer": 87,
+    "contexts_with_premature": 1,
+    "premature_stop_reasons": [
+     "None"
+    ],
+    "premature_last_tokens": [
+     248046
+    ],
+    "mean_tokens": 26706
+   },
+   "MR48": {
+    "n": 52,
+    "premature": 0,
+    "rate": 0.0,
+    "length": 1,
+    "stop_with_answer": 51,
+    "contexts_with_premature": 0,
+    "premature_stop_reasons": [],
+    "premature_last_tokens": [],
+    "mean_tokens": 10554
+   },
+   "TWP": {
+    "n": 40,
+    "premature": 1,
+    "rate": 0.025,
+    "length": 3,
+    "stop_with_answer": 36,
+    "contexts_with_premature": 1,
+    "premature_stop_reasons": [
+     "None"
+    ],
+    "premature_last_tokens": [
+     248046
+    ],
+    "mean_tokens": 47704
+   }
+  }
+ },
+ "tests": {
+  "all": {
+   "table": [
+    [
+     3,
+     89
+    ],
+    [
+     1,
+     91
+    ]
+   ],
+   "fisher_two_sided_p": 0.6208676750294357
+  },
+  "MR48": {
+   "table": [
+    [
+     0,
+     52
+    ],
+    [
+     0,
+     52
+    ]
+   ],
+   "fisher_two_sided_p": 1.0
+  },
+  "TWP": {
+   "table": [
+    [
+     3,
+     37
+    ],
+    [
+     1,
+     39
+    ]
+   ],
+   "fisher_two_sided_p": 0.6153213874732862
+  }
+ }
+}

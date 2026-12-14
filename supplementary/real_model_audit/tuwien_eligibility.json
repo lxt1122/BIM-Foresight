@@ -1,0 +1,6900 @@
+{
+ "model": "TU Wien prepared",
+ "prepared_sha256": "ac3ba702ced52f789c1aa4115e91a82c8a0dd27af774cdc68810c68c477bb1d4",
+ "rule": "Edit eligibility of the prepared TU Wien model -> tuwien_eligibility.json (offline). Item mining must use it.\n\n  python supplementary/real_model_audit/mining/eligibility.py      # after prepare.py, validate.py fidelity, curate.py\n\nWall reasons (any own reason excludes the wall):\n  kept        not regenerated (no Axis): delivered geometry\n  gate        fidelity gate fails (validate.py fidelity: own wall + joined partners vs delivered, net geometry)\n  E1          non-uniform wall turned into a straight uniform stack: curved axis, total vs Qto Width > 5 mm,\n              build-up or wall length varying with height, top varying along the wall by > 0.05 m, overlapping parts\n  E2          ambiguous join end: downgraded L->T or dropped second candidate (localized to that end), a written\n              join without finite face contact (<= 5 mm) at the cut height, a T-end already off the partner's finite\n              axis at rest (> 5 mm), or an unjoined same-storey wall touching the end (<= 20 mm)\n  E3          same-storey interior crossing (sections overlap > 1 cm2 at the wall's cut height, no authored join)\n              or collinear continuation (parallel centre lines <= 20 mm apart, ends <= 50 mm apart)\n  E5          wall face meets an IfcVirtualElement endpoint perpendicularly (static virtual divider does not follow\n              an outward move)\n\nPartner validity (local, replacing blanket contagion): moving W regenerates W and each joined partner P. A partner P\nblocks W only when P cannot be cleanly regenerated (kept, curved/overlap/height-varying E1, or top dropping within\n0.20 m of P's cut height) OR when P has a gate/E2/E3 defect within LOCAL_R m of the W-P junction. A defect at P's\nfar end does not block W.\n\nRoom baseline area rule: a room can carry a scored area-based item only if its prepared-vs-delivered re-derived area\nerror (`area_err_vs_delivered_m2`) is strictly smaller than the item's margin on that check (`room_area_margin_ok`),\nso baseline preparation error cannot cross the rule threshold.\n\nJunction flag E4 (unset layer Priority): assigning heterogeneous priorities globally triggers an IfcOpenShell 0.9.0\nmulti-ATPATH notch defect. A wall is counted as E4-affected whenever W OR any joined (regenerated) partner has an E4\njunction. Priority variants can shift baseline room areas (up to 0.021 m2 on WC corners) and corner ownership even when\ndelta-A is invariant, so item mining must run `e4_rule_outcomes_match` to compare actual rule outcomes (before and\nafter, on every affected room and corridor) across all E4_PRIORITY_MAPS variants, not delta-A alone.\n\nCorridor coverage is reported three ways (never as a single \"9/9 editable\"): (1) baseline_reproduced (re-derived\nwithin 5 %, actually <= 0.01 %); (2) with_editable_wall (>= 1 editable bounding wall with > 0.5 m contact); and\n(3) exercised_by_admitted_sweep (|dA| > 0.001 m2 in an admitted, opening-clear +0.20 m Check-2 sweep; raw geom_pass\ncount including opening-aperture-flagged edits is also reported).",
+ "e4_mode": "item_level_rule_outcome_check",
+ "room_area_margin_rule": "area_err_vs_delivered_m2 < item_margin_m2",
+ "counts": {
+  "walls": 298,
+  "walls_with_reason": 189,
+  "walls_editable": 73,
+  "walls_editable_excluding_e4": 26,
+  "walls_editable_own_e4": 38,
+  "walls_editable_partner_only_e4": 9,
+  "walls_per_reason": {
+   "E1": 74,
+   "E2": 117,
+   "E5": 13,
+   "gate": 64,
+   "E3": 54,
+   "kept": 2
+  },
+  "e4_junctions": 121,
+  "crossings": 6,
+  "continuations": 24,
+  "curated_rooms": 46,
+  "rooms_with_an_editable_wall": 41,
+  "max_room_area_err_vs_delivered_m2": 0.03781,
+  "corridors": 9,
+  "corridors_baseline_reproduced": 9,
+  "corridors_with_editable_wall": 5,
+  "corridors_exercised_by_admitted_sweep": 1,
+  "corridors_exercised_by_admitted_sweep_incl_aperture_flagged": 4
+ },
+ "walls": {
+  "0$9G8E$O966h2q47XUkqwZ": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: other: difference along the wall (see plot)"
+   ],
+   "partners_blocking": [
+    "0Qa2WqrgLC08bMBPO8Yr9g",
+    "38qz39JnvByxgChS0RZYml"
+   ],
+   "partners_with_far_reasons": [
+    "2ybLYnqDX4suzssUzbhCss"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0$HwS4w$jBH92p$P3rdwi9": {
+   "name": "Wand-013",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 0eQ04cQX59GfjuPSSUiAPl ATSTART -> 0$HwS4w$jBH92p$P3rdwi9)",
+    "E3: collinear continuation of 1IfXYrgi96KOB346lEJOrW without an authored join"
+   ],
+   "partners_blocking": [
+    "3wymKDV3v4ev3jABkJ94rW"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "37g4UVprHEEvAiE2llYeRQ",
+    "3wymKDV3v4ev3jABkJ94rW"
+   ]
+  },
+  "0$W0_xzQvEmvK7226EPf3Y": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 0$W0_xzQvEmvK7226EPf3Y ATSTART -> 3Pvbr_mln5Zw4Tfr2KfIOV)",
+    "E3: collinear continuation of 1NiGrt1iP8cu5e3R0JKjtp without an authored join",
+    "E3: collinear continuation of 0al5RVX050duHvoCY6VRHm without an authored join"
+   ],
+   "partners_blocking": [
+    "14L239vBv8YhUp12jyC70U",
+    "3Pvbr_mln5Zw4Tfr2KfIOV"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "14L239vBv8YhUp12jyC70U",
+    "3Pvbr_mln5Zw4Tfr2KfIOV"
+   ]
+  },
+  "00RT21wGLC1BMeB3T8xyri": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 0lt$ZMQWnDQfqw6ZhH01MU ATSTART -> 00RT21wGLC1BMeB3T8xyri)"
+   ],
+   "partners_blocking": [
+    "0lt$ZMQWnDQfqw6ZhH01MU"
+   ],
+   "partners_with_far_reasons": [
+    "00nQ5LkTX1M9pDO2HeMcYP"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0lt$ZMQWnDQfqw6ZhH01MU"
+   ]
+  },
+  "00nQ5LkTX1M9pDO2HeMcYP": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.086 m (regenerated flat; min top +0.78 m vs cut)"
+   ],
+   "partners_blocking": [
+    "00RT21wGLC1BMeB3T8xyri"
+   ],
+   "partners_with_far_reasons": [
+    "3mWd4C2fv0VuLoW70RRhsB"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "00RT21wGLC1BMeB3T8xyri"
+   ]
+  },
+  "02GnA6rPP05Q8CiwPZ5UlE": {
+   "name": "Wand-008",
+   "editable": false,
+   "reasons": [
+    "E2: unjoined wall 3hjMfYofbCKPKxCty6n_LL touches end (gap 0.000 m)",
+    "E3: interior crossing with unjoined 3hjMfYofbCKPKxCty6n_LL (0.001 m2 overlap)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "05iKAfk$n5M8jlL_OKeKXU": {
+   "name": "Wand-013",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E3: collinear continuation of 3udLZCg5jEm9yyQe8WKMBv without an authored join"
+   ],
+   "partners_blocking": [
+    "0thmQfa2PD9eHHCGAqIUEw"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0thmQfa2PD9eHHCGAqIUEw",
+    "1wXb92DFv8O9wEzb6iJisW"
+   ]
+  },
+  "07OrOTelr6EhiOJs9d9hUM": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 3$qodHxWnDyeydCYQdoyaK ATEND -> 07OrOTelr6EhiOJs9d9hUM)",
+    "E2: ambiguous end (downgraded L->T: 07OrOTelr6EhiOJs9d9hUM ATEND -> 3$qodHxWnDyeydCYQdoyaK)"
+   ],
+   "partners_blocking": [
+    "3$qodHxWnDyeydCYQdoyaK"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "2baGVeDA16ywWYQOfjIb7z",
+    "3$qodHxWnDyeydCYQdoyaK"
+   ]
+  },
+  "08F0hFpKr0HxYyIFq$Qqo6": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "3Jg2WuGSb3VxFMDHW36aaK"
+   ],
+   "partners_with_far_reasons": [
+    "1ncwbD$NX76QoAGwjLbCyT"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "13TPwTB1L1sR7xnjvGkMAK",
+    "1ncwbD$NX76QoAGwjLbCyT",
+    "2GciFzj2T0WAGWi4$FJ_lt",
+    "3Jg2WuGSb3VxFMDHW36aaK",
+    "3aWyJNQKr6q9An2DoUBQPU"
+   ]
+  },
+  "08ie_1dxj8igN6hmwbH_ul": {
+   "name": "Wand-009",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0CpzklXb9EngCDGjfDMhoB": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "1M_BlhHXbDU8ivjW02E7Gg",
+    "2J9bHezwz9PBzVMpZHeU5O"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "24FWI6XKv0DvNlWn9YoeIM",
+    "2J9bHezwz9PBzVMpZHeU5O",
+    "2ft479EJHBh8$mWsFFUP7t",
+    "3mDE6D_VP42wxCyItdhQye"
+   ]
+  },
+  "0Cxa1GFKPEzBwrkrYKLa0X": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0arSezi7fAeQL_bGZ3$pDj"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0arSezi7fAeQL_bGZ3$pDj",
+    "3jv1ENUxnBP9Hk_5IzMzQE"
+   ]
+  },
+  "0DSbcpDZb7GRnsgXNK5ZUQ": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2NiNvqvFH2v8n1tw7c56cz",
+    "3$W9W0E7vE4vPMQ$Ya8cMl"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2NiNvqvFH2v8n1tw7c56cz",
+    "3$W9W0E7vE4vPMQ$Ya8cMl"
+   ]
+  },
+  "0Dn56I5B539xIeKp9QQWZ6": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "1AA1msirj0phYD35JopX2O",
+    "2drP0eM3HDGu2WKRtOB$ND"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2drP0eM3HDGu2WKRtOB$ND"
+   ]
+  },
+  "0HeLeXrUjB5Om$mMRsJ8A5": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E1: top varies along the wall by 0.290 m (regenerated flat; min top +1.79 m vs cut)",
+    "E2: ambiguous end (downgraded L->T: 2hDAB3CW19bhEvaPGE6SVy ATEND -> 0HeLeXrUjB5Om$mMRsJ8A5)",
+    "E2: unjoined wall 35_tixuGjCZP9ela7eZkSx touches end (gap 0.000 m)",
+    "E3: interior crossing with unjoined 35_tixuGjCZP9ela7eZkSx (0.088 m2 overlap)",
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [
+    "0Qa2WqrgLC08bMBPO8Yr9g",
+    "2hDAB3CW19bhEvaPGE6SVy",
+    "2uBBvE9hP4nBEF8fMMlh4t"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0IhkbmedD8OwcocB5umeSE": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "gate: model geometry: sloped or roof-clipped top below the cut height; the regenerated wall is flat at its full height",
+    "E1: wall length varies with height (sloped end)",
+    "E1: top varies along the wall by 2.407 m (regenerated flat; min top -0.65 m vs cut)"
+   ],
+   "partners_blocking": [
+    "1kA1rpodD7mwhe5dccGiQT"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1kA1rpodD7mwhe5dccGiQT"
+   ]
+  },
+  "0IiKNo8Pr2Qh33SNWkeXZ_": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0NVqmSrRb8mhVF3DaZuEhF",
+    "0wOA_dzlTAR9PKe2L2V$gE"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0IrKq28EDCcOSBmuRocrvc": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0IrKq28EDCcOSBmuRocrvc ATEND -> 1knlkSF4j1sRpipo85om52)",
+    "E3: interior crossing with unjoined 2en3ytvQz1fAQ0vnZYQ_5h (0.305 m2 overlap)",
+    "E3: collinear continuation of 1otL4FMpb38x7iIZklodb9 without an authored join"
+   ],
+   "partners_blocking": [
+    "1knlkSF4j1sRpipo85om52"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0bM$GUnvv9IxeCAnUqoe7Q",
+    "1knlkSF4j1sRpipo85om52"
+   ]
+  },
+  "0JYkaOEkXBhgtkuZDS8CzS": {
+   "name": "Wand-004",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0JaCWFm_jAYhYFPmxD0hiB": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E1: top varies along the wall by 0.675 m (regenerated flat; min top +1.28 m vs cut)"
+   ],
+   "partners_blocking": [
+    "1ane5B7db4pO43TM6sqZVe"
+   ],
+   "partners_with_far_reasons": [
+    "1Fi3uMqfPEuh0iy5iakDY5"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1Fi3uMqfPEuh0iy5iakDY5",
+    "2GciFzj2T0WAGWi4$FJ_lt"
+   ]
+  },
+  "0Je$k9brb77f2kG7vDvb5Q": {
+   "name": "Wand-005",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0YxyMKfFvEXRgpbGt8YVu6",
+    "0wOA_dzlTAR9PKe2L2V$gE"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0YxyMKfFvEXRgpbGt8YVu6"
+   ]
+  },
+  "0Jp$aDA7n9qxXF80FXkst$": {
+   "name": "Wand-003",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0HeLeXrUjB5Om$mMRsJ8A5",
+    "1_bp8kYJ509OxOvYsc4uTN"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0K5qQmw7LBrwp0Kmb4EZYL": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "3TR5eGW$r88BIK_6QmLkmt",
+    "3r981isSv4eRicq3AeEYfb"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0KArC1sln8QOzwjJ49UzqN": {
+   "name": "Wand-009",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ]
+  },
+  "0Me9sHkCHFFfqa0faFK$vu": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0NVqmSrRb8mhVF3DaZuEhF",
+    "3r981isSv4eRicq3AeEYfb"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0MxvxzXnfBWBXUY5iABRlN": {
+   "name": "Wand-004",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "3AI2qMbIP2wuUxkaF32$VM"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0NC4Fhwwn8YPxTDHIkR7Rm": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 2SMVLBA8v5fPNUhjcP2ZhB touches end (gap 0.000 m)",
+    "E2: unjoined wall 2iQ_$K2sr37BLvSzBIz_Qh touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "3LtL5IcVf9b8WoKcT$585u"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0NVqmSrRb8mhVF3DaZuEhF": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0IiKNo8Pr2Qh33SNWkeXZ_",
+    "0Me9sHkCHFFfqa0faFK$vu"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0OOwsfapLDcuOvbBeKNoD$": {
+   "name": "Wand-009",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0PQCsOB1f8z8jR0q0zslEO": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 2en3ytvQz1fAQ0vnZYQ_5h touches end (gap 0.000 m)",
+    "E2: unjoined wall 0bM$GUnvv9IxeCAnUqoe7Q touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "2OLl1M0hL96evt2In9_gxu"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0Qa2WqrgLC08bMBPO8Yr9g": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: unjoined wall 35_tixuGjCZP9ela7eZkSx touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "0$9G8E$O966h2q47XUkqwZ",
+    "0HeLeXrUjB5Om$mMRsJ8A5"
+   ],
+   "partners_with_far_reasons": [
+    "3gmjiYne100hi3hwmNeM8K"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0QdI0HYOr0xfNER$Qp7g_9": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E2: unjoined wall 2sEhVxCdjBowkWg5CshpOI touches end (gap 0.000 m)",
+    "E3: collinear continuation of 2sEhVxCdjBowkWg5CshpOI without an authored join"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0R5wf_VJP7GOLGYrCtQeei": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 0R5wf_VJP7GOLGYrCtQeei ATSTART -> 30i5VS$ZfCjw4NidspJnHX)",
+    "E3: collinear continuation of 3MJcjhgab8M8cz2vDmIGab without an authored join",
+    "E3: collinear continuation of 0sf0MDVw5AnPgqQY7$_pbz without an authored join"
+   ],
+   "partners_blocking": [
+    "1e7wKd4kT9GRMuoLfA092d",
+    "30i5VS$ZfCjw4NidspJnHX"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1e7wKd4kT9GRMuoLfA092d",
+    "30i5VS$ZfCjw4NidspJnHX"
+   ]
+  },
+  "0R9ldJ8Nn7JQePgtZfcEGe": {
+   "name": "Wand-014",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1HyL0e8yHBtxltAiyOWxnj"
+   ],
+   "partners_with_far_reasons": [
+    "0rJes8jeP26uAPvIQ_GFjQ"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0RcXUMpJ1DpglQQAx9NT7W": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1rj4U_O_L0pvmED8v5TvtE"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "15b8hMYtf0bQrCpin_gUyu",
+    "1rj4U_O_L0pvmED8v5TvtE"
+   ]
+  },
+  "0RoY8kXznBFAMux99HZjyl": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "2N6HVC81r7RA_T0wxXEZpM",
+    "2RjVZLLsT8vuzinnzPUl2n"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0Spp0RYcLCkBzQvH8nI5jt": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "0xdauQxJvBcfNc6EJ06TWh"
+   ],
+   "partners_with_far_reasons": [
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0xdauQxJvBcfNc6EJ06TWh",
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ]
+  },
+  "0UJBEDUqj3efxF5JkLfcu$": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "0thmQfa2PD9eHHCGAqIUEw"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0qnq1Ttjf73PBxDWwE_rBb",
+    "0thmQfa2PD9eHHCGAqIUEw"
+   ]
+  },
+  "0VInEHj797HONGGrMYuQiu": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0VInEHj797HONGGrMYuQiu ATSTART -> 35g9kqa5HEUAHY0e_80CDY)",
+    "E2: T-end ATSTART lies 0.090 m off partner 35g9kqa5HEUAHY0e_80CDY finite axis at rest",
+    "E3: collinear continuation of 1knlkSF4j1sRpipo85om52 without an authored join"
+   ],
+   "partners_blocking": [
+    "194kcs2pf2_vJf2wu62uSG",
+    "35g9kqa5HEUAHY0e_80CDY"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "194kcs2pf2_vJf2wu62uSG",
+    "35g9kqa5HEUAHY0e_80CDY"
+   ]
+  },
+  "0YxyMKfFvEXRgpbGt8YVu6": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0Je$k9brb77f2kG7vDvb5Q",
+    "0xPy82JTTEX9qo8ngNteGk"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0Je$k9brb77f2kG7vDvb5Q",
+    "0xPy82JTTEX9qo8ngNteGk"
+   ]
+  },
+  "0aaGTYGszCW87z8D6S_Oto": {
+   "name": "Wand-013",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 0aaGTYGszCW87z8D6S_Oto ATSTART -> 2zFWZSmqX8TAvB36x7NuT0)",
+    "E2: T-end ATSTART lies 0.307 m off partner 2zFWZSmqX8TAvB36x7NuT0 finite axis at rest"
+   ],
+   "partners_blocking": [
+    "2zFWZSmqX8TAvB36x7NuT0"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2zFWZSmqX8TAvB36x7NuT0",
+    "3A9vhe6qj6yfHFS5BTAPEq"
+   ]
+  },
+  "0al5RVX050duHvoCY6VRHm": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0al5RVX050duHvoCY6VRHm ATSTART -> 14L239vBv8YhUp12jyC70U)",
+    "E3: collinear continuation of 0$W0_xzQvEmvK7226EPf3Y without an authored join"
+   ],
+   "partners_blocking": [
+    "14L239vBv8YhUp12jyC70U"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "14L239vBv8YhUp12jyC70U",
+    "2FYKZEHDX19vx9ScwwgGlS"
+   ]
+  },
+  "0arSezi7fAeQL_bGZ3$pDj": {
+   "name": "Wand-013",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 0arSezi7fAeQL_bGZ3$pDj ATSTART -> 1wq7hPw21Ay9x2mEm4QUFL)",
+    "E2: T-end ATSTART lies 0.305 m off partner 1wq7hPw21Ay9x2mEm4QUFL finite axis at rest"
+   ],
+   "partners_blocking": [
+    "1wq7hPw21Ay9x2mEm4QUFL"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0Cxa1GFKPEzBwrkrYKLa0X",
+    "1wq7hPw21Ay9x2mEm4QUFL"
+   ]
+  },
+  "0bM$GUnvv9IxeCAnUqoe7Q": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "194kcs2pf2_vJf2wu62uSG"
+   ],
+   "partners_with_far_reasons": [
+    "0IrKq28EDCcOSBmuRocrvc",
+    "2en3ytvQz1fAQ0vnZYQ_5h"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0IrKq28EDCcOSBmuRocrvc",
+    "194kcs2pf2_vJf2wu62uSG"
+   ]
+  },
+  "0bOF7OYfLA8AIkB6T_He7g": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0ci_bKmU93T9kwWZGWqUM2": {
+   "name": "Wand-011",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "18_u2dX9946wSP$M3YVlzg"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0eQ04cQX59GfjuPSSUiAPl": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 0eQ04cQX59GfjuPSSUiAPl ATSTART -> 0$HwS4w$jBH92p$P3rdwi9)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "3Aur7z$VP9H8nJTN2w4lqE"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1HtCAoIo54K96NGHBQl4DM"
+   ]
+  },
+  "0fVU4$BFn0zBFrxfh1ll5J": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 0lt$ZMQWnDQfqw6ZhH01MU ATEND -> 0fVU4$BFn0zBFrxfh1ll5J)",
+    "E2: ambiguous end (downgraded L->T: 0fVU4$BFn0zBFrxfh1ll5J ATSTART -> 0lt$ZMQWnDQfqw6ZhH01MU)",
+    "E2: ambiguous end (downgraded L->T: 0fVU4$BFn0zBFrxfh1ll5J ATEND -> 1k7TMvtZfFqQrDa9vDtZgO)",
+    "E2: join 0fVU4$BFn0zBFrxfh1ll5J ATSTART / 0lt$ZMQWnDQfqw6ZhH01MU ATPATH has no face contact at the cut height (gap 0.141 m)",
+    "E2: T-end ATSTART lies 0.200 m off partner 0lt$ZMQWnDQfqw6ZhH01MU finite axis at rest",
+    "E3: interior crossing with unjoined 3Ky1cix7P0ERTNrLgLWAo_ (0.065 m2 overlap)"
+   ],
+   "partners_blocking": [
+    "0lt$ZMQWnDQfqw6ZhH01MU",
+    "1k7TMvtZfFqQrDa9vDtZgO"
+   ],
+   "partners_with_far_reasons": [
+    "1RUxHawJD3hf66adM_h0Jo"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0lt$ZMQWnDQfqw6ZhH01MU",
+    "1RUxHawJD3hf66adM_h0Jo",
+    "1k7TMvtZfFqQrDa9vDtZgO"
+   ]
+  },
+  "0hgZt3NkH9OAcKeC3Djk9Q": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 3JURkm6gDES9BLU_fYCj4R ATEND -> 0hgZt3NkH9OAcKeC3Djk9Q)",
+    "E2: ambiguous end (second candidate dropped: 0hgZt3NkH9OAcKeC3Djk9Q ATEND -> 3Pvbr_mln5Zw4Tfr2KfIOV)",
+    "E2: ambiguous end (second candidate dropped: 3Pvbr_mln5Zw4Tfr2KfIOV ATSTART -> 0hgZt3NkH9OAcKeC3Djk9Q)"
+   ],
+   "partners_blocking": [
+    "3JURkm6gDES9BLU_fYCj4R"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "3JURkm6gDES9BLU_fYCj4R"
+   ]
+  },
+  "0kxYwIQDj2fwm50lJ09hxr": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "3JURkm6gDES9BLU_fYCj4R"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2IamUxwvDAQeFJyGMogf90",
+    "3JURkm6gDES9BLU_fYCj4R"
+   ]
+  },
+  "0lt$ZMQWnDQfqw6ZhH01MU": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 0lt$ZMQWnDQfqw6ZhH01MU ATSTART -> 00RT21wGLC1BMeB3T8xyri)",
+    "E2: ambiguous end (second candidate dropped: 0lt$ZMQWnDQfqw6ZhH01MU ATEND -> 0fVU4$BFn0zBFrxfh1ll5J)",
+    "E2: ambiguous end (downgraded L->T: 0fVU4$BFn0zBFrxfh1ll5J ATSTART -> 0lt$ZMQWnDQfqw6ZhH01MU)",
+    "E2: T-end ATSTART lies 0.210 m off partner 00RT21wGLC1BMeB3T8xyri finite axis at rest",
+    "E2: join 0fVU4$BFn0zBFrxfh1ll5J ATSTART / 0lt$ZMQWnDQfqw6ZhH01MU ATPATH has no face contact at the cut height (gap 0.141 m)"
+   ],
+   "partners_blocking": [
+    "00RT21wGLC1BMeB3T8xyri",
+    "0fVU4$BFn0zBFrxfh1ll5J",
+    "3Ky1cix7P0ERTNrLgLWAo_"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "00RT21wGLC1BMeB3T8xyri",
+    "0fVU4$BFn0zBFrxfh1ll5J",
+    "3Ky1cix7P0ERTNrLgLWAo_"
+   ]
+  },
+  "0pdINV34bFMBStlyvP$pt9": {
+   "name": "Träger-001",
+   "editable": false,
+   "reasons": [
+    "kept: not regenerated (no Axis), delivered geometry"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "0qnq1Ttjf73PBxDWwE_rBb": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0sf0MDVw5AnPgqQY7$_pbz",
+    "3udLZCg5jEm9yyQe8WKMBv"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0UJBEDUqj3efxF5JkLfcu$",
+    "0sf0MDVw5AnPgqQY7$_pbz",
+    "1RLnx4EWb458KQjkKr2FR0",
+    "38$0k$pmL1c8eBK0FUVwmB",
+    "3udLZCg5jEm9yyQe8WKMBv"
+   ]
+  },
+  "0rJes8jeP26uAPvIQ_GFjQ": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: other: difference along the wall (see plot)",
+    "E1: top varies along the wall by 0.630 m (regenerated flat; min top +1.49 m vs cut)",
+    "E2: ambiguous end (downgraded L->T: 0rJes8jeP26uAPvIQ_GFjQ ATEND -> 2f8Z2J$XTFJQVzUkQB7NTl)",
+    "E3: collinear continuation of 33eveBgbT1OeZXY347pDi9 without an authored join"
+   ],
+   "partners_blocking": [
+    "2f8Z2J$XTFJQVzUkQB7NTl"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "2f8Z2J$XTFJQVzUkQB7NTl"
+   ]
+  },
+  "0rRsHDAQL53REQY7x58lBE": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 1ane5B7db4pO43TM6sqZVe touches end (gap 0.000 m)",
+    "E3: collinear continuation of 1ane5B7db4pO43TM6sqZVe without an authored join",
+    "E2: unjoined wall 0JaCWFm_jAYhYFPmxD0hiB touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "3hNskkh8L68hfyyrErOaNg"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "3hNskkh8L68hfyyrErOaNg"
+   ]
+  },
+  "0s8D9MUNz36xePiZOyxyW0": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2YNfDvjpn0Eh4jCBWv9CR8",
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2NB67oXcv2gQ8$TTxANe60",
+    "2YNfDvjpn0Eh4jCBWv9CR8",
+    "2pMcEDOXLBXfGLcCuitDFQ",
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ]
+  },
+  "0sf0MDVw5AnPgqQY7$_pbz": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0sf0MDVw5AnPgqQY7$_pbz ATSTART -> 1e7wKd4kT9GRMuoLfA092d)",
+    "E3: collinear continuation of 0R5wf_VJP7GOLGYrCtQeei without an authored join"
+   ],
+   "partners_blocking": [
+    "1e7wKd4kT9GRMuoLfA092d"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0qnq1Ttjf73PBxDWwE_rBb",
+    "1e7wKd4kT9GRMuoLfA092d"
+   ]
+  },
+  "0tNDZpy2H75h4YzNpKTRGy": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2FYKZEHDX19vx9ScwwgGlS",
+    "37g4UVprHEEvAiE2llYeRQ"
+   ]
+  },
+  "0thmQfa2PD9eHHCGAqIUEw": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 0thmQfa2PD9eHHCGAqIUEw ATEND -> 3udLZCg5jEm9yyQe8WKMBv)",
+    "E2: ambiguous end (downgraded L->T: 3udLZCg5jEm9yyQe8WKMBv ATEND -> 0thmQfa2PD9eHHCGAqIUEw)"
+   ],
+   "partners_blocking": [
+    "05iKAfk$n5M8jlL_OKeKXU",
+    "3udLZCg5jEm9yyQe8WKMBv"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "05iKAfk$n5M8jlL_OKeKXU",
+    "0UJBEDUqj3efxF5JkLfcu$",
+    "3udLZCg5jEm9yyQe8WKMBv"
+   ]
+  },
+  "0trpVRVO5Ed9q2dETETbya": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: unjoined wall 0rJes8jeP26uAPvIQ_GFjQ touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "1k7TMvtZfFqQrDa9vDtZgO"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1k7TMvtZfFqQrDa9vDtZgO"
+   ]
+  },
+  "0wOA_dzlTAR9PKe2L2V$gE": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0IiKNo8Pr2Qh33SNWkeXZ_",
+    "0Je$k9brb77f2kG7vDvb5Q"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "0Je$k9brb77f2kG7vDvb5Q"
+   ]
+  },
+  "0xPy82JTTEX9qo8ngNteGk": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0YxyMKfFvEXRgpbGt8YVu6",
+    "3TR5eGW$r88BIK_6QmLkmt"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0YxyMKfFvEXRgpbGt8YVu6"
+   ]
+  },
+  "0xdauQxJvBcfNc6EJ06TWh": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 0xdauQxJvBcfNc6EJ06TWh ATSTART -> 3G3onBNjjBoujY1RzU16dz)",
+    "E2: ambiguous end (downgraded L->T: 3G3onBNjjBoujY1RzU16dz ATEND -> 0xdauQxJvBcfNc6EJ06TWh)"
+   ],
+   "partners_blocking": [
+    "3G3onBNjjBoujY1RzU16dz"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0Spp0RYcLCkBzQvH8nI5jt",
+    "1JT4lXnmzEz9Zb5moVTO70"
+   ]
+  },
+  "0xenS6veP36gsUb_GXm20x": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "2xx_jIvVHBoxKjFpEK$GIw"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "10531jDSz6YfmtNnkhSh0J": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2sefCfpY57xxTQsOXlwTy9",
+    "3bBmCt_bvAWxh5DQeRDw6N"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "15b8hMYtf0bQrCpin_gUyu",
+    "2SMVLBA8v5fPNUhjcP2ZhB",
+    "2sefCfpY57xxTQsOXlwTy9",
+    "3bBmCt_bvAWxh5DQeRDw6N"
+   ]
+  },
+  "10up2omr51pu$KTINrxvHt": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "3wymKDV3v4ev3jABkJ94rW"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2FYKZEHDX19vx9ScwwgGlS",
+    "3wymKDV3v4ev3jABkJ94rW"
+   ]
+  },
+  "12IMhFxiv5lQ$YHyIOBwiP": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1mZxGNWv9AUQWVk4Ogcsbx"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1mZxGNWv9AUQWVk4Ogcsbx",
+    "2IamUxwvDAQeFJyGMogf90"
+   ]
+  },
+  "12guvG9wb7mRwn2Fn71qrg": {
+   "name": "Wand-006",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "13TPwTB1L1sR7xnjvGkMAK": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2NiNvqvFH2v8n1tw7c56cz"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "08F0hFpKr0HxYyIFq$Qqo6",
+    "2NiNvqvFH2v8n1tw7c56cz",
+    "3NYfeg_v53$vJozpQl4URo"
+   ]
+  },
+  "13mWi9jq1Bzvbf3jepuZS9": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "14L239vBv8YhUp12jyC70U": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0al5RVX050duHvoCY6VRHm ATSTART -> 14L239vBv8YhUp12jyC70U)"
+   ],
+   "partners_blocking": [
+    "0$W0_xzQvEmvK7226EPf3Y",
+    "0al5RVX050duHvoCY6VRHm"
+   ],
+   "partners_with_far_reasons": [
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0al5RVX050duHvoCY6VRHm",
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ]
+  },
+  "15b8hMYtf0bQrCpin_gUyu": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0RcXUMpJ1DpglQQAx9NT7W",
+    "10531jDSz6YfmtNnkhSh0J",
+    "3$VCcUW1913vTAF$kPsMc$"
+   ]
+  },
+  "16EpsRJuv479FFbHiLLthB": {
+   "name": "Wand-008",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ],
+   "partners_with_far_reasons": [
+    "1_bp8kYJ509OxOvYsc4uTN"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ]
+  },
+  "184KvYRYf9s9GQ5xe4f9Ox": {
+   "name": "Wand-009",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "3N465wy6D1lBW4tGOWCVrn"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "18_u2dX9946wSP$M3YVlzg": {
+   "name": "Wand-010",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.120 m (regenerated flat; min top +0.18 m vs cut)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "194kcs2pf2_vJf2wu62uSG": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: wall length varies with height (sloped start)",
+    "E1: top varies along the wall by 2.193 m (regenerated flat; min top -0.01 m vs cut)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0VInEHj797HONGGrMYuQiu"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0VInEHj797HONGGrMYuQiu",
+    "0bM$GUnvv9IxeCAnUqoe7Q"
+   ]
+  },
+  "19GgEbt3H9lOCMQ7gP4NCF": {
+   "name": "Wand-004",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "1IRia_S7n8aPWdO9Wzqlz3",
+    "2b$B_Zi8D4_f6Y1ge5PzS_"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1IRia_S7n8aPWdO9Wzqlz3",
+    "2b$B_Zi8D4_f6Y1ge5PzS_"
+   ]
+  },
+  "19YWxQ_S9FtP3qKP1Ves1x": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "gate: model geometry: curved axis; regenerated as the straight chord",
+    "E1: curved axis (regenerated as a straight chord)",
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E1: overlapping parts",
+    "E1: top varies along the wall by 0.880 m (regenerated flat; min top +1.40 m vs cut)",
+    "E2: ambiguous end (second candidate dropped: 3QVwUvtpb8PAc7EmFAuzzG ATEND -> 19YWxQ_S9FtP3qKP1Ves1x)",
+    "E2: ambiguous end (downgraded L->T: 19YWxQ_S9FtP3qKP1Ves1x ATEND -> 3QVwUvtpb8PAc7EmFAuzzG)",
+    "E2: join 19YWxQ_S9FtP3qKP1Ves1x ATEND / 3QVwUvtpb8PAc7EmFAuzzG ATPATH has no face contact at the cut height (gap 0.051 m)",
+    "E2: T-end ATEND lies 0.051 m off partner 3QVwUvtpb8PAc7EmFAuzzG finite axis at rest",
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [
+    "3QVwUvtpb8PAc7EmFAuzzG"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "3QVwUvtpb8PAc7EmFAuzzG"
+   ]
+  },
+  "19kS4qkqzCY843PpdpO_K0": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1und$DqfH0rOMA$DKsukwS",
+    "2ft479EJHBh8$mWsFFUP7t",
+    "3vxgmmza9Cj9fTAw5KJqKg"
+   ]
+  },
+  "1AA1msirj0phYD35JopX2O": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 1HtCAoIo54K96NGHBQl4DM touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "0Dn56I5B539xIeKp9QQWZ6"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "0Dn56I5B539xIeKp9QQWZ6"
+   ]
+  },
+  "1Df9N9Ba9BZuOOwqKe0xPC": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 31LbcqfYn2BgldyALdJrDu ATEND -> 1Df9N9Ba9BZuOOwqKe0xPC)",
+    "E3: collinear continuation of 2COqbN9Ar1teGZ3heZUREW without an authored join"
+   ],
+   "partners_blocking": [
+    "24b0Rd_xP4FAw_B1IfVXZT",
+    "2LKsOn2E18me5KRWnyaNJz",
+    "31LbcqfYn2BgldyALdJrDu"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "24b0Rd_xP4FAw_B1IfVXZT",
+    "2LKsOn2E18me5KRWnyaNJz",
+    "31LbcqfYn2BgldyALdJrDu"
+   ]
+  },
+  "1EzFftqpb7Y8ixfo13ivDp": {
+   "name": "Wand-007",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction"
+   ],
+   "partners_blocking": [
+    "35_tixuGjCZP9ela7eZkSx",
+    "3QVwUvtpb8PAc7EmFAuzzG"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "3QVwUvtpb8PAc7EmFAuzzG"
+   ]
+  },
+  "1Fi3uMqfPEuh0iy5iakDY5": {
+   "name": "Wand-013",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E3: collinear continuation of 1ncwbD$NX76QoAGwjLbCyT without an authored join"
+   ],
+   "partners_blocking": [
+    "1fvxh3DPn7ORlEnA_evorb"
+   ],
+   "partners_with_far_reasons": [
+    "0JaCWFm_jAYhYFPmxD0hiB"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0JaCWFm_jAYhYFPmxD0hiB",
+    "1fvxh3DPn7ORlEnA_evorb"
+   ]
+  },
+  "1HtCAoIo54K96NGHBQl4DM": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "3AKiS$I$bC0w4JOfq8lDXB"
+   ],
+   "partners_with_far_reasons": [
+    "0eQ04cQX59GfjuPSSUiAPl",
+    "1mZxGNWv9AUQWVk4Ogcsbx"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1lsQ7HdE96eAAoRqXtkL4P",
+    "1mZxGNWv9AUQWVk4Ogcsbx"
+   ]
+  },
+  "1HyL0e8yHBtxltAiyOWxnj": {
+   "name": "Wand-014",
+   "editable": false,
+   "reasons": [
+    "E1: wall length varies with height (sloped end)",
+    "E1: top varies along the wall by 2.515 m (regenerated flat; min top -0.69 m vs cut)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1IOxWX92H3UezNUGCrrWxW": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: model geometry: build-up varies with height (parapet, custom profile); layers taken at the cut height",
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E1: wall length varies with height (sloped start)"
+   ],
+   "partners_blocking": [
+    "22sAFCl3r8oep5dsDr6Ign",
+    "3hNskkh8L68hfyyrErOaNg"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "22sAFCl3r8oep5dsDr6Ign",
+    "3hNskkh8L68hfyyrErOaNg"
+   ]
+  },
+  "1IRia_S7n8aPWdO9Wzqlz3": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 1IRia_S7n8aPWdO9Wzqlz3 ATSTART -> 27qI1bStf0evF8oQSTPlJP)",
+    "E2: ambiguous end (downgraded L->T: 27qI1bStf0evF8oQSTPlJP ATEND -> 1IRia_S7n8aPWdO9Wzqlz3)"
+   ],
+   "partners_blocking": [
+    "27qI1bStf0evF8oQSTPlJP"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "19GgEbt3H9lOCMQ7gP4NCF",
+    "3mDE6D_VP42wxCyItdhQye"
+   ]
+  },
+  "1IfXYrgi96KOB346lEJOrW": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 3wymKDV3v4ev3jABkJ94rW ATEND -> 1IfXYrgi96KOB346lEJOrW)",
+    "E2: ambiguous end (downgraded L->T: 1IfXYrgi96KOB346lEJOrW ATEND -> 3wymKDV3v4ev3jABkJ94rW)",
+    "E2: T-end ATEND lies 0.030 m off partner 3wymKDV3v4ev3jABkJ94rW finite axis at rest",
+    "E3: collinear continuation of 0$HwS4w$jBH92p$P3rdwi9 without an authored join"
+   ],
+   "partners_blocking": [
+    "3wymKDV3v4ev3jABkJ94rW"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2FYKZEHDX19vx9ScwwgGlS",
+    "3wymKDV3v4ev3jABkJ94rW"
+   ]
+  },
+  "1JHCLtJNb4ZQ7tg43asDz8": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "1gD3xJC1fBz9A6Jv$Dw9Sm"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1gD3xJC1fBz9A6Jv$Dw9Sm",
+    "3zCqc4fRzD3B5kCwFsJnKg"
+   ]
+  },
+  "1JT4lXnmzEz9Zb5moVTO70": {
+   "name": "Wand-004",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0xdauQxJvBcfNc6EJ06TWh",
+    "3bBmCt_bvAWxh5DQeRDw6N"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0xdauQxJvBcfNc6EJ06TWh",
+    "3bBmCt_bvAWxh5DQeRDw6N"
+   ]
+  },
+  "1JitzFLdf0bfF3qB0KkTnP": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 3m3LbasPnFTgoBJxmJUOgo touches end (gap 0.000 m)",
+    "E3: collinear continuation of 3m3LbasPnFTgoBJxmJUOgo without an authored join",
+    "E2: unjoined wall 21inhECY53oRjJ0lzksnlM touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1KPxg3HNr2PObXUUUfCkkV": {
+   "name": "Wand-008",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ]
+  },
+  "1KvSIc0WTE28wc5TtoTxV2": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction"
+   ],
+   "partners_blocking": [
+    "3AI2qMbIP2wuUxkaF32$VM"
+   ],
+   "partners_with_far_reasons": [
+    "3EiYYpavL5BvTO5yuwttV2"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1LC_31lwDEphcqA$opn$so": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "1rK7JzOGj75eXxXsFYWzY$"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1rK7JzOGj75eXxXsFYWzY$",
+    "3$VCcUW1913vTAF$kPsMc$"
+   ]
+  },
+  "1M_BlhHXbDU8ivjW02E7Gg": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 1M_BlhHXbDU8ivjW02E7Gg ATSTART -> 3UDlLwSzP4oOYU5yy7ktEE)"
+   ],
+   "partners_blocking": [
+    "3UDlLwSzP4oOYU5yy7ktEE"
+   ],
+   "partners_with_far_reasons": [
+    "0CpzklXb9EngCDGjfDMhoB"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "0CpzklXb9EngCDGjfDMhoB"
+   ]
+  },
+  "1NiGrt1iP8cu5e3R0JKjtp": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 1NiGrt1iP8cu5e3R0JKjtp ATSTART -> 3JURkm6gDES9BLU_fYCj4R)",
+    "E3: collinear continuation of 0$W0_xzQvEmvK7226EPf3Y without an authored join",
+    "E2: unjoined wall 2t_$K9JgzFzPyyjqklJIz9 touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "3JURkm6gDES9BLU_fYCj4R",
+    "3Pvbr_mln5Zw4Tfr2KfIOV"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "3JURkm6gDES9BLU_fYCj4R",
+    "3Pvbr_mln5Zw4Tfr2KfIOV"
+   ]
+  },
+  "1OKIKhOBX7lg$v9MxwaFiJ": {
+   "name": "Wand-005",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 0CpzklXb9EngCDGjfDMhoB touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "3vkqVEQP1CZvq2IDJIiPSU"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1PJ$wHjXfC2htdVo4ZGFoN": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "1ane5B7db4pO43TM6sqZVe"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1QBqNxSET2nx$3DFHTaaTi": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "2OUKzMobr3Dgjexcn37KW3"
+   ],
+   "partners_with_far_reasons": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2OUKzMobr3Dgjexcn37KW3",
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ]
+  },
+  "1RLnx4EWb458KQjkKr2FR0": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0qnq1Ttjf73PBxDWwE_rBb",
+    "1wXb92DFv8O9wEzb6iJisW"
+   ]
+  },
+  "1RTFjVGvnDwhfi58YGOyuU": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "2NiNvqvFH2v8n1tw7c56cz"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2NiNvqvFH2v8n1tw7c56cz",
+    "3NYfeg_v53$vJozpQl4URo"
+   ]
+  },
+  "1RUxHawJD3hf66adM_h0Jo": {
+   "name": "Wand-013",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.490 m (regenerated flat; min top +1.49 m vs cut)",
+    "E3: collinear continuation of 3FxFBWPRH5t8tSwCxVRtNn without an authored join"
+   ],
+   "partners_blocking": [
+    "0fVU4$BFn0zBFrxfh1ll5J",
+    "31LbcqfYn2BgldyALdJrDu"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0fVU4$BFn0zBFrxfh1ll5J",
+    "31LbcqfYn2BgldyALdJrDu"
+   ]
+  },
+  "1TbOX6ASPBIAJ13kBXEe6O": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "2G1aqA3R53QQwWYOwkkSxn",
+    "3YB14tJCn6yePx8rURcJzn"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2G1aqA3R53QQwWYOwkkSxn"
+   ]
+  },
+  "1WSy6ubZDCFhl1EMLW1JhZ": {
+   "name": "Wand-003",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "0DSbcpDZb7GRnsgXNK5ZUQ",
+    "19kS4qkqzCY843PpdpO_K0"
+   ]
+  },
+  "1WV2SJXJjB2PU$xuAoiJa6": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 1Yyfbdo5TAUQ_WwQ1aLbGq ATSTART -> 1WV2SJXJjB2PU$xuAoiJa6)",
+    "E2: ambiguous end (second candidate dropped: 1WV2SJXJjB2PU$xuAoiJa6 ATEND -> 30i5VS$ZfCjw4NidspJnHX)",
+    "E2: ambiguous end (second candidate dropped: 30i5VS$ZfCjw4NidspJnHX ATSTART -> 1WV2SJXJjB2PU$xuAoiJa6)"
+   ],
+   "partners_blocking": [
+    "1Yyfbdo5TAUQ_WwQ1aLbGq",
+    "2MMAeSh5r9lvnw0SJN7DMz"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "2MMAeSh5r9lvnw0SJN7DMz"
+   ]
+  },
+  "1Yyfbdo5TAUQ_WwQ1aLbGq": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 1Yyfbdo5TAUQ_WwQ1aLbGq ATSTART -> 1WV2SJXJjB2PU$xuAoiJa6)"
+   ],
+   "partners_blocking": [
+    "1WV2SJXJjB2PU$xuAoiJa6"
+   ],
+   "partners_with_far_reasons": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ]
+  },
+  "1ZqqAE8YLEEPHXFVcUj30q": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [
+    "3$qodHxWnDyeydCYQdoyaK",
+    "3G3onBNjjBoujY1RzU16dz"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "3$VCcUW1913vTAF$kPsMc$",
+    "3$qodHxWnDyeydCYQdoyaK"
+   ]
+  },
+  "1_BCjcWVD2sfet9K7K4KH$": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 13mWi9jq1Bzvbf3jepuZS9 touches end (gap 0.000 m)",
+    "E2: unjoined wall 3ay4Fun_fBT8ftUAm2ghIn touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1_bp8kYJ509OxOvYsc4uTN": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1_kJYVuSr9J9MmUEZo4ZQt": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2t3EC5CQ95oR_1xjura98n"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1wXb92DFv8O9wEzb6iJisW",
+    "2t3EC5CQ95oR_1xjura98n",
+    "3mFydvx4r3GfMUctVIEb6d",
+    "3zMOJfjTf3_A0H0tDbe1CZ"
+   ]
+  },
+  "1ane5B7db4pO43TM6sqZVe": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E3: collinear continuation of 0rRsHDAQL53REQY7x58lBE without an authored join"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0JaCWFm_jAYhYFPmxD0hiB"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "0JaCWFm_jAYhYFPmxD0hiB"
+   ]
+  },
+  "1awfwuYon9aR6I6jKaPN6c": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 1awfwuYon9aR6I6jKaPN6c ATSTART -> 3JURkm6gDES9BLU_fYCj4R)",
+    "E2: ambiguous end (downgraded L->T: 3JURkm6gDES9BLU_fYCj4R ATSTART -> 1awfwuYon9aR6I6jKaPN6c)",
+    "E2: ambiguous end (downgraded L->T: 1rK7JzOGj75eXxXsFYWzY$ ATSTART -> 1awfwuYon9aR6I6jKaPN6c)"
+   ],
+   "partners_blocking": [
+    "1mZxGNWv9AUQWVk4Ogcsbx",
+    "1rK7JzOGj75eXxXsFYWzY$",
+    "3JURkm6gDES9BLU_fYCj4R"
+   ],
+   "partners_with_far_reasons": [
+    "3$qodHxWnDyeydCYQdoyaK"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1mZxGNWv9AUQWVk4Ogcsbx",
+    "1rK7JzOGj75eXxXsFYWzY$",
+    "2baGVeDA16ywWYQOfjIb7z",
+    "3$qodHxWnDyeydCYQdoyaK",
+    "3JURkm6gDES9BLU_fYCj4R"
+   ]
+  },
+  "1bI0pIc9j3KO9lzclgRr1a": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 37k72TOXz0pQQeoz2Jtkbu ATEND -> 1bI0pIc9j3KO9lzclgRr1a)",
+    "E2: ambiguous end (downgraded L->T: 1bI0pIc9j3KO9lzclgRr1a ATEND -> 37k72TOXz0pQQeoz2Jtkbu)"
+   ],
+   "partners_blocking": [
+    "37k72TOXz0pQQeoz2Jtkbu"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1sFD02YDLCX8gcr2Uj8vgk",
+    "37k72TOXz0pQQeoz2Jtkbu"
+   ]
+  },
+  "1dDxlQoPT2_OoXM1I9fuQ$": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2GFYhf3DLEBBSOtD6ywlD7",
+    "2ciH4a6AbDFOy$KqqfdM02",
+    "38$0k$pmL1c8eBK0FUVwmB"
+   ]
+  },
+  "1e7wKd4kT9GRMuoLfA092d": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0sf0MDVw5AnPgqQY7$_pbz ATSTART -> 1e7wKd4kT9GRMuoLfA092d)"
+   ],
+   "partners_blocking": [
+    "0R5wf_VJP7GOLGYrCtQeei",
+    "0sf0MDVw5AnPgqQY7$_pbz"
+   ],
+   "partners_with_far_reasons": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0sf0MDVw5AnPgqQY7$_pbz",
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ]
+  },
+  "1fvxh3DPn7ORlEnA_evorb": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 1fvxh3DPn7ORlEnA_evorb ATEND -> 1ncwbD$NX76QoAGwjLbCyT)",
+    "E2: ambiguous end (downgraded L->T: 1ncwbD$NX76QoAGwjLbCyT ATEND -> 1fvxh3DPn7ORlEnA_evorb)"
+   ],
+   "partners_blocking": [
+    "1Fi3uMqfPEuh0iy5iakDY5",
+    "1ncwbD$NX76QoAGwjLbCyT"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1Fi3uMqfPEuh0iy5iakDY5",
+    "1ncwbD$NX76QoAGwjLbCyT",
+    "3aWyJNQKr6q9An2DoUBQPU"
+   ]
+  },
+  "1gD3xJC1fBz9A6Jv$Dw9Sm": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 3WxvXe8DLDFO7HXq8mEWU4 ATEND -> 1gD3xJC1fBz9A6Jv$Dw9Sm)"
+   ],
+   "partners_blocking": [
+    "2zFWZSmqX8TAvB36x7NuT0",
+    "3WxvXe8DLDFO7HXq8mEWU4"
+   ],
+   "partners_with_far_reasons": [
+    "2_S$PmFYLBMRVm1S_WWPmS"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1JHCLtJNb4ZQ7tg43asDz8",
+    "2_S$PmFYLBMRVm1S_WWPmS",
+    "2zFWZSmqX8TAvB36x7NuT0"
+   ]
+  },
+  "1ghWWR2Tj4dQ4cbfb9Uk8m": {
+   "name": "Träger-001",
+   "editable": false,
+   "reasons": [
+    "kept: not regenerated (no Axis), delivered geometry"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1j4kuizN97gw7R$mYmCLb2": {
+   "name": "Wand-003",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1_kJYVuSr9J9MmUEZo4ZQt",
+    "1tpTHgLKv0rx6lOmKM5_n1",
+    "2pMcEDOXLBXfGLcCuitDFQ"
+   ]
+  },
+  "1jYPlaFqb3LAeOuFpArSB8": {
+   "name": "Wand-005",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 00nQ5LkTX1M9pDO2HeMcYP touches end (gap 0.000 m)",
+    "E2: unjoined wall 3mWd4C2fv0VuLoW70RRhsB touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "2aE3jC5aX539zvfYTJFjI5"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1jYwwnwZfCIfi2_JY0tmTM": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 24FWI6XKv0DvNlWn9YoeIM touches end (gap 0.000 m)",
+    "E2: unjoined wall 0CpzklXb9EngCDGjfDMhoB touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "3vkqVEQP1CZvq2IDJIiPSU"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1k7TMvtZfFqQrDa9vDtZgO": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0fVU4$BFn0zBFrxfh1ll5J ATEND -> 1k7TMvtZfFqQrDa9vDtZgO)"
+   ],
+   "partners_blocking": [
+    "0fVU4$BFn0zBFrxfh1ll5J"
+   ],
+   "partners_with_far_reasons": [
+    "0trpVRVO5Ed9q2dETETbya",
+    "3Ky1cix7P0ERTNrLgLWAo_"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0fVU4$BFn0zBFrxfh1ll5J",
+    "3Ky1cix7P0ERTNrLgLWAo_"
+   ]
+  },
+  "1kA1rpodD7mwhe5dccGiQT": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 3$W9W0E7vE4vPMQ$Ya8cMl ATEND -> 1kA1rpodD7mwhe5dccGiQT)"
+   ],
+   "partners_blocking": [
+    "0IhkbmedD8OwcocB5umeSE",
+    "3$W9W0E7vE4vPMQ$Ya8cMl"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "24FWI6XKv0DvNlWn9YoeIM",
+    "3$W9W0E7vE4vPMQ$Ya8cMl"
+   ]
+  },
+  "1knlkSF4j1sRpipo85om52": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0IrKq28EDCcOSBmuRocrvc ATEND -> 1knlkSF4j1sRpipo85om52)",
+    "E3: collinear continuation of 0VInEHj797HONGGrMYuQiu without an authored join"
+   ],
+   "partners_blocking": [
+    "0IrKq28EDCcOSBmuRocrvc",
+    "1otL4FMpb38x7iIZklodb9",
+    "35g9kqa5HEUAHY0e_80CDY"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0IrKq28EDCcOSBmuRocrvc",
+    "1otL4FMpb38x7iIZklodb9",
+    "35g9kqa5HEUAHY0e_80CDY"
+   ]
+  },
+  "1lsQ7HdE96eAAoRqXtkL4P": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1HtCAoIo54K96NGHBQl4DM",
+    "3y3mh1wFT4PeU$KNmmgmx9"
+   ]
+  },
+  "1mZxGNWv9AUQWVk4Ogcsbx": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: other: difference along the wall (see plot)"
+   ],
+   "partners_blocking": [
+    "1awfwuYon9aR6I6jKaPN6c"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "12IMhFxiv5lQ$YHyIOBwiP",
+    "1HtCAoIo54K96NGHBQl4DM",
+    "1awfwuYon9aR6I6jKaPN6c",
+    "3Ef6V7I9jDQgtBs498szhl",
+    "3y3mh1wFT4PeU$KNmmgmx9"
+   ]
+  },
+  "1ncwbD$NX76QoAGwjLbCyT": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 1fvxh3DPn7ORlEnA_evorb ATEND -> 1ncwbD$NX76QoAGwjLbCyT)",
+    "E2: ambiguous end (downgraded L->T: 1ncwbD$NX76QoAGwjLbCyT ATEND -> 1fvxh3DPn7ORlEnA_evorb)",
+    "E2: T-end ATEND lies 0.030 m off partner 1fvxh3DPn7ORlEnA_evorb finite axis at rest",
+    "E3: collinear continuation of 1Fi3uMqfPEuh0iy5iakDY5 without an authored join"
+   ],
+   "partners_blocking": [
+    "1fvxh3DPn7ORlEnA_evorb"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "08F0hFpKr0HxYyIFq$Qqo6",
+    "1fvxh3DPn7ORlEnA_evorb"
+   ]
+  },
+  "1o6RXC6Ab4MBzUIA9UuN4e": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 0CpzklXb9EngCDGjfDMhoB touches end (gap 0.000 m)",
+    "E2: unjoined wall 1xXDFPJvv0KACxF3DtxfhX touches end (gap 0.000 m)",
+    "E2: unjoined wall 2J9bHezwz9PBzVMpZHeU5O touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1oDCp5OHr6iOu7x_QnNW81": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "3QC2Ojukj83fQh7WLjDMlc",
+    "3jv1ENUxnBP9Hk_5IzMzQE"
+   ]
+  },
+  "1otL4FMpb38x7iIZklodb9": {
+   "name": "Wand-007",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 24b0Rd_xP4FAw_B1IfVXZT ATEND -> 1otL4FMpb38x7iIZklodb9)",
+    "E3: collinear continuation of 0IrKq28EDCcOSBmuRocrvc without an authored join"
+   ],
+   "partners_blocking": [
+    "1knlkSF4j1sRpipo85om52",
+    "24b0Rd_xP4FAw_B1IfVXZT",
+    "2tK4cREC5CkBiEO6sgSYje"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1knlkSF4j1sRpipo85om52",
+    "24b0Rd_xP4FAw_B1IfVXZT"
+   ]
+  },
+  "1p$ldT4iv0WObKx8Kh5GNO": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "23aSAhMFH8Qgnn$lCPluPs"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "23aSAhMFH8Qgnn$lCPluPs",
+    "3NYfeg_v53$vJozpQl4URo"
+   ]
+  },
+  "1rAh_iIFrE$eFVcJ9MqhJq": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E1: wall length varies with height (sloped end)"
+   ],
+   "partners_blocking": [
+    "2SvAduR6D0lO85FX_jFIGz",
+    "3p6UpvQtfCUgkhYyKVjRlU"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2SvAduR6D0lO85FX_jFIGz",
+    "3p6UpvQtfCUgkhYyKVjRlU"
+   ]
+  },
+  "1rK7JzOGj75eXxXsFYWzY$": {
+   "name": "Wand-013",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 1rK7JzOGj75eXxXsFYWzY$ ATSTART -> 1awfwuYon9aR6I6jKaPN6c)",
+    "E2: T-end ATSTART lies 0.304 m off partner 1awfwuYon9aR6I6jKaPN6c finite axis at rest"
+   ],
+   "partners_blocking": [
+    "1awfwuYon9aR6I6jKaPN6c"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1LC_31lwDEphcqA$opn$so",
+    "1awfwuYon9aR6I6jKaPN6c"
+   ]
+  },
+  "1rQ$7QmiT9IwEDeykDD7ie": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 2YNfDvjpn0Eh4jCBWv9CR8 ATEND -> 1rQ$7QmiT9IwEDeykDD7ie)",
+    "E2: ambiguous end (second candidate dropped: 2OUKzMobr3Dgjexcn37KW3 ATSTART -> 1rQ$7QmiT9IwEDeykDD7ie)",
+    "E2: ambiguous end (downgraded L->T: 1rQ$7QmiT9IwEDeykDD7ie ATEND -> 2OUKzMobr3Dgjexcn37KW3)"
+   ],
+   "partners_blocking": [
+    "2OUKzMobr3Dgjexcn37KW3",
+    "2YNfDvjpn0Eh4jCBWv9CR8"
+   ],
+   "partners_with_far_reasons": [
+    "3dNFe$Fqb9I9w5vUeW5cvm"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "2OUKzMobr3Dgjexcn37KW3",
+    "2YNfDvjpn0Eh4jCBWv9CR8",
+    "3dNFe$Fqb9I9w5vUeW5cvm"
+   ]
+  },
+  "1rj4U_O_L0pvmED8v5TvtE": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0RcXUMpJ1DpglQQAx9NT7W",
+    "3$VCcUW1913vTAF$kPsMc$"
+   ]
+  },
+  "1sFD02YDLCX8gcr2Uj8vgk": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1bI0pIc9j3KO9lzclgRr1a"
+   ],
+   "partners_with_far_reasons": [
+    "1wq7hPw21Ay9x2mEm4QUFL",
+    "2aTpgYPX5CMB_o24ZhiETO"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1wq7hPw21Ay9x2mEm4QUFL",
+    "2aTpgYPX5CMB_o24ZhiETO"
+   ]
+  },
+  "1tD$kQXuXFRR7BELL$_swy": {
+   "name": "Wand-005",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 0bM$GUnvv9IxeCAnUqoe7Q touches end (gap 0.000 m)",
+    "E2: unjoined wall 194kcs2pf2_vJf2wu62uSG touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "2OLl1M0hL96evt2In9_gxu"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1tpTHgLKv0rx6lOmKM5_n1": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "2t3EC5CQ95oR_1xjura98n"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2t3EC5CQ95oR_1xjura98n",
+    "3mFydvx4r3GfMUctVIEb6d"
+   ]
+  },
+  "1und$DqfH0rOMA$DKsukwS": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "2KpCw6RV13CAS8AJDP9KE5"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "19kS4qkqzCY843PpdpO_K0",
+    "2KpCw6RV13CAS8AJDP9KE5"
+   ]
+  },
+  "1vd117iPX7OACVCWu0ToIa": {
+   "name": "Wand-011",
+   "editable": false,
+   "reasons": [
+    "E2: unjoined wall 36IM0nx818dQ0Sd$ZGoxir touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1wXb92DFv8O9wEzb6iJisW": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "05iKAfk$n5M8jlL_OKeKXU",
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "05iKAfk$n5M8jlL_OKeKXU",
+    "1RLnx4EWb458KQjkKr2FR0",
+    "1_kJYVuSr9J9MmUEZo4ZQt",
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ]
+  },
+  "1wq7hPw21Ay9x2mEm4QUFL": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 1wq7hPw21Ay9x2mEm4QUFL ATSTART -> 2MMAeSh5r9lvnw0SJN7DMz)",
+    "E2: ambiguous end (downgraded L->T: 2MMAeSh5r9lvnw0SJN7DMz ATSTART -> 1wq7hPw21Ay9x2mEm4QUFL)",
+    "E2: ambiguous end (downgraded L->T: 0arSezi7fAeQL_bGZ3$pDj ATSTART -> 1wq7hPw21Ay9x2mEm4QUFL)"
+   ],
+   "partners_blocking": [
+    "0arSezi7fAeQL_bGZ3$pDj",
+    "2MMAeSh5r9lvnw0SJN7DMz",
+    "2t3EC5CQ95oR_1xjura98n"
+   ],
+   "partners_with_far_reasons": [
+    "37k72TOXz0pQQeoz2Jtkbu"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0arSezi7fAeQL_bGZ3$pDj",
+    "1sFD02YDLCX8gcr2Uj8vgk",
+    "2MMAeSh5r9lvnw0SJN7DMz",
+    "2t3EC5CQ95oR_1xjura98n",
+    "37k72TOXz0pQQeoz2Jtkbu"
+   ]
+  },
+  "1xXDFPJvv0KACxF3DtxfhX": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 0JaCWFm_jAYhYFPmxD0hiB touches end (gap 0.000 m)",
+    "E2: unjoined wall 1o6RXC6Ab4MBzUIA9UuN4e touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "24Yf3OB5LCLh2Wuqa34dnO"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1xsI5GztDCoAVX2Ok3v8IR": {
+   "name": "Wand-005",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "1xxCeuQyP7cB$thMqg43A9": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1oDCp5OHr6iOu7x_QnNW81"
+   ],
+   "partners_with_far_reasons": [
+    "2YNfDvjpn0Eh4jCBWv9CR8"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1oDCp5OHr6iOu7x_QnNW81",
+    "2YNfDvjpn0Eh4jCBWv9CR8",
+    "2pMcEDOXLBXfGLcCuitDFQ"
+   ]
+  },
+  "21inhECY53oRjJ0lzksnlM": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 1JitzFLdf0bfF3qB0KkTnP touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "2SvAduR6D0lO85FX_jFIGz"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2SvAduR6D0lO85FX_jFIGz"
+   ]
+  },
+  "22sAFCl3r8oep5dsDr6Ign": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: model geometry: build-up varies with height (parapet, custom profile); layers taken at the cut height",
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 24Yf3OB5LCLh2Wuqa34dnO touches end (gap 0.000 m)",
+    "E3: collinear continuation of 24Yf3OB5LCLh2Wuqa34dnO without an authored join"
+   ],
+   "partners_blocking": [
+    "1IOxWX92H3UezNUGCrrWxW"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1IOxWX92H3UezNUGCrrWxW"
+   ]
+  },
+  "23aSAhMFH8Qgnn$lCPluPs": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 2zFWZSmqX8TAvB36x7NuT0 ATSTART -> 23aSAhMFH8Qgnn$lCPluPs)",
+    "E2: ambiguous end (downgraded L->T: 23aSAhMFH8Qgnn$lCPluPs ATSTART -> 2zFWZSmqX8TAvB36x7NuT0)",
+    "E2: ambiguous end (downgraded L->T: 2oy_oPZtH7FeAxTx8g1sB9 ATSTART -> 23aSAhMFH8Qgnn$lCPluPs)"
+   ],
+   "partners_blocking": [
+    "2oy_oPZtH7FeAxTx8g1sB9",
+    "2zFWZSmqX8TAvB36x7NuT0",
+    "3UDlLwSzP4oOYU5yy7ktEE"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1p$ldT4iv0WObKx8Kh5GNO",
+    "2oy_oPZtH7FeAxTx8g1sB9",
+    "2zFWZSmqX8TAvB36x7NuT0"
+   ]
+  },
+  "24FWI6XKv0DvNlWn9YoeIM": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0CpzklXb9EngCDGjfDMhoB",
+    "1kA1rpodD7mwhe5dccGiQT"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0CpzklXb9EngCDGjfDMhoB",
+    "1kA1rpodD7mwhe5dccGiQT",
+    "329c6BYxz8aQK0niDG1$$B"
+   ]
+  },
+  "24Yf3OB5LCLh2Wuqa34dnO": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E3: collinear continuation of 22sAFCl3r8oep5dsDr6Ign without an authored join",
+    "E2: unjoined wall 22sAFCl3r8oep5dsDr6Ign touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "1xXDFPJvv0KACxF3DtxfhX"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "24b0Rd_xP4FAw_B1IfVXZT": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "gate: other: difference along the wall (see plot)",
+    "E2: ambiguous end (downgraded L->T: 2COqbN9Ar1teGZ3heZUREW ATEND -> 24b0Rd_xP4FAw_B1IfVXZT)",
+    "E2: ambiguous end (downgraded L->T: 24b0Rd_xP4FAw_B1IfVXZT ATEND -> 1otL4FMpb38x7iIZklodb9)",
+    "E3: interior crossing with unjoined 2i9ldfA$LBLuOUTRdTUa8j (0.011 m2 overlap)",
+    "E3: collinear continuation of 2tK4cREC5CkBiEO6sgSYje without an authored join"
+   ],
+   "partners_blocking": [
+    "1Df9N9Ba9BZuOOwqKe0xPC",
+    "1otL4FMpb38x7iIZklodb9",
+    "2COqbN9Ar1teGZ3heZUREW"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1Df9N9Ba9BZuOOwqKe0xPC",
+    "1otL4FMpb38x7iIZklodb9",
+    "2COqbN9Ar1teGZ3heZUREW"
+   ]
+  },
+  "25WP$IZYzD9fsHykZEFYuB": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 0bOF7OYfLA8AIkB6T_He7g touches end (gap 0.000 m)",
+    "E2: unjoined wall 2UdkOo9DPDg82OQs$8OGs5 touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "25WTQQ_ND0OxH0a0NaMxZJ": {
+   "name": "Wand-008",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "1vd117iPX7OACVCWu0ToIa",
+    "3lEHeUVSr0welkRrxhx8Ac"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "25Ypc_wzzDyx$qgqkJ9XgW": {
+   "name": "Wand-004",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2OUKzMobr3Dgjexcn37KW3",
+    "2YNfDvjpn0Eh4jCBWv9CR8"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2OUKzMobr3Dgjexcn37KW3",
+    "2YNfDvjpn0Eh4jCBWv9CR8"
+   ]
+  },
+  "27qI1bStf0evF8oQSTPlJP": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 2b$B_Zi8D4_f6Y1ge5PzS_ ATEND -> 27qI1bStf0evF8oQSTPlJP)",
+    "E2: ambiguous end (second candidate dropped: 1IRia_S7n8aPWdO9Wzqlz3 ATSTART -> 27qI1bStf0evF8oQSTPlJP)",
+    "E2: ambiguous end (downgraded L->T: 27qI1bStf0evF8oQSTPlJP ATEND -> 1IRia_S7n8aPWdO9Wzqlz3)"
+   ],
+   "partners_blocking": [
+    "1IRia_S7n8aPWdO9Wzqlz3",
+    "2b$B_Zi8D4_f6Y1ge5PzS_"
+   ],
+   "partners_with_far_reasons": [
+    "2_S$PmFYLBMRVm1S_WWPmS"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1IRia_S7n8aPWdO9Wzqlz3",
+    "2_S$PmFYLBMRVm1S_WWPmS",
+    "2b$B_Zi8D4_f6Y1ge5PzS_"
+   ]
+  },
+  "2873vw8Db3vgAAZpu2KStL": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "33lDbwuNr8bQU7IJKR9SbG"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2COqbN9Ar1teGZ3heZUREW": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: model geometry: sloped or roof-clipped top below the cut height; the regenerated wall is flat at its full height",
+    "E1: wall length varies with height (sloped start)",
+    "E1: top varies along the wall by 2.587 m (regenerated flat; min top -0.61 m vs cut)",
+    "E2: ambiguous end (downgraded L->T: 2COqbN9Ar1teGZ3heZUREW ATEND -> 24b0Rd_xP4FAw_B1IfVXZT)",
+    "E2: T-end ATEND lies 0.015 m off partner 24b0Rd_xP4FAw_B1IfVXZT finite axis at rest",
+    "E3: collinear continuation of 1Df9N9Ba9BZuOOwqKe0xPC without an authored join"
+   ],
+   "partners_blocking": [
+    "24b0Rd_xP4FAw_B1IfVXZT"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "24b0Rd_xP4FAw_B1IfVXZT"
+   ]
+  },
+  "2CqMJZlLn3ou6Dy7kJcSbw": {
+   "name": "Wand-013",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0VInEHj797HONGGrMYuQiu"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "0VInEHj797HONGGrMYuQiu"
+   ]
+  },
+  "2ErOT6wEj3ZwdrjHKD4Ypw": {
+   "name": "Wand-013",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2FYKZEHDX19vx9ScwwgGlS": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0al5RVX050duHvoCY6VRHm",
+    "1IfXYrgi96KOB346lEJOrW"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0al5RVX050duHvoCY6VRHm",
+    "0tNDZpy2H75h4YzNpKTRGy",
+    "10up2omr51pu$KTINrxvHt",
+    "1IfXYrgi96KOB346lEJOrW",
+    "3Ef6V7I9jDQgtBs498szhl"
+   ]
+  },
+  "2Fhxleb9XD1PBshElmJ0RM": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.200 m (regenerated flat; min top +1.88 m vs cut)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2hDAB3CW19bhEvaPGE6SVy",
+    "3yQQay3UH9bh_1GeTM7V8B"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2G1aqA3R53QQwWYOwkkSxn": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 1HtCAoIo54K96NGHBQl4DM touches end (gap 0.000 m)",
+    "E2: unjoined wall 0eQ04cQX59GfjuPSSUiAPl touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "1TbOX6ASPBIAJ13kBXEe6O"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1TbOX6ASPBIAJ13kBXEe6O"
+   ]
+  },
+  "2GFYhf3DLEBBSOtD6ywlD7": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2MMAeSh5r9lvnw0SJN7DMz"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1dDxlQoPT2_OoXM1I9fuQ$",
+    "2MMAeSh5r9lvnw0SJN7DMz"
+   ]
+  },
+  "2GciFzj2T0WAGWi4$FJ_lt": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0JaCWFm_jAYhYFPmxD0hiB"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "08F0hFpKr0HxYyIFq$Qqo6",
+    "0JaCWFm_jAYhYFPmxD0hiB"
+   ]
+  },
+  "2IamUxwvDAQeFJyGMogf90": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0kxYwIQDj2fwm50lJ09hxr",
+    "12IMhFxiv5lQ$YHyIOBwiP",
+    "3Ef6V7I9jDQgtBs498szhl"
+   ]
+  },
+  "2J9bHezwz9PBzVMpZHeU5O": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 2J9bHezwz9PBzVMpZHeU5O ATSTART -> 3Jg2WuGSb3VxFMDHW36aaK)",
+    "E2: ambiguous end (downgraded L->T: 3Jg2WuGSb3VxFMDHW36aaK ATSTART -> 2J9bHezwz9PBzVMpZHeU5O)",
+    "E2: ambiguous end (downgraded L->T: 2oy_oPZtH7FeAxTx8g1sB9 ATEND -> 2J9bHezwz9PBzVMpZHeU5O)",
+    "E2: join 2oy_oPZtH7FeAxTx8g1sB9 ATEND / 2J9bHezwz9PBzVMpZHeU5O ATPATH has no face contact at the cut height (gap 0.181 m)"
+   ],
+   "partners_blocking": [
+    "2oy_oPZtH7FeAxTx8g1sB9",
+    "3Jg2WuGSb3VxFMDHW36aaK"
+   ],
+   "partners_with_far_reasons": [
+    "0CpzklXb9EngCDGjfDMhoB",
+    "3UDlLwSzP4oOYU5yy7ktEE"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0CpzklXb9EngCDGjfDMhoB",
+    "2oy_oPZtH7FeAxTx8g1sB9",
+    "3Jg2WuGSb3VxFMDHW36aaK"
+   ]
+  },
+  "2KpCw6RV13CAS8AJDP9KE5": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1und$DqfH0rOMA$DKsukwS",
+    "3vxgmmza9Cj9fTAw5KJqKg"
+   ]
+  },
+  "2LKsOn2E18me5KRWnyaNJz": {
+   "name": "Wand-013",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E3: collinear continuation of 31LbcqfYn2BgldyALdJrDu without an authored join"
+   ],
+   "partners_blocking": [
+    "1Df9N9Ba9BZuOOwqKe0xPC"
+   ],
+   "partners_with_far_reasons": [
+    "2i9ldfA$LBLuOUTRdTUa8j"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1Df9N9Ba9BZuOOwqKe0xPC"
+   ]
+  },
+  "2MMAeSh5r9lvnw0SJN7DMz": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 1wq7hPw21Ay9x2mEm4QUFL ATSTART -> 2MMAeSh5r9lvnw0SJN7DMz)",
+    "E2: ambiguous end (downgraded L->T: 2MMAeSh5r9lvnw0SJN7DMz ATSTART -> 1wq7hPw21Ay9x2mEm4QUFL)",
+    "E2: ambiguous end (downgraded L->T: 3MJcjhgab8M8cz2vDmIGab ATSTART -> 2MMAeSh5r9lvnw0SJN7DMz)"
+   ],
+   "partners_blocking": [
+    "1WV2SJXJjB2PU$xuAoiJa6",
+    "1wq7hPw21Ay9x2mEm4QUFL",
+    "3MJcjhgab8M8cz2vDmIGab"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1wq7hPw21Ay9x2mEm4QUFL",
+    "2GFYhf3DLEBBSOtD6ywlD7",
+    "3MJcjhgab8M8cz2vDmIGab"
+   ]
+  },
+  "2N6HVC81r7RA_T0wxXEZpM": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0RoY8kXznBFAMux99HZjyl",
+    "3x8cRcwr16Av8J1uC_o5wM"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2NB67oXcv2gQ8$TTxANe60": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0s8D9MUNz36xePiZOyxyW0",
+    "3zMOJfjTf3_A0H0tDbe1CZ"
+   ]
+  },
+  "2NDIlZ6_L04g1k2kNOCHfQ": {
+   "name": "Wand-008",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2NiNvqvFH2v8n1tw7c56cz": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E1: wall length varies with height (sloped start)",
+    "E1: top varies along the wall by 1.425 m (regenerated flat; min top +0.34 m vs cut)"
+   ],
+   "partners_blocking": [
+    "2zFWZSmqX8TAvB36x7NuT0"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0DSbcpDZb7GRnsgXNK5ZUQ",
+    "13TPwTB1L1sR7xnjvGkMAK",
+    "1RTFjVGvnDwhfi58YGOyuU",
+    "2zFWZSmqX8TAvB36x7NuT0"
+   ]
+  },
+  "2OLl1M0hL96evt2In9_gxu": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0PQCsOB1f8z8jR0q0zslEO",
+    "1tD$kQXuXFRR7BELL$_swy"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2OUKzMobr3Dgjexcn37KW3": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 2OUKzMobr3Dgjexcn37KW3 ATSTART -> 1rQ$7QmiT9IwEDeykDD7ie)",
+    "E2: ambiguous end (downgraded L->T: 1rQ$7QmiT9IwEDeykDD7ie ATEND -> 2OUKzMobr3Dgjexcn37KW3)"
+   ],
+   "partners_blocking": [
+    "1rQ$7QmiT9IwEDeykDD7ie"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1QBqNxSET2nx$3DFHTaaTi",
+    "25Ypc_wzzDyx$qgqkJ9XgW"
+   ]
+  },
+  "2RjVZLLsT8vuzinnzPUl2n": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0RoY8kXznBFAMux99HZjyl",
+    "3x8cRcwr16Av8J1uC_o5wM"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2SMVLBA8v5fPNUhjcP2ZhB": {
+   "name": "Wand-003",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2iQ_$K2sr37BLvSzBIz_Qh",
+    "2lVpgfNDH5tuYXM5Da9c5J"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "10531jDSz6YfmtNnkhSh0J",
+    "2lVpgfNDH5tuYXM5Da9c5J"
+   ]
+  },
+  "2SvAduR6D0lO85FX_jFIGz": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "1rAh_iIFrE$eFVcJ9MqhJq",
+    "21inhECY53oRjJ0lzksnlM"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1rAh_iIFrE$eFVcJ9MqhJq",
+    "21inhECY53oRjJ0lzksnlM"
+   ]
+  },
+  "2UdkOo9DPDg82OQs$8OGs5": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2WHh6r4x951fdNr5QQDms7": {
+   "name": "Wand-003",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2WOGoAFUv0uvbgtVPK_YNN": {
+   "name": "Wand-010",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2YNfDvjpn0Eh4jCBWv9CR8": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 2YNfDvjpn0Eh4jCBWv9CR8 ATEND -> 1rQ$7QmiT9IwEDeykDD7ie)",
+    "E2: T-end ATEND lies 0.185 m off partner 1rQ$7QmiT9IwEDeykDD7ie finite axis at rest"
+   ],
+   "partners_blocking": [
+    "1rQ$7QmiT9IwEDeykDD7ie"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0s8D9MUNz36xePiZOyxyW0",
+    "25Ypc_wzzDyx$qgqkJ9XgW"
+   ]
+  },
+  "2_S$PmFYLBMRVm1S_WWPmS": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [
+    "1gD3xJC1fBz9A6Jv$Dw9Sm",
+    "27qI1bStf0evF8oQSTPlJP"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1gD3xJC1fBz9A6Jv$Dw9Sm",
+    "3vxgmmza9Cj9fTAw5KJqKg"
+   ]
+  },
+  "2aE3jC5aX539zvfYTJFjI5": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 36jYqbhE1EbuGAfUr_7YiI touches end (gap 0.000 m)",
+    "E2: unjoined wall 00RT21wGLC1BMeB3T8xyri touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "1jYPlaFqb3LAeOuFpArSB8"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2aTpgYPX5CMB_o24ZhiETO": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.200 m (regenerated flat; min top +1.76 m vs cut)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "37k72TOXz0pQQeoz2Jtkbu"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1sFD02YDLCX8gcr2Uj8vgk",
+    "37k72TOXz0pQQeoz2Jtkbu"
+   ]
+  },
+  "2b$B_Zi8D4_f6Y1ge5PzS_": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 2b$B_Zi8D4_f6Y1ge5PzS_ ATEND -> 27qI1bStf0evF8oQSTPlJP)",
+    "E2: T-end ATEND lies 0.185 m off partner 27qI1bStf0evF8oQSTPlJP finite axis at rest"
+   ],
+   "partners_blocking": [
+    "27qI1bStf0evF8oQSTPlJP"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "19GgEbt3H9lOCMQ7gP4NCF",
+    "2ft479EJHBh8$mWsFFUP7t"
+   ]
+  },
+  "2bEelGWe5BQBSQKfb8QJxk": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 24FWI6XKv0DvNlWn9YoeIM touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "3m3LbasPnFTgoBJxmJUOgo"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2baGVeDA16ywWYQOfjIb7z": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "07OrOTelr6EhiOJs9d9hUM"
+   ],
+   "partners_with_far_reasons": [
+    "1awfwuYon9aR6I6jKaPN6c"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1awfwuYon9aR6I6jKaPN6c",
+    "2hphTaiFP9m93MRN2OWmLc"
+   ]
+  },
+  "2ciH4a6AbDFOy$KqqfdM02": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "2t3EC5CQ95oR_1xjura98n"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1dDxlQoPT2_OoXM1I9fuQ$",
+    "2t3EC5CQ95oR_1xjura98n"
+   ]
+  },
+  "2ddDei1wr5Exbi3s8_iXQp": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.168 m (regenerated flat; min top +1.91 m vs cut)",
+    "E2: unjoined wall 35_tixuGjCZP9ela7eZkSx touches end (gap 0.000 m)",
+    "E3: collinear continuation of 35_tixuGjCZP9ela7eZkSx without an authored join"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "3gmjiYne100hi3hwmNeM8K"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2drP0eM3HDGu2WKRtOB$ND": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 3AKiS$I$bC0w4JOfq8lDXB touches end (gap 0.000 m)",
+    "E3: collinear continuation of 3AKiS$I$bC0w4JOfq8lDXB without an authored join",
+    "E2: unjoined wall 1HtCAoIo54K96NGHBQl4DM touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "0Dn56I5B539xIeKp9QQWZ6"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0Dn56I5B539xIeKp9QQWZ6"
+   ]
+  },
+  "2en3ytvQz1fAQ0vnZYQ_5h": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E3: interior crossing with unjoined 0IrKq28EDCcOSBmuRocrvc (0.305 m2 overlap)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "0bM$GUnvv9IxeCAnUqoe7Q"
+   ]
+  },
+  "2f8Z2J$XTFJQVzUkQB7NTl": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 2f8Z2J$XTFJQVzUkQB7NTl ATSTART -> 2rtSkwxv57cPnkYvE_deli)",
+    "E2: ambiguous end (downgraded L->T: 2rtSkwxv57cPnkYvE_deli ATSTART -> 2f8Z2J$XTFJQVzUkQB7NTl)",
+    "E2: ambiguous end (downgraded L->T: 0rJes8jeP26uAPvIQ_GFjQ ATEND -> 2f8Z2J$XTFJQVzUkQB7NTl)"
+   ],
+   "partners_blocking": [
+    "0rJes8jeP26uAPvIQ_GFjQ",
+    "2jhkaelzL2iunEkdTUwfPs",
+    "2rtSkwxv57cPnkYvE_deli",
+    "33eveBgbT1OeZXY347pDi9"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2jhkaelzL2iunEkdTUwfPs",
+    "2rtSkwxv57cPnkYvE_deli"
+   ]
+  },
+  "2fl09cazD6uOObLXvsQwF_": {
+   "name": "Wand-008",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2ft479EJHBh8$mWsFFUP7t": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0CpzklXb9EngCDGjfDMhoB",
+    "2b$B_Zi8D4_f6Y1ge5PzS_"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0CpzklXb9EngCDGjfDMhoB",
+    "19kS4qkqzCY843PpdpO_K0",
+    "2b$B_Zi8D4_f6Y1ge5PzS_",
+    "329c6BYxz8aQK0niDG1$$B"
+   ]
+  },
+  "2hDAB3CW19bhEvaPGE6SVy": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 2hDAB3CW19bhEvaPGE6SVy ATEND -> 0HeLeXrUjB5Om$mMRsJ8A5)",
+    "E3: collinear continuation of 2uBBvE9hP4nBEF8fMMlh4t without an authored join"
+   ],
+   "partners_blocking": [
+    "0HeLeXrUjB5Om$mMRsJ8A5"
+   ],
+   "partners_with_far_reasons": [
+    "2Fhxleb9XD1PBshElmJ0RM"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2hphTaiFP9m93MRN2OWmLc": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "3$qodHxWnDyeydCYQdoyaK"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2baGVeDA16ywWYQOfjIb7z",
+    "3$qodHxWnDyeydCYQdoyaK"
+   ]
+  },
+  "2i9ldfA$LBLuOUTRdTUa8j": {
+   "name": "Wand-014",
+   "editable": false,
+   "reasons": [
+    "E3: interior crossing with unjoined 24b0Rd_xP4FAw_B1IfVXZT (0.011 m2 overlap)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2LKsOn2E18me5KRWnyaNJz"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "2LKsOn2E18me5KRWnyaNJz"
+   ]
+  },
+  "2iQ_$K2sr37BLvSzBIz_Qh": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.200 m (regenerated flat; min top +1.96 m vs cut)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "2SMVLBA8v5fPNUhjcP2ZhB",
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ]
+  },
+  "2jhkaelzL2iunEkdTUwfPs": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E3: collinear continuation of 2rtSkwxv57cPnkYvE_deli without an authored join"
+   ],
+   "partners_blocking": [
+    "2f8Z2J$XTFJQVzUkQB7NTl"
+   ],
+   "partners_with_far_reasons": [
+    "3A8nVTKc9AHgiD1eq_WPgq"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2f8Z2J$XTFJQVzUkQB7NTl"
+   ]
+  },
+  "2lGOF7dZ51_g2YNemP5m8O": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E2: unjoined wall 3yQQay3UH9bh_1GeTM7V8B touches end (gap 0.000 m)",
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2ybLYnqDX4suzssUzbhCss",
+    "38qz39JnvByxgChS0RZYml"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2lVpgfNDH5tuYXM5Da9c5J": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 2sefCfpY57xxTQsOXlwTy9 ATEND -> 2lVpgfNDH5tuYXM5Da9c5J)"
+   ],
+   "partners_blocking": [
+    "2sefCfpY57xxTQsOXlwTy9"
+   ],
+   "partners_with_far_reasons": [
+    "2xSZYXiHX50RbZO2zyBckK"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2SMVLBA8v5fPNUhjcP2ZhB",
+    "2sefCfpY57xxTQsOXlwTy9"
+   ]
+  },
+  "2mlS7A4HH3nvVLiA9_QZdN": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 33eveBgbT1OeZXY347pDi9 ATEND -> 2mlS7A4HH3nvVLiA9_QZdN)",
+    "E2: ambiguous end (downgraded L->T: 2mlS7A4HH3nvVLiA9_QZdN ATEND -> 33eveBgbT1OeZXY347pDi9)",
+    "E2: unjoined wall 3mWd4C2fv0VuLoW70RRhsB touches end (gap 0.000 m)",
+    "E3: collinear continuation of 3mWd4C2fv0VuLoW70RRhsB without an authored join",
+    "E3: collinear continuation of 3A8nVTKc9AHgiD1eq_WPgq without an authored join",
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [
+    "33eveBgbT1OeZXY347pDi9"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2oy_oPZtH7FeAxTx8g1sB9": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 2oy_oPZtH7FeAxTx8g1sB9 ATEND -> 2J9bHezwz9PBzVMpZHeU5O)",
+    "E2: ambiguous end (downgraded L->T: 2oy_oPZtH7FeAxTx8g1sB9 ATSTART -> 23aSAhMFH8Qgnn$lCPluPs)",
+    "E2: join 2oy_oPZtH7FeAxTx8g1sB9 ATEND / 2J9bHezwz9PBzVMpZHeU5O ATPATH has no face contact at the cut height (gap 0.181 m)",
+    "E2: T-end ATEND lies 0.200 m off partner 2J9bHezwz9PBzVMpZHeU5O finite axis at rest"
+   ],
+   "partners_blocking": [
+    "23aSAhMFH8Qgnn$lCPluPs",
+    "2J9bHezwz9PBzVMpZHeU5O"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "23aSAhMFH8Qgnn$lCPluPs",
+    "2J9bHezwz9PBzVMpZHeU5O"
+   ]
+  },
+  "2pMcEDOXLBXfGLcCuitDFQ": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0s8D9MUNz36xePiZOyxyW0",
+    "3QC2Ojukj83fQh7WLjDMlc",
+    "3jv1ENUxnBP9Hk_5IzMzQE"
+   ]
+  },
+  "2rtSkwxv57cPnkYvE_deli": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E1: wall length varies with height (sloped end)",
+    "E2: ambiguous end (second candidate dropped: 2f8Z2J$XTFJQVzUkQB7NTl ATSTART -> 2rtSkwxv57cPnkYvE_deli)",
+    "E2: ambiguous end (downgraded L->T: 2rtSkwxv57cPnkYvE_deli ATSTART -> 2f8Z2J$XTFJQVzUkQB7NTl)",
+    "E3: collinear continuation of 2jhkaelzL2iunEkdTUwfPs without an authored join"
+   ],
+   "partners_blocking": [
+    "2f8Z2J$XTFJQVzUkQB7NTl"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2f8Z2J$XTFJQVzUkQB7NTl"
+   ]
+  },
+  "2sEhVxCdjBowkWg5CshpOI": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E1: wall length varies with height (sloped end)",
+    "E1: top varies along the wall by 0.158 m (regenerated flat; min top -0.08 m vs cut)",
+    "E3: collinear continuation of 0QdI0HYOr0xfNER$Qp7g_9 without an authored join",
+    "E2: unjoined wall 0QdI0HYOr0xfNER$Qp7g_9 touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2sefCfpY57xxTQsOXlwTy9": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 2sefCfpY57xxTQsOXlwTy9 ATEND -> 2lVpgfNDH5tuYXM5Da9c5J)",
+    "E2: T-end ATEND lies 0.315 m off partner 2lVpgfNDH5tuYXM5Da9c5J finite axis at rest"
+   ],
+   "partners_blocking": [
+    "2lVpgfNDH5tuYXM5Da9c5J"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "10531jDSz6YfmtNnkhSh0J",
+    "2lVpgfNDH5tuYXM5Da9c5J"
+   ]
+  },
+  "2t3EC5CQ95oR_1xjura98n": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: other: difference along the wall (see plot)"
+   ],
+   "partners_blocking": [
+    "1wq7hPw21Ay9x2mEm4QUFL"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1_kJYVuSr9J9MmUEZo4ZQt",
+    "1tpTHgLKv0rx6lOmKM5_n1",
+    "1wq7hPw21Ay9x2mEm4QUFL",
+    "2ciH4a6AbDFOy$KqqfdM02",
+    "38$0k$pmL1c8eBK0FUVwmB"
+   ]
+  },
+  "2tK4cREC5CkBiEO6sgSYje": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E3: collinear continuation of 24b0Rd_xP4FAw_B1IfVXZT without an authored join"
+   ],
+   "partners_blocking": [
+    "1otL4FMpb38x7iIZklodb9",
+    "35g9kqa5HEUAHY0e_80CDY"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1otL4FMpb38x7iIZklodb9",
+    "35g9kqa5HEUAHY0e_80CDY"
+   ]
+  },
+  "2t_$K9JgzFzPyyjqklJIz9": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "0hgZt3NkH9OAcKeC3Djk9Q"
+   ],
+   "partners_with_far_reasons": [
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ]
+  },
+  "2tlx5ETvz23B8aECCNRfOK": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E1: wall length varies with height (sloped end)",
+    "E2: unjoined wall 0lt$ZMQWnDQfqw6ZhH01MU touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2uBBvE9hP4nBEF8fMMlh4t": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E3: collinear continuation of 2hDAB3CW19bhEvaPGE6SVy without an authored join"
+   ],
+   "partners_blocking": [
+    "0HeLeXrUjB5Om$mMRsJ8A5",
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ]
+  },
+  "2xSZYXiHX50RbZO2zyBckK": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.200 m (regenerated flat; min top +1.96 m vs cut)"
+   ],
+   "partners_blocking": [
+    "2lVpgfNDH5tuYXM5Da9c5J"
+   ],
+   "partners_with_far_reasons": [
+    "3AKiS$I$bC0w4JOfq8lDXB"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "2lVpgfNDH5tuYXM5Da9c5J"
+   ]
+  },
+  "2xx_jIvVHBoxKjFpEK$GIw": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 36jYqbhE1EbuGAfUr_7YiI touches end (gap 0.000 m)",
+    "E2: unjoined wall 2873vw8Db3vgAAZpu2KStL touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "0xenS6veP36gsUb_GXm20x"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2ybLYnqDX4suzssUzbhCss": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E3: interior crossing with unjoined 38qz39JnvByxgChS0RZYml (0.000 m2 overlap)",
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0$9G8E$O966h2q47XUkqwZ",
+    "2lGOF7dZ51_g2YNemP5m8O",
+    "3gmjiYne100hi3hwmNeM8K"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "2zFWZSmqX8TAvB36x7NuT0": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 2zFWZSmqX8TAvB36x7NuT0 ATSTART -> 23aSAhMFH8Qgnn$lCPluPs)",
+    "E2: ambiguous end (downgraded L->T: 23aSAhMFH8Qgnn$lCPluPs ATSTART -> 2zFWZSmqX8TAvB36x7NuT0)",
+    "E2: ambiguous end (downgraded L->T: 0aaGTYGszCW87z8D6S_Oto ATSTART -> 2zFWZSmqX8TAvB36x7NuT0)"
+   ],
+   "partners_blocking": [
+    "0aaGTYGszCW87z8D6S_Oto",
+    "23aSAhMFH8Qgnn$lCPluPs",
+    "2NiNvqvFH2v8n1tw7c56cz"
+   ],
+   "partners_with_far_reasons": [
+    "1gD3xJC1fBz9A6Jv$Dw9Sm"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0aaGTYGszCW87z8D6S_Oto",
+    "1gD3xJC1fBz9A6Jv$Dw9Sm",
+    "23aSAhMFH8Qgnn$lCPluPs",
+    "2NiNvqvFH2v8n1tw7c56cz",
+    "3zCqc4fRzD3B5kCwFsJnKg"
+   ]
+  },
+  "3$VCcUW1913vTAF$kPsMc$": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1rj4U_O_L0pvmED8v5TvtE"
+   ],
+   "partners_with_far_reasons": [
+    "1ZqqAE8YLEEPHXFVcUj30q"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "15b8hMYtf0bQrCpin_gUyu",
+    "1LC_31lwDEphcqA$opn$so",
+    "1ZqqAE8YLEEPHXFVcUj30q",
+    "1rj4U_O_L0pvmED8v5TvtE"
+   ]
+  },
+  "3$W9W0E7vE4vPMQ$Ya8cMl": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 3$W9W0E7vE4vPMQ$Ya8cMl ATEND -> 1kA1rpodD7mwhe5dccGiQT)",
+    "E2: T-end ATEND lies 0.405 m off partner 1kA1rpodD7mwhe5dccGiQT finite axis at rest"
+   ],
+   "partners_blocking": [
+    "1kA1rpodD7mwhe5dccGiQT"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0DSbcpDZb7GRnsgXNK5ZUQ",
+    "1kA1rpodD7mwhe5dccGiQT"
+   ]
+  },
+  "3$qodHxWnDyeydCYQdoyaK": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 3$qodHxWnDyeydCYQdoyaK ATEND -> 07OrOTelr6EhiOJs9d9hUM)",
+    "E2: ambiguous end (downgraded L->T: 07OrOTelr6EhiOJs9d9hUM ATEND -> 3$qodHxWnDyeydCYQdoyaK)"
+   ],
+   "partners_blocking": [
+    "07OrOTelr6EhiOJs9d9hUM",
+    "1ZqqAE8YLEEPHXFVcUj30q",
+    "1awfwuYon9aR6I6jKaPN6c"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1ZqqAE8YLEEPHXFVcUj30q",
+    "1awfwuYon9aR6I6jKaPN6c",
+    "2hphTaiFP9m93MRN2OWmLc"
+   ]
+  },
+  "3$si6FGrb1_92lu4$TWuXF": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "0hgZt3NkH9OAcKeC3Djk9Q"
+   ],
+   "partners_with_far_reasons": [
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ]
+  },
+  "308qnzHQ51cvsM4q_NP7iQ": {
+   "name": "Wand-007",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "30i5VS$ZfCjw4NidspJnHX": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0R5wf_VJP7GOLGYrCtQeei ATSTART -> 30i5VS$ZfCjw4NidspJnHX)",
+    "E2: ambiguous end (second candidate dropped: 1WV2SJXJjB2PU$xuAoiJa6 ATEND -> 30i5VS$ZfCjw4NidspJnHX)",
+    "E2: ambiguous end (second candidate dropped: 30i5VS$ZfCjw4NidspJnHX ATSTART -> 1WV2SJXJjB2PU$xuAoiJa6)",
+    "E2: unjoined wall 1WV2SJXJjB2PU$xuAoiJa6 touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "0R5wf_VJP7GOLGYrCtQeei",
+    "3MJcjhgab8M8cz2vDmIGab"
+   ],
+   "partners_with_far_reasons": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "36IM0nx818dQ0Sd$ZGoxir",
+    "3MJcjhgab8M8cz2vDmIGab"
+   ]
+  },
+  "31LbcqfYn2BgldyALdJrDu": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 31LbcqfYn2BgldyALdJrDu ATEND -> 1Df9N9Ba9BZuOOwqKe0xPC)",
+    "E2: ambiguous end (downgraded L->T: 3FxFBWPRH5t8tSwCxVRtNn ATEND -> 31LbcqfYn2BgldyALdJrDu)",
+    "E2: T-end ATEND lies 0.015 m off partner 1Df9N9Ba9BZuOOwqKe0xPC finite axis at rest",
+    "E3: collinear continuation of 2LKsOn2E18me5KRWnyaNJz without an authored join"
+   ],
+   "partners_blocking": [
+    "1Df9N9Ba9BZuOOwqKe0xPC",
+    "1RUxHawJD3hf66adM_h0Jo",
+    "3FxFBWPRH5t8tSwCxVRtNn"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1Df9N9Ba9BZuOOwqKe0xPC",
+    "1RUxHawJD3hf66adM_h0Jo"
+   ]
+  },
+  "31gEvuNRr0NAupSl0P82vE": {
+   "name": "Wand-003",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "329c6BYxz8aQK0niDG1$$B": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "24FWI6XKv0DvNlWn9YoeIM",
+    "2ft479EJHBh8$mWsFFUP7t"
+   ]
+  },
+  "32v5FPL6L7kRvO9z$X0ESv": {
+   "name": "Wand-007",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E1: top varies along the wall by 1.312 m (regenerated flat; min top +0.57 m vs cut)"
+   ],
+   "partners_blocking": [
+    "2uBBvE9hP4nBEF8fMMlh4t",
+    "35_tixuGjCZP9ela7eZkSx",
+    "3QVwUvtpb8PAc7EmFAuzzG"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "3QVwUvtpb8PAc7EmFAuzzG"
+   ]
+  },
+  "33eveBgbT1OeZXY347pDi9": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 33eveBgbT1OeZXY347pDi9 ATEND -> 2mlS7A4HH3nvVLiA9_QZdN)",
+    "E2: ambiguous end (downgraded L->T: 2mlS7A4HH3nvVLiA9_QZdN ATEND -> 33eveBgbT1OeZXY347pDi9)",
+    "E3: collinear continuation of 0rJes8jeP26uAPvIQ_GFjQ without an authored join"
+   ],
+   "partners_blocking": [
+    "2f8Z2J$XTFJQVzUkQB7NTl",
+    "2mlS7A4HH3nvVLiA9_QZdN",
+    "3A8nVTKc9AHgiD1eq_WPgq"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "2f8Z2J$XTFJQVzUkQB7NTl"
+   ]
+  },
+  "33lDbwuNr8bQU7IJKR9SbG": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: wall length varies with height (sloped end)",
+    "E1: top varies along the wall by 2.908 m (regenerated flat; min top -0.64 m vs cut)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "35De4eni9Dx9fQIl$0AKBO": {
+   "name": "Wand-008",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ]
+  },
+  "35_tixuGjCZP9ela7eZkSx": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E3: interior crossing with unjoined 0HeLeXrUjB5Om$mMRsJ8A5 (0.088 m2 overlap)",
+    "E3: collinear continuation of 2ddDei1wr5Exbi3s8_iXQp without an authored join",
+    "E2: unjoined wall 2ddDei1wr5Exbi3s8_iXQp touches end (gap 0.000 m)",
+    "E2: unjoined wall 0Qa2WqrgLC08bMBPO8Yr9g touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "1EzFftqpb7Y8ixfo13ivDp",
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ]
+  },
+  "35g9kqa5HEUAHY0e_80CDY": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0VInEHj797HONGGrMYuQiu ATSTART -> 35g9kqa5HEUAHY0e_80CDY)"
+   ],
+   "partners_blocking": [
+    "0VInEHj797HONGGrMYuQiu",
+    "1knlkSF4j1sRpipo85om52"
+   ],
+   "partners_with_far_reasons": [
+    "2tK4cREC5CkBiEO6sgSYje"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0VInEHj797HONGGrMYuQiu",
+    "1knlkSF4j1sRpipo85om52"
+   ]
+  },
+  "36IM0nx818dQ0Sd$ZGoxir": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "1Yyfbdo5TAUQ_WwQ1aLbGq",
+    "1e7wKd4kT9GRMuoLfA092d",
+    "30i5VS$ZfCjw4NidspJnHX"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0s8D9MUNz36xePiZOyxyW0",
+    "1QBqNxSET2nx$3DFHTaaTi",
+    "1e7wKd4kT9GRMuoLfA092d",
+    "1wXb92DFv8O9wEzb6iJisW",
+    "30i5VS$ZfCjw4NidspJnHX",
+    "3zMOJfjTf3_A0H0tDbe1CZ"
+   ]
+  },
+  "36jYqbhE1EbuGAfUr_7YiI": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "00RT21wGLC1BMeB3T8xyri"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "00RT21wGLC1BMeB3T8xyri"
+   ]
+  },
+  "37g4UVprHEEvAiE2llYeRQ": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "0$HwS4w$jBH92p$P3rdwi9"
+   ],
+   "partners_with_far_reasons": [
+    "3Aur7z$VP9H8nJTN2w4lqE",
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0$HwS4w$jBH92p$P3rdwi9",
+    "0tNDZpy2H75h4YzNpKTRGy",
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ]
+  },
+  "37k72TOXz0pQQeoz2Jtkbu": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 37k72TOXz0pQQeoz2Jtkbu ATEND -> 1bI0pIc9j3KO9lzclgRr1a)",
+    "E2: ambiguous end (downgraded L->T: 1bI0pIc9j3KO9lzclgRr1a ATEND -> 37k72TOXz0pQQeoz2Jtkbu)"
+   ],
+   "partners_blocking": [
+    "1bI0pIc9j3KO9lzclgRr1a",
+    "1wq7hPw21Ay9x2mEm4QUFL",
+    "3dNFe$Fqb9I9w5vUeW5cvm"
+   ],
+   "partners_with_far_reasons": [
+    "2aTpgYPX5CMB_o24ZhiETO"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1wq7hPw21Ay9x2mEm4QUFL",
+    "2aTpgYPX5CMB_o24ZhiETO",
+    "3dNFe$Fqb9I9w5vUeW5cvm"
+   ]
+  },
+  "38$0k$pmL1c8eBK0FUVwmB": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "2t3EC5CQ95oR_1xjura98n"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0qnq1Ttjf73PBxDWwE_rBb",
+    "1dDxlQoPT2_OoXM1I9fuQ$",
+    "2t3EC5CQ95oR_1xjura98n"
+   ]
+  },
+  "38qz39JnvByxgChS0RZYml": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E3: interior crossing with unjoined 2ybLYnqDX4suzssUzbhCss (0.000 m2 overlap)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0$9G8E$O966h2q47XUkqwZ",
+    "2lGOF7dZ51_g2YNemP5m8O"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3A8nVTKc9AHgiD1eq_WPgq": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E3: collinear continuation of 2mlS7A4HH3nvVLiA9_QZdN without an authored join"
+   ],
+   "partners_blocking": [
+    "33eveBgbT1OeZXY347pDi9"
+   ],
+   "partners_with_far_reasons": [
+    "2jhkaelzL2iunEkdTUwfPs"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "2jhkaelzL2iunEkdTUwfPs"
+   ]
+  },
+  "3A9vhe6qj6yfHFS5BTAPEq": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0aaGTYGszCW87z8D6S_Oto"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0aaGTYGszCW87z8D6S_Oto",
+    "3vxgmmza9Cj9fTAw5KJqKg"
+   ]
+  },
+  "3AI2qMbIP2wuUxkaF32$VM": {
+   "name": "Wand-005",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction"
+   ],
+   "partners_blocking": [
+    "1KvSIc0WTE28wc5TtoTxV2"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3AKiS$I$bC0w4JOfq8lDXB": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E3: collinear continuation of 2drP0eM3HDGu2WKRtOB$ND without an authored join"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2xSZYXiHX50RbZO2zyBckK"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1HtCAoIo54K96NGHBQl4DM"
+   ]
+  },
+  "3Aur7z$VP9H8nJTN2w4lqE": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.200 m (regenerated flat; min top +1.96 m vs cut)"
+   ],
+   "partners_blocking": [
+    "0eQ04cQX59GfjuPSSUiAPl"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "37g4UVprHEEvAiE2llYeRQ"
+   ]
+  },
+  "3B4GAuXFrDCvh$XwGd9GeJ": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "14L239vBv8YhUp12jyC70U",
+    "2iQ_$K2sr37BLvSzBIz_Qh",
+    "3Pvbr_mln5Zw4Tfr2KfIOV"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0Spp0RYcLCkBzQvH8nI5jt",
+    "14L239vBv8YhUp12jyC70U",
+    "37g4UVprHEEvAiE2llYeRQ",
+    "3Pvbr_mln5Zw4Tfr2KfIOV"
+   ]
+  },
+  "3Ef6V7I9jDQgtBs498szhl": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1mZxGNWv9AUQWVk4Ogcsbx"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1mZxGNWv9AUQWVk4Ogcsbx",
+    "2FYKZEHDX19vx9ScwwgGlS",
+    "2IamUxwvDAQeFJyGMogf90"
+   ]
+  },
+  "3EiYYpavL5BvTO5yuwttV2": {
+   "name": "Wand-007",
+   "editable": false,
+   "reasons": [
+    "E2: unjoined wall 0OOwsfapLDcuOvbBeKNoD$ touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "1KvSIc0WTE28wc5TtoTxV2"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3FxFBWPRH5t8tSwCxVRtNn": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 3FxFBWPRH5t8tSwCxVRtNn ATEND -> 31LbcqfYn2BgldyALdJrDu)",
+    "E3: collinear continuation of 1RUxHawJD3hf66adM_h0Jo without an authored join",
+    "E2: unjoined wall 2873vw8Db3vgAAZpu2KStL touches end (gap 0.000 m)",
+    "E2: unjoined wall 33lDbwuNr8bQU7IJKR9SbG touches end (gap 0.010 m)"
+   ],
+   "partners_blocking": [
+    "31LbcqfYn2BgldyALdJrDu"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "31LbcqfYn2BgldyALdJrDu"
+   ]
+  },
+  "3G3onBNjjBoujY1RzU16dz": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 3bBmCt_bvAWxh5DQeRDw6N ATEND -> 3G3onBNjjBoujY1RzU16dz)",
+    "E2: ambiguous end (second candidate dropped: 0xdauQxJvBcfNc6EJ06TWh ATSTART -> 3G3onBNjjBoujY1RzU16dz)",
+    "E2: ambiguous end (downgraded L->T: 3G3onBNjjBoujY1RzU16dz ATEND -> 0xdauQxJvBcfNc6EJ06TWh)"
+   ],
+   "partners_blocking": [
+    "0xdauQxJvBcfNc6EJ06TWh",
+    "3bBmCt_bvAWxh5DQeRDw6N"
+   ],
+   "partners_with_far_reasons": [
+    "1ZqqAE8YLEEPHXFVcUj30q"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "0xdauQxJvBcfNc6EJ06TWh",
+    "1ZqqAE8YLEEPHXFVcUj30q",
+    "3bBmCt_bvAWxh5DQeRDw6N"
+   ]
+  },
+  "3JURkm6gDES9BLU_fYCj4R": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 1awfwuYon9aR6I6jKaPN6c ATSTART -> 3JURkm6gDES9BLU_fYCj4R)",
+    "E2: ambiguous end (downgraded L->T: 3JURkm6gDES9BLU_fYCj4R ATSTART -> 1awfwuYon9aR6I6jKaPN6c)",
+    "E2: ambiguous end (downgraded L->T: 3JURkm6gDES9BLU_fYCj4R ATEND -> 0hgZt3NkH9OAcKeC3Djk9Q)",
+    "E2: ambiguous end (downgraded L->T: 1NiGrt1iP8cu5e3R0JKjtp ATSTART -> 3JURkm6gDES9BLU_fYCj4R)",
+    "E2: T-end ATEND lies 0.200 m off partner 0hgZt3NkH9OAcKeC3Djk9Q finite axis at rest"
+   ],
+   "partners_blocking": [
+    "0hgZt3NkH9OAcKeC3Djk9Q",
+    "1NiGrt1iP8cu5e3R0JKjtp",
+    "1awfwuYon9aR6I6jKaPN6c"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0kxYwIQDj2fwm50lJ09hxr",
+    "1NiGrt1iP8cu5e3R0JKjtp",
+    "1awfwuYon9aR6I6jKaPN6c"
+   ]
+  },
+  "3JcK2P6LH1vPS0lXpoSNLu": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1rj4U_O_L0pvmED8v5TvtE"
+   ],
+   "partners_with_far_reasons": [
+    "3bBmCt_bvAWxh5DQeRDw6N"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "15b8hMYtf0bQrCpin_gUyu",
+    "1rj4U_O_L0pvmED8v5TvtE",
+    "3bBmCt_bvAWxh5DQeRDw6N"
+   ]
+  },
+  "3Jg2WuGSb3VxFMDHW36aaK": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 2J9bHezwz9PBzVMpZHeU5O ATSTART -> 3Jg2WuGSb3VxFMDHW36aaK)",
+    "E2: ambiguous end (downgraded L->T: 3Jg2WuGSb3VxFMDHW36aaK ATSTART -> 2J9bHezwz9PBzVMpZHeU5O)",
+    "E2: T-end ATSTART lies 0.185 m off partner 2J9bHezwz9PBzVMpZHeU5O finite axis at rest"
+   ],
+   "partners_blocking": [
+    "2J9bHezwz9PBzVMpZHeU5O"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "08F0hFpKr0HxYyIFq$Qqo6",
+    "2J9bHezwz9PBzVMpZHeU5O"
+   ]
+  },
+  "3Ky1cix7P0ERTNrLgLWAo_": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E3: interior crossing with unjoined 0fVU4$BFn0zBFrxfh1ll5J (0.065 m2 overlap)",
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [
+    "0lt$ZMQWnDQfqw6ZhH01MU",
+    "1k7TMvtZfFqQrDa9vDtZgO"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0lt$ZMQWnDQfqw6ZhH01MU",
+    "1k7TMvtZfFqQrDa9vDtZgO"
+   ]
+  },
+  "3LtL5IcVf9b8WoKcT$585u": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 3B4GAuXFrDCvh$XwGd9GeJ touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "0NC4Fhwwn8YPxTDHIkR7Rm"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3MJcjhgab8M8cz2vDmIGab": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 3MJcjhgab8M8cz2vDmIGab ATSTART -> 2MMAeSh5r9lvnw0SJN7DMz)",
+    "E3: collinear continuation of 0R5wf_VJP7GOLGYrCtQeei without an authored join",
+    "E2: unjoined wall 3vYVz3F8bE8QcjIP2qStxM touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "2MMAeSh5r9lvnw0SJN7DMz",
+    "30i5VS$ZfCjw4NidspJnHX"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "2MMAeSh5r9lvnw0SJN7DMz",
+    "30i5VS$ZfCjw4NidspJnHX"
+   ]
+  },
+  "3MOrtT0bz2PPB7BUhS13AJ": {
+   "name": "Wand-010",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "3hjMfYofbCKPKxCty6n_LL"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3MVTYWSw5Bx8ShRV6i3jHO": {
+   "name": "Wand-005",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ],
+   "partners_with_far_reasons": [
+    "1_bp8kYJ509OxOvYsc4uTN"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ]
+  },
+  "3N465wy6D1lBW4tGOWCVrn": {
+   "name": "Wand-010",
+   "editable": false,
+   "reasons": [
+    "E2: unjoined wall 35De4eni9Dx9fQIl$0AKBO touches end (gap 0.000 m)",
+    "E2: unjoined wall 2fl09cazD6uOObLXvsQwF_ touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3NYfeg_v53$vJozpQl4URo": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "13TPwTB1L1sR7xnjvGkMAK",
+    "1RTFjVGvnDwhfi58YGOyuU",
+    "1p$ldT4iv0WObKx8Kh5GNO"
+   ]
+  },
+  "3OxDNPPk58zPNqaRlnEr5O": {
+   "name": "Wand-008",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3Pvbr_mln5Zw4Tfr2KfIOV": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 0$W0_xzQvEmvK7226EPf3Y ATSTART -> 3Pvbr_mln5Zw4Tfr2KfIOV)",
+    "E2: ambiguous end (second candidate dropped: 0hgZt3NkH9OAcKeC3Djk9Q ATEND -> 3Pvbr_mln5Zw4Tfr2KfIOV)",
+    "E2: ambiguous end (second candidate dropped: 3Pvbr_mln5Zw4Tfr2KfIOV ATSTART -> 0hgZt3NkH9OAcKeC3Djk9Q)",
+    "E2: unjoined wall 0hgZt3NkH9OAcKeC3Djk9Q touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "0$W0_xzQvEmvK7226EPf3Y",
+    "1NiGrt1iP8cu5e3R0JKjtp"
+   ],
+   "partners_with_far_reasons": [
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1NiGrt1iP8cu5e3R0JKjtp",
+    "3B4GAuXFrDCvh$XwGd9GeJ"
+   ]
+  },
+  "3QC2Ojukj83fQh7WLjDMlc": {
+   "name": "Wand-004",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "1oDCp5OHr6iOu7x_QnNW81"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1oDCp5OHr6iOu7x_QnNW81",
+    "2pMcEDOXLBXfGLcCuitDFQ"
+   ]
+  },
+  "3QVwUvtpb8PAc7EmFAuzzG": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E1: wall length varies with height (sloped start)",
+    "E2: ambiguous end (second candidate dropped: 3QVwUvtpb8PAc7EmFAuzzG ATEND -> 19YWxQ_S9FtP3qKP1Ves1x)",
+    "E2: ambiguous end (downgraded L->T: 19YWxQ_S9FtP3qKP1Ves1x ATEND -> 3QVwUvtpb8PAc7EmFAuzzG)",
+    "E2: join 19YWxQ_S9FtP3qKP1Ves1x ATEND / 3QVwUvtpb8PAc7EmFAuzzG ATPATH has no face contact at the cut height (gap 0.051 m)"
+   ],
+   "partners_blocking": [
+    "19YWxQ_S9FtP3qKP1Ves1x",
+    "1EzFftqpb7Y8ixfo13ivDp"
+   ],
+   "partners_with_far_reasons": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ]
+  },
+  "3QlEejBWjElP9RjWc0cZRZ": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "2KpCw6RV13CAS8AJDP9KE5"
+   ],
+   "partners_with_far_reasons": [
+    "2b$B_Zi8D4_f6Y1ge5PzS_"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "19kS4qkqzCY843PpdpO_K0",
+    "2KpCw6RV13CAS8AJDP9KE5",
+    "2b$B_Zi8D4_f6Y1ge5PzS_"
+   ]
+  },
+  "3SwhYspVPFFuWCE2eu3ATW": {
+   "name": "Wand-011",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0HeLeXrUjB5Om$mMRsJ8A5"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3TR5eGW$r88BIK_6QmLkmt": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0K5qQmw7LBrwp0Kmb4EZYL",
+    "0xPy82JTTEX9qo8ngNteGk"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "0xPy82JTTEX9qo8ngNteGk"
+   ]
+  },
+  "3UDlLwSzP4oOYU5yy7ktEE": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 1M_BlhHXbDU8ivjW02E7Gg ATSTART -> 3UDlLwSzP4oOYU5yy7ktEE)"
+   ],
+   "partners_blocking": [
+    "1M_BlhHXbDU8ivjW02E7Gg",
+    "23aSAhMFH8Qgnn$lCPluPs",
+    "2J9bHezwz9PBzVMpZHeU5O"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "23aSAhMFH8Qgnn$lCPluPs",
+    "2J9bHezwz9PBzVMpZHeU5O"
+   ]
+  },
+  "3ULUH_hVDBmeR9U7x5JJRo": {
+   "name": "Wand-013",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "18_u2dX9946wSP$M3YVlzg"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3WxvXe8DLDFO7HXq8mEWU4": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (downgraded L->T: 3WxvXe8DLDFO7HXq8mEWU4 ATEND -> 1gD3xJC1fBz9A6Jv$Dw9Sm)"
+   ],
+   "partners_blocking": [
+    "1gD3xJC1fBz9A6Jv$Dw9Sm"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1gD3xJC1fBz9A6Jv$Dw9Sm",
+    "3zCqc4fRzD3B5kCwFsJnKg"
+   ]
+  },
+  "3YB14tJCn6yePx8rURcJzn": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 3Aur7z$VP9H8nJTN2w4lqE touches end (gap 0.000 m)",
+    "E2: unjoined wall 37g4UVprHEEvAiE2llYeRQ touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "1TbOX6ASPBIAJ13kBXEe6O"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "1TbOX6ASPBIAJ13kBXEe6O"
+   ]
+  },
+  "3YtjhvFdH5helhTYFBsZN2": {
+   "name": "Wand-008",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "02GnA6rPP05Q8CiwPZ5UlE"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3aWyJNQKr6q9An2DoUBQPU": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1fvxh3DPn7ORlEnA_evorb"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "08F0hFpKr0HxYyIFq$Qqo6",
+    "1fvxh3DPn7ORlEnA_evorb"
+   ]
+  },
+  "3ay4Fun_fBT8ftUAm2ghIn": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3bBmCt_bvAWxh5DQeRDw6N": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (downgraded L->T: 3bBmCt_bvAWxh5DQeRDw6N ATEND -> 3G3onBNjjBoujY1RzU16dz)",
+    "E2: T-end ATEND lies 0.185 m off partner 3G3onBNjjBoujY1RzU16dz finite axis at rest"
+   ],
+   "partners_blocking": [
+    "3G3onBNjjBoujY1RzU16dz"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "10531jDSz6YfmtNnkhSh0J",
+    "1JT4lXnmzEz9Zb5moVTO70"
+   ]
+  },
+  "3dNFe$Fqb9I9w5vUeW5cvm": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E5: meets an IfcVirtualElement endpoint (static virtual divider does not follow an outward move)"
+   ],
+   "partners_blocking": [
+    "1rQ$7QmiT9IwEDeykDD7ie",
+    "37k72TOXz0pQQeoz2Jtkbu"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "37k72TOXz0pQQeoz2Jtkbu",
+    "3jv1ENUxnBP9Hk_5IzMzQE"
+   ]
+  },
+  "3fH$d$eBrE7PCWUC2jXrzD": {
+   "name": "Wand-010",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3gmjiYne100hi3hwmNeM8K": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.325 m (regenerated flat; min top +1.54 m vs cut)"
+   ],
+   "partners_blocking": [
+    "0Qa2WqrgLC08bMBPO8Yr9g"
+   ],
+   "partners_with_far_reasons": [
+    "2ddDei1wr5Exbi3s8_iXQp",
+    "2ybLYnqDX4suzssUzbhCss"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3hNskkh8L68hfyyrErOaNg": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0rRsHDAQL53REQY7x58lBE",
+    "1IOxWX92H3UezNUGCrrWxW"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0rRsHDAQL53REQY7x58lBE",
+    "1IOxWX92H3UezNUGCrrWxW"
+   ]
+  },
+  "3hjMfYofbCKPKxCty6n_LL": {
+   "name": "Wand-011",
+   "editable": false,
+   "reasons": [
+    "E3: interior crossing with unjoined 02GnA6rPP05Q8CiwPZ5UlE (0.001 m2 overlap)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3jjV25BwfE48Xth0t4lkQD": {
+   "name": "Wand-009",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "0HeLeXrUjB5Om$mMRsJ8A5",
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "32v5FPL6L7kRvO9z$X0ESv"
+   ]
+  },
+  "3jv1ENUxnBP9Hk_5IzMzQE": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "1oDCp5OHr6iOu7x_QnNW81",
+    "3dNFe$Fqb9I9w5vUeW5cvm"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0Cxa1GFKPEzBwrkrYKLa0X",
+    "1oDCp5OHr6iOu7x_QnNW81",
+    "2pMcEDOXLBXfGLcCuitDFQ",
+    "3dNFe$Fqb9I9w5vUeW5cvm"
+   ]
+  },
+  "3lEHeUVSr0welkRrxhx8Ac": {
+   "name": "Wand-009",
+   "editable": false,
+   "reasons": [
+    "E2: unjoined wall 36IM0nx818dQ0Sd$ZGoxir touches end (gap 0.018 m)",
+    "E2: unjoined wall 1wXb92DFv8O9wEzb6iJisW touches end (gap 0.018 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3m3LbasPnFTgoBJxmJUOgo": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E3: collinear continuation of 1JitzFLdf0bfF3qB0KkTnP without an authored join",
+    "E2: unjoined wall 1JitzFLdf0bfF3qB0KkTnP touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "2bEelGWe5BQBSQKfb8QJxk"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3mDE6D_VP42wxCyItdhQye": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1IRia_S7n8aPWdO9Wzqlz3"
+   ],
+   "partners_with_far_reasons": [
+    "0CpzklXb9EngCDGjfDMhoB"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0CpzklXb9EngCDGjfDMhoB",
+    "1IRia_S7n8aPWdO9Wzqlz3"
+   ]
+  },
+  "3mFydvx4r3GfMUctVIEb6d": {
+   "name": "Wand-012",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1_kJYVuSr9J9MmUEZo4ZQt",
+    "1tpTHgLKv0rx6lOmKM5_n1"
+   ]
+  },
+  "3mWd4C2fv0VuLoW70RRhsB": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: top varies along the wall by 0.126 m (regenerated flat; min top +0.54 m vs cut)",
+    "E3: collinear continuation of 2mlS7A4HH3nvVLiA9_QZdN without an authored join",
+    "E2: unjoined wall 2mlS7A4HH3nvVLiA9_QZdN touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "00nQ5LkTX1M9pDO2HeMcYP"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3p6UpvQtfCUgkhYyKVjRlU": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [
+    "gate: model geometry: build-up varies with height (parapet, custom profile); layers taken at the cut height",
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height",
+    "E2: unjoined wall 1PJ$wHjXfC2htdVo4ZGFoN touches end (gap 0.000 m)",
+    "E2: unjoined wall 1ane5B7db4pO43TM6sqZVe touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [
+    "1rAh_iIFrE$eFVcJ9MqhJq"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1rAh_iIFrE$eFVcJ9MqhJq"
+   ]
+  },
+  "3qg9Kg0xL3DfdjYt1OlmG3": {
+   "name": "Wand-003",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "15b8hMYtf0bQrCpin_gUyu",
+    "1HtCAoIo54K96NGHBQl4DM",
+    "3y3mh1wFT4PeU$KNmmgmx9"
+   ]
+  },
+  "3r981isSv4eRicq3AeEYfb": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "0K5qQmw7LBrwp0Kmb4EZYL",
+    "0Me9sHkCHFFfqa0faFK$vu"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3udLZCg5jEm9yyQe8WKMBv": {
+   "name": "Wand-006",
+   "editable": false,
+   "reasons": [
+    "gate: junction: the regenerated wall end (standard L/T join or free end) differs from Archicad's junction",
+    "E2: ambiguous end (second candidate dropped: 0thmQfa2PD9eHHCGAqIUEw ATEND -> 3udLZCg5jEm9yyQe8WKMBv)",
+    "E2: ambiguous end (downgraded L->T: 3udLZCg5jEm9yyQe8WKMBv ATEND -> 0thmQfa2PD9eHHCGAqIUEw)",
+    "E2: T-end ATEND lies 0.030 m off partner 0thmQfa2PD9eHHCGAqIUEw finite axis at rest",
+    "E3: collinear continuation of 05iKAfk$n5M8jlL_OKeKXU without an authored join"
+   ],
+   "partners_blocking": [
+    "0thmQfa2PD9eHHCGAqIUEw"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0qnq1Ttjf73PBxDWwE_rBb",
+    "0thmQfa2PD9eHHCGAqIUEw"
+   ]
+  },
+  "3vYVz3F8bE8QcjIP2qStxM": {
+   "name": "Wand-003",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1WV2SJXJjB2PU$xuAoiJa6"
+   ],
+   "partners_with_far_reasons": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": false,
+   "e4_partner_junction": true,
+   "e4_partners": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ]
+  },
+  "3vkqVEQP1CZvq2IDJIiPSU": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "1OKIKhOBX7lg$v9MxwaFiJ",
+    "1jYwwnwZfCIfi2_JY0tmTM"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3vxgmmza9Cj9fTAw5KJqKg": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "2KpCw6RV13CAS8AJDP9KE5"
+   ],
+   "partners_with_far_reasons": [
+    "2_S$PmFYLBMRVm1S_WWPmS"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "19kS4qkqzCY843PpdpO_K0",
+    "2KpCw6RV13CAS8AJDP9KE5",
+    "2_S$PmFYLBMRVm1S_WWPmS",
+    "3A9vhe6qj6yfHFS5BTAPEq"
+   ]
+  },
+  "3wymKDV3v4ev3jABkJ94rW": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [
+    "E2: ambiguous end (second candidate dropped: 3wymKDV3v4ev3jABkJ94rW ATEND -> 1IfXYrgi96KOB346lEJOrW)",
+    "E2: ambiguous end (downgraded L->T: 1IfXYrgi96KOB346lEJOrW ATEND -> 3wymKDV3v4ev3jABkJ94rW)"
+   ],
+   "partners_blocking": [
+    "0$HwS4w$jBH92p$P3rdwi9",
+    "1IfXYrgi96KOB346lEJOrW"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "0$HwS4w$jBH92p$P3rdwi9",
+    "10up2omr51pu$KTINrxvHt",
+    "1IfXYrgi96KOB346lEJOrW"
+   ]
+  },
+  "3x8cRcwr16Av8J1uC_o5wM": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E1: total thickness differs from Qto Width by > 5 mm",
+    "E1: build-up varies with height"
+   ],
+   "partners_blocking": [
+    "2N6HVC81r7RA_T0wxXEZpM",
+    "2RjVZLLsT8vuzinnzPUl2n"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3y3mh1wFT4PeU$KNmmgmx9": {
+   "name": "Wand-012",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "1mZxGNWv9AUQWVk4Ogcsbx"
+   ],
+   "partners_with_far_reasons": [],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1lsQ7HdE96eAAoRqXtkL4P",
+    "1mZxGNWv9AUQWVk4Ogcsbx"
+   ]
+  },
+  "3yQQay3UH9bh_1GeTM7V8B": {
+   "name": "Wand-002",
+   "editable": false,
+   "reasons": [
+    "E2: unjoined wall 2lGOF7dZ51_g2YNemP5m8O touches end (gap 0.000 m)"
+   ],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "2Fhxleb9XD1PBshElmJ0RM"
+   ],
+   "e4_junction": false,
+   "e4_own_junction": false,
+   "e4_partner_junction": false,
+   "e4_partners": []
+  },
+  "3zCqc4fRzD3B5kCwFsJnKg": {
+   "name": "Wand-004",
+   "editable": false,
+   "reasons": [],
+   "partners_blocking": [
+    "3WxvXe8DLDFO7HXq8mEWU4"
+   ],
+   "partners_with_far_reasons": [
+    "2zFWZSmqX8TAvB36x7NuT0"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1JHCLtJNb4ZQ7tg43asDz8",
+    "2zFWZSmqX8TAvB36x7NuT0"
+   ]
+  },
+  "3zMOJfjTf3_A0H0tDbe1CZ": {
+   "name": "Wand-002",
+   "editable": true,
+   "reasons": [],
+   "partners_blocking": [],
+   "partners_with_far_reasons": [
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ],
+   "e4_junction": true,
+   "e4_own_junction": true,
+   "e4_partner_junction": false,
+   "e4_partners": [
+    "1_kJYVuSr9J9MmUEZo4ZQt",
+    "2NB67oXcv2gQ8$TTxANe60",
+    "36IM0nx818dQ0Sd$ZGoxir"
+   ]
+  }
+ },
+ "e4_junctions": [
+  {
+   "relating": "1mZxGNWv9AUQWVk4Ogcsbx",
+   "related": "1HtCAoIo54K96NGHBQl4DM",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "2t3EC5CQ95oR_1xjura98n",
+   "related": "1_kJYVuSr9J9MmUEZo4ZQt",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "0Spp0RYcLCkBzQvH8nI5jt",
+   "related": "3B4GAuXFrDCvh$XwGd9GeJ",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1QBqNxSET2nx$3DFHTaaTi",
+   "related": "36IM0nx818dQ0Sd$ZGoxir",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "3mDE6D_VP42wxCyItdhQye",
+   "related": "0CpzklXb9EngCDGjfDMhoB",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "2_S$PmFYLBMRVm1S_WWPmS",
+   "related": "1gD3xJC1fBz9A6Jv$Dw9Sm",
+   "types": "ATSTART/ATEND"
+  },
+  {
+   "relating": "3dNFe$Fqb9I9w5vUeW5cvm",
+   "related": "37k72TOXz0pQQeoz2Jtkbu",
+   "types": "ATSTART/ATEND"
+  },
+  {
+   "relating": "2f8Z2J$XTFJQVzUkQB7NTl",
+   "related": "2jhkaelzL2iunEkdTUwfPs",
+   "types": "ATSTART/ATEND"
+  },
+  {
+   "relating": "2rtSkwxv57cPnkYvE_deli",
+   "related": "2f8Z2J$XTFJQVzUkQB7NTl",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1wq7hPw21Ay9x2mEm4QUFL",
+   "related": "2t3EC5CQ95oR_1xjura98n",
+   "types": "ATSTART/ATEND"
+  },
+  {
+   "relating": "1awfwuYon9aR6I6jKaPN6c",
+   "related": "1mZxGNWv9AUQWVk4Ogcsbx",
+   "types": "ATSTART/ATEND"
+  },
+  {
+   "relating": "2zFWZSmqX8TAvB36x7NuT0",
+   "related": "2NiNvqvFH2v8n1tw7c56cz",
+   "types": "ATSTART/ATEND"
+  },
+  {
+   "relating": "1gD3xJC1fBz9A6Jv$Dw9Sm",
+   "related": "2zFWZSmqX8TAvB36x7NuT0",
+   "types": "ATSTART/ATEND"
+  },
+  {
+   "relating": "3QVwUvtpb8PAc7EmFAuzzG",
+   "related": "32v5FPL6L7kRvO9z$X0ESv",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "37k72TOXz0pQQeoz2Jtkbu",
+   "related": "1wq7hPw21Ay9x2mEm4QUFL",
+   "types": "ATSTART/ATEND"
+  },
+  {
+   "relating": "0lt$ZMQWnDQfqw6ZhH01MU",
+   "related": "00RT21wGLC1BMeB3T8xyri",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1k7TMvtZfFqQrDa9vDtZgO",
+   "related": "3Ky1cix7P0ERTNrLgLWAo_",
+   "types": "ATEND/ATSTART"
+  },
+  {
+   "relating": "0$HwS4w$jBH92p$P3rdwi9",
+   "related": "37g4UVprHEEvAiE2llYeRQ",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "0aaGTYGszCW87z8D6S_Oto",
+   "related": "2zFWZSmqX8TAvB36x7NuT0",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "0arSezi7fAeQL_bGZ3$pDj",
+   "related": "1wq7hPw21Ay9x2mEm4QUFL",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1rK7JzOGj75eXxXsFYWzY$",
+   "related": "1awfwuYon9aR6I6jKaPN6c",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "05iKAfk$n5M8jlL_OKeKXU",
+   "related": "1wXb92DFv8O9wEzb6iJisW",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1Fi3uMqfPEuh0iy5iakDY5",
+   "related": "0JaCWFm_jAYhYFPmxD0hiB",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "3wymKDV3v4ev3jABkJ94rW",
+   "related": "0$HwS4w$jBH92p$P3rdwi9",
+   "types": "ATEND/ATSTART"
+  },
+  {
+   "relating": "0thmQfa2PD9eHHCGAqIUEw",
+   "related": "05iKAfk$n5M8jlL_OKeKXU",
+   "types": "ATEND/ATSTART"
+  },
+  {
+   "relating": "1fvxh3DPn7ORlEnA_evorb",
+   "related": "1Fi3uMqfPEuh0iy5iakDY5",
+   "types": "ATEND/ATSTART"
+  },
+  {
+   "relating": "3A9vhe6qj6yfHFS5BTAPEq",
+   "related": "0aaGTYGszCW87z8D6S_Oto",
+   "types": "ATEND/ATEND"
+  },
+  {
+   "relating": "0Cxa1GFKPEzBwrkrYKLa0X",
+   "related": "0arSezi7fAeQL_bGZ3$pDj",
+   "types": "ATEND/ATEND"
+  },
+  {
+   "relating": "1LC_31lwDEphcqA$opn$so",
+   "related": "1rK7JzOGj75eXxXsFYWzY$",
+   "types": "ATEND/ATEND"
+  },
+  {
+   "relating": "3Jg2WuGSb3VxFMDHW36aaK",
+   "related": "2J9bHezwz9PBzVMpZHeU5O",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "2OUKzMobr3Dgjexcn37KW3",
+   "related": "1QBqNxSET2nx$3DFHTaaTi",
+   "types": "ATSTART/ATSTART"
+  },
+  {
+   "relating": "0xdauQxJvBcfNc6EJ06TWh",
+   "related": "0Spp0RYcLCkBzQvH8nI5jt",
+   "types": "ATSTART/ATSTART"
+  },
+  {
+   "relating": "1IRia_S7n8aPWdO9Wzqlz3",
+   "related": "3mDE6D_VP42wxCyItdhQye",
+   "types": "ATSTART/ATSTART"
+  },
+  {
+   "relating": "25Ypc_wzzDyx$qgqkJ9XgW",
+   "related": "2YNfDvjpn0Eh4jCBWv9CR8",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1JT4lXnmzEz9Zb5moVTO70",
+   "related": "3bBmCt_bvAWxh5DQeRDw6N",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "19GgEbt3H9lOCMQ7gP4NCF",
+   "related": "2b$B_Zi8D4_f6Y1ge5PzS_",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1Df9N9Ba9BZuOOwqKe0xPC",
+   "related": "24b0Rd_xP4FAw_B1IfVXZT",
+   "types": "ATEND/ATSTART"
+  },
+  {
+   "relating": "3QC2Ojukj83fQh7WLjDMlc",
+   "related": "2pMcEDOXLBXfGLcCuitDFQ",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "0RcXUMpJ1DpglQQAx9NT7W",
+   "related": "15b8hMYtf0bQrCpin_gUyu",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1und$DqfH0rOMA$DKsukwS",
+   "related": "19kS4qkqzCY843PpdpO_K0",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "0UJBEDUqj3efxF5JkLfcu$",
+   "related": "0qnq1Ttjf73PBxDWwE_rBb",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "10up2omr51pu$KTINrxvHt",
+   "related": "2FYKZEHDX19vx9ScwwgGlS",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "3aWyJNQKr6q9An2DoUBQPU",
+   "related": "08F0hFpKr0HxYyIFq$Qqo6",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "3QC2Ojukj83fQh7WLjDMlc",
+   "related": "1oDCp5OHr6iOu7x_QnNW81",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "0RcXUMpJ1DpglQQAx9NT7W",
+   "related": "1rj4U_O_L0pvmED8v5TvtE",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1und$DqfH0rOMA$DKsukwS",
+   "related": "2KpCw6RV13CAS8AJDP9KE5",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "2LKsOn2E18me5KRWnyaNJz",
+   "related": "1Df9N9Ba9BZuOOwqKe0xPC",
+   "types": "ATSTART/ATSTART"
+  },
+  {
+   "relating": "3vxgmmza9Cj9fTAw5KJqKg",
+   "related": "2_S$PmFYLBMRVm1S_WWPmS",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "3jv1ENUxnBP9Hk_5IzMzQE",
+   "related": "3dNFe$Fqb9I9w5vUeW5cvm",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "3$VCcUW1913vTAF$kPsMc$",
+   "related": "1ZqqAE8YLEEPHXFVcUj30q",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "0kxYwIQDj2fwm50lJ09hxr",
+   "related": "3JURkm6gDES9BLU_fYCj4R",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "2GFYhf3DLEBBSOtD6ywlD7",
+   "related": "2MMAeSh5r9lvnw0SJN7DMz",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1p$ldT4iv0WObKx8Kh5GNO",
+   "related": "23aSAhMFH8Qgnn$lCPluPs",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "3Ef6V7I9jDQgtBs498szhl",
+   "related": "1mZxGNWv9AUQWVk4Ogcsbx",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "38$0k$pmL1c8eBK0FUVwmB",
+   "related": "2t3EC5CQ95oR_1xjura98n",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "3zCqc4fRzD3B5kCwFsJnKg",
+   "related": "2zFWZSmqX8TAvB36x7NuT0",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1sFD02YDLCX8gcr2Uj8vgk",
+   "related": "1wq7hPw21Ay9x2mEm4QUFL",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "2baGVeDA16ywWYQOfjIb7z",
+   "related": "1awfwuYon9aR6I6jKaPN6c",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "0DSbcpDZb7GRnsgXNK5ZUQ",
+   "related": "2NiNvqvFH2v8n1tw7c56cz",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1tpTHgLKv0rx6lOmKM5_n1",
+   "related": "2t3EC5CQ95oR_1xjura98n",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "3y3mh1wFT4PeU$KNmmgmx9",
+   "related": "1mZxGNWv9AUQWVk4Ogcsbx",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "13TPwTB1L1sR7xnjvGkMAK",
+   "related": "2NiNvqvFH2v8n1tw7c56cz",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1lsQ7HdE96eAAoRqXtkL4P",
+   "related": "1HtCAoIo54K96NGHBQl4DM",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "3mFydvx4r3GfMUctVIEb6d",
+   "related": "1_kJYVuSr9J9MmUEZo4ZQt",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "0IrKq28EDCcOSBmuRocrvc",
+   "related": "0bM$GUnvv9IxeCAnUqoe7Q",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "329c6BYxz8aQK0niDG1$$B",
+   "related": "24FWI6XKv0DvNlWn9YoeIM",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "2NB67oXcv2gQ8$TTxANe60",
+   "related": "3zMOJfjTf3_A0H0tDbe1CZ",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "0tNDZpy2H75h4YzNpKTRGy",
+   "related": "37g4UVprHEEvAiE2llYeRQ",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "0s8D9MUNz36xePiZOyxyW0",
+   "related": "36IM0nx818dQ0Sd$ZGoxir",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "2ft479EJHBh8$mWsFFUP7t",
+   "related": "0CpzklXb9EngCDGjfDMhoB",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "2sefCfpY57xxTQsOXlwTy9",
+   "related": "2lVpgfNDH5tuYXM5Da9c5J",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "10531jDSz6YfmtNnkhSh0J",
+   "related": "2SMVLBA8v5fPNUhjcP2ZhB",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "0VInEHj797HONGGrMYuQiu",
+   "related": "194kcs2pf2_vJf2wu62uSG",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1RLnx4EWb458KQjkKr2FR0",
+   "related": "1wXb92DFv8O9wEzb6iJisW",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "2GciFzj2T0WAGWi4$FJ_lt",
+   "related": "0JaCWFm_jAYhYFPmxD0hiB",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "3$W9W0E7vE4vPMQ$Ya8cMl",
+   "related": "1kA1rpodD7mwhe5dccGiQT",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "31LbcqfYn2BgldyALdJrDu",
+   "related": "1Df9N9Ba9BZuOOwqKe0xPC",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "2COqbN9Ar1teGZ3heZUREW",
+   "related": "24b0Rd_xP4FAw_B1IfVXZT",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "31LbcqfYn2BgldyALdJrDu",
+   "related": "1RUxHawJD3hf66adM_h0Jo",
+   "types": "ATSTART/ATSTART"
+  },
+  {
+   "relating": "0VInEHj797HONGGrMYuQiu",
+   "related": "35g9kqa5HEUAHY0e_80CDY",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1RUxHawJD3hf66adM_h0Jo",
+   "related": "0fVU4$BFn0zBFrxfh1ll5J",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "0IrKq28EDCcOSBmuRocrvc",
+   "related": "1knlkSF4j1sRpipo85om52",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "24b0Rd_xP4FAw_B1IfVXZT",
+   "related": "1otL4FMpb38x7iIZklodb9",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "0sf0MDVw5AnPgqQY7$_pbz",
+   "related": "1e7wKd4kT9GRMuoLfA092d",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "0al5RVX050duHvoCY6VRHm",
+   "related": "14L239vBv8YhUp12jyC70U",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "2oy_oPZtH7FeAxTx8g1sB9",
+   "related": "2J9bHezwz9PBzVMpZHeU5O",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "2ciH4a6AbDFOy$KqqfdM02",
+   "related": "1dDxlQoPT2_OoXM1I9fuQ$",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "12IMhFxiv5lQ$YHyIOBwiP",
+   "related": "2IamUxwvDAQeFJyGMogf90",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "3udLZCg5jEm9yyQe8WKMBv",
+   "related": "0qnq1Ttjf73PBxDWwE_rBb",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1IfXYrgi96KOB346lEJOrW",
+   "related": "2FYKZEHDX19vx9ScwwgGlS",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1ncwbD$NX76QoAGwjLbCyT",
+   "related": "08F0hFpKr0HxYyIFq$Qqo6",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1RTFjVGvnDwhfi58YGOyuU",
+   "related": "3NYfeg_v53$vJozpQl4URo",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "3udLZCg5jEm9yyQe8WKMBv",
+   "related": "0thmQfa2PD9eHHCGAqIUEw",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1IfXYrgi96KOB346lEJOrW",
+   "related": "3wymKDV3v4ev3jABkJ94rW",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1ncwbD$NX76QoAGwjLbCyT",
+   "related": "1fvxh3DPn7ORlEnA_evorb",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "2oy_oPZtH7FeAxTx8g1sB9",
+   "related": "23aSAhMFH8Qgnn$lCPluPs",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1NiGrt1iP8cu5e3R0JKjtp",
+   "related": "3JURkm6gDES9BLU_fYCj4R",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "3MJcjhgab8M8cz2vDmIGab",
+   "related": "2MMAeSh5r9lvnw0SJN7DMz",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "0fVU4$BFn0zBFrxfh1ll5J",
+   "related": "0lt$ZMQWnDQfqw6ZhH01MU",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "0fVU4$BFn0zBFrxfh1ll5J",
+   "related": "1k7TMvtZfFqQrDa9vDtZgO",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "12IMhFxiv5lQ$YHyIOBwiP",
+   "related": "1mZxGNWv9AUQWVk4Ogcsbx",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "2ciH4a6AbDFOy$KqqfdM02",
+   "related": "2t3EC5CQ95oR_1xjura98n",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1RTFjVGvnDwhfi58YGOyuU",
+   "related": "2NiNvqvFH2v8n1tw7c56cz",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "14L239vBv8YhUp12jyC70U",
+   "related": "3B4GAuXFrDCvh$XwGd9GeJ",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1e7wKd4kT9GRMuoLfA092d",
+   "related": "36IM0nx818dQ0Sd$ZGoxir",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "3Pvbr_mln5Zw4Tfr2KfIOV",
+   "related": "3B4GAuXFrDCvh$XwGd9GeJ",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "30i5VS$ZfCjw4NidspJnHX",
+   "related": "36IM0nx818dQ0Sd$ZGoxir",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "2aTpgYPX5CMB_o24ZhiETO",
+   "related": "1sFD02YDLCX8gcr2Uj8vgk",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "2hphTaiFP9m93MRN2OWmLc",
+   "related": "2baGVeDA16ywWYQOfjIb7z",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "1JHCLtJNb4ZQ7tg43asDz8",
+   "related": "3zCqc4fRzD3B5kCwFsJnKg",
+   "types": "ATEND/ATPATH"
+  },
+  {
+   "relating": "2hphTaiFP9m93MRN2OWmLc",
+   "related": "3$qodHxWnDyeydCYQdoyaK",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "1JHCLtJNb4ZQ7tg43asDz8",
+   "related": "1gD3xJC1fBz9A6Jv$Dw9Sm",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "2aTpgYPX5CMB_o24ZhiETO",
+   "related": "37k72TOXz0pQQeoz2Jtkbu",
+   "types": "ATSTART/ATPATH"
+  },
+  {
+   "relating": "0Je$k9brb77f2kG7vDvb5Q",
+   "related": "0YxyMKfFvEXRgpbGt8YVu6",
+   "types": "ATEND/ATSTART"
+  },
+  {
+   "relating": "0YxyMKfFvEXRgpbGt8YVu6",
+   "related": "0xPy82JTTEX9qo8ngNteGk",
+   "types": "ATEND/ATSTART"
+  },
+  {
+   "relating": "0Dn56I5B539xIeKp9QQWZ6",
+   "related": "2drP0eM3HDGu2WKRtOB$ND",
+   "types": "ATSTART/ATEND"
+  },
+  {
+   "relating": "2SvAduR6D0lO85FX_jFIGz",
+   "related": "21inhECY53oRjJ0lzksnlM",
+   "types": "ATSTART/ATEND"
+  },
+  {
+   "relating": "1TbOX6ASPBIAJ13kBXEe6O",
+   "related": "2G1aqA3R53QQwWYOwkkSxn",
+   "types": "ATEND/ATSTART"
+  },
+  {
+   "relating": "3hNskkh8L68hfyyrErOaNg",
+   "related": "0rRsHDAQL53REQY7x58lBE",
+   "types": "ATEND/ATEND"
+  },
+  {
+   "relating": "1rAh_iIFrE$eFVcJ9MqhJq",
+   "related": "3p6UpvQtfCUgkhYyKVjRlU",
+   "types": "ATEND/ATSTART"
+  },
+  {
+   "relating": "1IOxWX92H3UezNUGCrrWxW",
+   "related": "22sAFCl3r8oep5dsDr6Ign",
+   "types": "ATSTART/ATPATH"
+  }
+ ],
+ "crossings": [
+  {
+   "a": "02GnA6rPP05Q8CiwPZ5UlE",
+   "b": "3hjMfYofbCKPKxCty6n_LL",
+   "overlap_m2": 0.0013
+  },
+  {
+   "a": "0HeLeXrUjB5Om$mMRsJ8A5",
+   "b": "35_tixuGjCZP9ela7eZkSx",
+   "overlap_m2": 0.0875
+  },
+  {
+   "a": "0IrKq28EDCcOSBmuRocrvc",
+   "b": "2en3ytvQz1fAQ0vnZYQ_5h",
+   "overlap_m2": 0.3048
+  },
+  {
+   "a": "0fVU4$BFn0zBFrxfh1ll5J",
+   "b": "3Ky1cix7P0ERTNrLgLWAo_",
+   "overlap_m2": 0.0654
+  },
+  {
+   "a": "24b0Rd_xP4FAw_B1IfVXZT",
+   "b": "2i9ldfA$LBLuOUTRdTUa8j",
+   "overlap_m2": 0.011
+  },
+  {
+   "a": "2ybLYnqDX4suzssUzbhCss",
+   "b": "38qz39JnvByxgChS0RZYml",
+   "overlap_m2": 0.0004
+  }
+ ],
+ "continuations": [
+  {
+   "a": "0$HwS4w$jBH92p$P3rdwi9",
+   "b": "1IfXYrgi96KOB346lEJOrW"
+  },
+  {
+   "a": "0$W0_xzQvEmvK7226EPf3Y",
+   "b": "1NiGrt1iP8cu5e3R0JKjtp"
+  },
+  {
+   "a": "0$W0_xzQvEmvK7226EPf3Y",
+   "b": "0al5RVX050duHvoCY6VRHm"
+  },
+  {
+   "a": "05iKAfk$n5M8jlL_OKeKXU",
+   "b": "3udLZCg5jEm9yyQe8WKMBv"
+  },
+  {
+   "a": "0IrKq28EDCcOSBmuRocrvc",
+   "b": "1otL4FMpb38x7iIZklodb9"
+  },
+  {
+   "a": "0QdI0HYOr0xfNER$Qp7g_9",
+   "b": "2sEhVxCdjBowkWg5CshpOI"
+  },
+  {
+   "a": "0R5wf_VJP7GOLGYrCtQeei",
+   "b": "3MJcjhgab8M8cz2vDmIGab"
+  },
+  {
+   "a": "0R5wf_VJP7GOLGYrCtQeei",
+   "b": "0sf0MDVw5AnPgqQY7$_pbz"
+  },
+  {
+   "a": "0VInEHj797HONGGrMYuQiu",
+   "b": "1knlkSF4j1sRpipo85om52"
+  },
+  {
+   "a": "0rJes8jeP26uAPvIQ_GFjQ",
+   "b": "33eveBgbT1OeZXY347pDi9"
+  },
+  {
+   "a": "0rRsHDAQL53REQY7x58lBE",
+   "b": "1ane5B7db4pO43TM6sqZVe"
+  },
+  {
+   "a": "1Df9N9Ba9BZuOOwqKe0xPC",
+   "b": "2COqbN9Ar1teGZ3heZUREW"
+  },
+  {
+   "a": "1Fi3uMqfPEuh0iy5iakDY5",
+   "b": "1ncwbD$NX76QoAGwjLbCyT"
+  },
+  {
+   "a": "1JitzFLdf0bfF3qB0KkTnP",
+   "b": "3m3LbasPnFTgoBJxmJUOgo"
+  },
+  {
+   "a": "1RUxHawJD3hf66adM_h0Jo",
+   "b": "3FxFBWPRH5t8tSwCxVRtNn"
+  },
+  {
+   "a": "22sAFCl3r8oep5dsDr6Ign",
+   "b": "24Yf3OB5LCLh2Wuqa34dnO"
+  },
+  {
+   "a": "24b0Rd_xP4FAw_B1IfVXZT",
+   "b": "2tK4cREC5CkBiEO6sgSYje"
+  },
+  {
+   "a": "2LKsOn2E18me5KRWnyaNJz",
+   "b": "31LbcqfYn2BgldyALdJrDu"
+  },
+  {
+   "a": "2ddDei1wr5Exbi3s8_iXQp",
+   "b": "35_tixuGjCZP9ela7eZkSx"
+  },
+  {
+   "a": "2drP0eM3HDGu2WKRtOB$ND",
+   "b": "3AKiS$I$bC0w4JOfq8lDXB"
+  },
+  {
+   "a": "2hDAB3CW19bhEvaPGE6SVy",
+   "b": "2uBBvE9hP4nBEF8fMMlh4t"
+  },
+  {
+   "a": "2jhkaelzL2iunEkdTUwfPs",
+   "b": "2rtSkwxv57cPnkYvE_deli"
+  },
+  {
+   "a": "2mlS7A4HH3nvVLiA9_QZdN",
+   "b": "3mWd4C2fv0VuLoW70RRhsB"
+  },
+  {
+   "a": "2mlS7A4HH3nvVLiA9_QZdN",
+   "b": "3A8nVTKc9AHgiD1eq_WPgq"
+  }
+ ],
+ "rooms": [
+  {
+   "guid": "01TRCmBNX52e8lxTLy5tq_",
+   "name": "Bad",
+   "storey": "DG1",
+   "editable_walls": [
+    "3A9vhe6qj6yfHFS5BTAPEq"
+   ],
+   "area_prepared_m2": 6.19423,
+   "area_delivered_m2": 6.19421,
+   "area_footprint_m2": 6.19423,
+   "area_err_vs_delivered_m2": 2e-05,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "3oaQDUQar4d9ubpQxLywwo",
+   "name": "Bad",
+   "storey": "DG1",
+   "editable_walls": [
+    "19GgEbt3H9lOCMQ7gP4NCF",
+    "2ft479EJHBh8$mWsFFUP7t"
+   ],
+   "area_prepared_m2": 5.01068,
+   "area_delivered_m2": 5.01068,
+   "area_footprint_m2": 5.01068,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "2vz1tjmXv4CPhxpgEdekDm",
+   "name": "Bad",
+   "storey": "DG1",
+   "editable_walls": [
+    "2GciFzj2T0WAGWi4$FJ_lt"
+   ],
+   "area_prepared_m2": 5.60851,
+   "area_delivered_m2": 5.6085,
+   "area_footprint_m2": 5.6085,
+   "area_err_vs_delivered_m2": 1e-05,
+   "area_err_vs_footprint_m2": 1e-05
+  },
+  {
+   "guid": "2ochS5m1D4wwEnNoYjBxAt",
+   "name": "HW",
+   "storey": "DG1",
+   "editable_walls": [
+    "1p$ldT4iv0WObKx8Kh5GNO",
+    "3NYfeg_v53$vJozpQl4URo"
+   ],
+   "area_prepared_m2": 2.96501,
+   "area_delivered_m2": 2.965,
+   "area_footprint_m2": 2.965,
+   "area_err_vs_delivered_m2": 1e-05,
+   "area_err_vs_footprint_m2": 1e-05
+  },
+  {
+   "guid": "0m7cNpm_550Ql$EJi5Pmf4",
+   "name": "HW",
+   "storey": "DG1",
+   "editable_walls": [],
+   "area_prepared_m2": 2.76122,
+   "area_delivered_m2": 2.76122,
+   "area_footprint_m2": 2.76122,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "3KlwidggL4cvD9MNVZ8q0B",
+   "name": "Vorr.",
+   "storey": "DG1",
+   "editable_walls": [
+    "0DSbcpDZb7GRnsgXNK5ZUQ",
+    "19kS4qkqzCY843PpdpO_K0",
+    "1WSy6ubZDCFhl1EMLW1JhZ",
+    "3A9vhe6qj6yfHFS5BTAPEq"
+   ],
+   "area_prepared_m2": 10.66651,
+   "area_delivered_m2": 10.66651,
+   "area_footprint_m2": 10.66651,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "3MCfTULCLDEhFPqWN_Fkp$",
+   "name": "Vorr.",
+   "storey": "DG1",
+   "editable_walls": [
+    "13TPwTB1L1sR7xnjvGkMAK",
+    "1p$ldT4iv0WObKx8Kh5GNO",
+    "3NYfeg_v53$vJozpQl4URo"
+   ],
+   "area_prepared_m2": 8.46491,
+   "area_delivered_m2": 8.4271,
+   "area_footprint_m2": 8.42722,
+   "area_err_vs_delivered_m2": 0.03781,
+   "area_err_vs_footprint_m2": 0.03769
+  },
+  {
+   "guid": "1a1utn_R9AbwZkEYJvDfSO",
+   "name": "WC",
+   "storey": "DG1",
+   "editable_walls": [
+    "19kS4qkqzCY843PpdpO_K0"
+   ],
+   "area_prepared_m2": 1.82724,
+   "area_delivered_m2": 1.82724,
+   "area_footprint_m2": 1.82724,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "12wAJSCVD7ER7s0hVPAfnz",
+   "name": "Wohnküche",
+   "storey": "DG1",
+   "editable_walls": [
+    "0DSbcpDZb7GRnsgXNK5ZUQ",
+    "19kS4qkqzCY843PpdpO_K0",
+    "1WSy6ubZDCFhl1EMLW1JhZ",
+    "24FWI6XKv0DvNlWn9YoeIM",
+    "2ft479EJHBh8$mWsFFUP7t",
+    "329c6BYxz8aQK0niDG1$$B"
+   ],
+   "area_prepared_m2": 34.71367,
+   "area_delivered_m2": 34.71367,
+   "area_footprint_m2": 34.71367,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "2XCu2s_hfAMgQrv1sfHNc4",
+   "name": "Zimmer",
+   "storey": "DG1",
+   "editable_walls": [
+    "24FWI6XKv0DvNlWn9YoeIM",
+    "2ft479EJHBh8$mWsFFUP7t",
+    "329c6BYxz8aQK0niDG1$$B"
+   ],
+   "area_prepared_m2": 15.65076,
+   "area_delivered_m2": 15.65076,
+   "area_footprint_m2": 15.65076,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "29jDs_nhX2yeGZuzPeddQk",
+   "name": "WC",
+   "storey": "DG2",
+   "editable_walls": [],
+   "area_prepared_m2": 1.89067,
+   "area_delivered_m2": 1.89067,
+   "area_footprint_m2": 1.89067,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "3HXPWWm399QxgykeoqSQTp",
+   "name": "Wohnküche",
+   "storey": "DG2",
+   "editable_walls": [
+    "36jYqbhE1EbuGAfUr_7YiI"
+   ],
+   "area_prepared_m2": 42.18736,
+   "area_delivered_m2": 42.17242,
+   "area_footprint_m2": 42.05548,
+   "area_err_vs_delivered_m2": 0.01494,
+   "area_err_vs_footprint_m2": 0.13188
+  },
+  {
+   "guid": "3ckEsz8DnBOuVUUaYnCHYG",
+   "name": "Zimmer",
+   "storey": "DG2",
+   "editable_walls": [],
+   "area_prepared_m2": 19.20493,
+   "area_delivered_m2": 19.20493,
+   "area_footprint_m2": 19.20493,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "1bs1TN8m903QZZdjTP3csa",
+   "name": "Bad",
+   "storey": "EG",
+   "editable_walls": [
+    "0Cxa1GFKPEzBwrkrYKLa0X",
+    "3jv1ENUxnBP9Hk_5IzMzQE"
+   ],
+   "area_prepared_m2": 6.19331,
+   "area_delivered_m2": 6.19331,
+   "area_footprint_m2": 6.19331,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "2M2xoBssb99wj_h46suHMz",
+   "name": "Bad",
+   "storey": "EG",
+   "editable_walls": [
+    "0s8D9MUNz36xePiZOyxyW0",
+    "25Ypc_wzzDyx$qgqkJ9XgW"
+   ],
+   "area_prepared_m2": 5.01068,
+   "area_delivered_m2": 5.01068,
+   "area_footprint_m2": 5.01068,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "0K2y9h$GvAkO_5flBr25I3",
+   "name": "Bad",
+   "storey": "EG",
+   "editable_walls": [
+    "0qnq1Ttjf73PBxDWwE_rBb",
+    "1RLnx4EWb458KQjkKr2FR0",
+    "1wXb92DFv8O9wEzb6iJisW"
+   ],
+   "area_prepared_m2": 5.60851,
+   "area_delivered_m2": 5.6085,
+   "area_footprint_m2": 5.6085,
+   "area_err_vs_delivered_m2": 1e-05,
+   "area_err_vs_footprint_m2": 1e-05
+  },
+  {
+   "guid": "0_p7ACXuP1VxneiKtcqubA",
+   "name": "HW",
+   "storey": "EG",
+   "editable_walls": [
+    "1dDxlQoPT2_OoXM1I9fuQ$",
+    "2GFYhf3DLEBBSOtD6ywlD7"
+   ],
+   "area_prepared_m2": 2.96895,
+   "area_delivered_m2": 2.96895,
+   "area_footprint_m2": 2.96895,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "3QrPUMPbP5yuvU5eYSMWaw",
+   "name": "HW",
+   "storey": "EG",
+   "editable_walls": [
+    "3jv1ENUxnBP9Hk_5IzMzQE"
+   ],
+   "area_prepared_m2": 2.76122,
+   "area_delivered_m2": 2.76122,
+   "area_footprint_m2": 2.76122,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "2KDJ1MRFfDoBODqhNDWzet",
+   "name": "Müll",
+   "storey": "EG",
+   "editable_walls": [
+    "1KPxg3HNr2PObXUUUfCkkV",
+    "2fl09cazD6uOObLXvsQwF_",
+    "35De4eni9Dx9fQIl$0AKBO"
+   ],
+   "area_prepared_m2": 4.9508,
+   "area_delivered_m2": 4.9508,
+   "area_footprint_m2": 4.95081,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 1e-05
+  },
+  {
+   "guid": "1hRh9rUCbDPwLG0KJ2MIvL",
+   "name": "Vorr.",
+   "storey": "EG",
+   "editable_walls": [
+    "0Cxa1GFKPEzBwrkrYKLa0X",
+    "1j4kuizN97gw7R$mYmCLb2",
+    "2pMcEDOXLBXfGLcCuitDFQ",
+    "3jv1ENUxnBP9Hk_5IzMzQE"
+   ],
+   "area_prepared_m2": 10.6606,
+   "area_delivered_m2": 10.66547,
+   "area_footprint_m2": 10.6606,
+   "area_err_vs_delivered_m2": 0.00487,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "06pIPYtxH80RQ3nZ7QQyNf",
+   "name": "Vorr.",
+   "storey": "EG",
+   "editable_walls": [
+    "0qnq1Ttjf73PBxDWwE_rBb",
+    "1dDxlQoPT2_OoXM1I9fuQ$",
+    "2GFYhf3DLEBBSOtD6ywlD7"
+   ],
+   "area_prepared_m2": 8.4293,
+   "area_delivered_m2": 8.4293,
+   "area_footprint_m2": 8.4293,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "19edvl6lL8hBzWjPW3$aJl",
+   "name": "WC",
+   "storey": "EG",
+   "editable_walls": [
+    "2pMcEDOXLBXfGLcCuitDFQ",
+    "3QC2Ojukj83fQh7WLjDMlc"
+   ],
+   "area_prepared_m2": 1.82724,
+   "area_delivered_m2": 1.82724,
+   "area_footprint_m2": 1.82724,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "3jZsk5m7j9iQ00vVSop8cy",
+   "name": "Wohnküche",
+   "storey": "EG",
+   "editable_walls": [
+    "0qnq1Ttjf73PBxDWwE_rBb",
+    "1_kJYVuSr9J9MmUEZo4ZQt",
+    "1wXb92DFv8O9wEzb6iJisW"
+   ],
+   "area_prepared_m2": 34.12842,
+   "area_delivered_m2": 34.12842,
+   "area_footprint_m2": 34.12842,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "3qjIbsfa14Hev3h2cHc10D",
+   "name": "Wohnküche",
+   "storey": "EG",
+   "editable_walls": [
+    "0s8D9MUNz36xePiZOyxyW0",
+    "1_kJYVuSr9J9MmUEZo4ZQt",
+    "1j4kuizN97gw7R$mYmCLb2",
+    "2NB67oXcv2gQ8$TTxANe60",
+    "2pMcEDOXLBXfGLcCuitDFQ",
+    "3zMOJfjTf3_A0H0tDbe1CZ"
+   ],
+   "area_prepared_m2": 34.34517,
+   "area_delivered_m2": 34.34517,
+   "area_footprint_m2": 34.34517,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "1dfN1r3P9AehOnJ4GptxAp",
+   "name": "Zimmer",
+   "storey": "EG",
+   "editable_walls": [
+    "1_kJYVuSr9J9MmUEZo4ZQt",
+    "3mFydvx4r3GfMUctVIEb6d"
+   ],
+   "area_prepared_m2": 13.46526,
+   "area_delivered_m2": 13.46526,
+   "area_footprint_m2": 13.46526,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "2_n6AntvPA29XJFV$V9WMI",
+   "name": "Zimmer",
+   "storey": "EG",
+   "editable_walls": [
+    "1_kJYVuSr9J9MmUEZo4ZQt",
+    "1j4kuizN97gw7R$mYmCLb2",
+    "3mFydvx4r3GfMUctVIEb6d"
+   ],
+   "area_prepared_m2": 13.48689,
+   "area_delivered_m2": 13.48689,
+   "area_footprint_m2": 13.48689,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "0lyf6J9eDDahUwhHtE_sg4",
+   "name": "Zimmer",
+   "storey": "EG",
+   "editable_walls": [
+    "0s8D9MUNz36xePiZOyxyW0",
+    "2NB67oXcv2gQ8$TTxANe60",
+    "3zMOJfjTf3_A0H0tDbe1CZ"
+   ],
+   "area_prepared_m2": 15.65076,
+   "area_delivered_m2": 15.65076,
+   "area_footprint_m2": 15.65076,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "2u0my2cevDvPcB4tbPOPmq",
+   "name": "Zimmer",
+   "storey": "EG",
+   "editable_walls": [
+    "0qnq1Ttjf73PBxDWwE_rBb",
+    "1RLnx4EWb458KQjkKr2FR0",
+    "1wXb92DFv8O9wEzb6iJisW"
+   ],
+   "area_prepared_m2": 14.57792,
+   "area_delivered_m2": 14.57791,
+   "area_footprint_m2": 14.57792,
+   "area_err_vs_delivered_m2": 1e-05,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "1LFLBHb1b2R9SyenDUrwjX",
+   "name": "Bad",
+   "storey": "OG1",
+   "editable_walls": [
+    "1LC_31lwDEphcqA$opn$so"
+   ],
+   "area_prepared_m2": 6.22358,
+   "area_delivered_m2": 6.22338,
+   "area_footprint_m2": 6.22359,
+   "area_err_vs_delivered_m2": 0.0002,
+   "area_err_vs_footprint_m2": 1e-05
+  },
+  {
+   "guid": "1m98yhs2X4mQSn$PNRBnqx",
+   "name": "Bad",
+   "storey": "OG1",
+   "editable_walls": [
+    "10531jDSz6YfmtNnkhSh0J",
+    "1JT4lXnmzEz9Zb5moVTO70",
+    "2SMVLBA8v5fPNUhjcP2ZhB"
+   ],
+   "area_prepared_m2": 7.12703,
+   "area_delivered_m2": 7.12703,
+   "area_footprint_m2": 7.12706,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 3e-05
+  },
+  {
+   "guid": "2sFHBf0C93mO9_16V$BtG$",
+   "name": "Bad",
+   "storey": "OG1",
+   "editable_walls": [
+    "0tNDZpy2H75h4YzNpKTRGy",
+    "2FYKZEHDX19vx9ScwwgGlS"
+   ],
+   "area_prepared_m2": 7.33078,
+   "area_delivered_m2": 7.33077,
+   "area_footprint_m2": 7.33077,
+   "area_err_vs_delivered_m2": 1e-05,
+   "area_err_vs_footprint_m2": 1e-05
+  },
+  {
+   "guid": "3wjjRFJMrAowmm2msLcMjy",
+   "name": "HW",
+   "storey": "OG1",
+   "editable_walls": [
+    "0kxYwIQDj2fwm50lJ09hxr",
+    "2IamUxwvDAQeFJyGMogf90"
+   ],
+   "area_prepared_m2": 2.96895,
+   "area_delivered_m2": 2.96895,
+   "area_footprint_m2": 2.96895,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "0nUsYnUirCfuADQRrU9jNl",
+   "name": "HW",
+   "storey": "OG1",
+   "editable_walls": [],
+   "area_prepared_m2": 2.76122,
+   "area_delivered_m2": 2.76122,
+   "area_footprint_m2": 2.76122,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "2mh9z6Bd99egUGPaY3IDQ5",
+   "name": "Vorr.",
+   "storey": "OG1",
+   "editable_walls": [
+    "15b8hMYtf0bQrCpin_gUyu",
+    "1LC_31lwDEphcqA$opn$so",
+    "3qg9Kg0xL3DfdjYt1OlmG3"
+   ],
+   "area_prepared_m2": 10.65988,
+   "area_delivered_m2": 10.66475,
+   "area_footprint_m2": 10.65983,
+   "area_err_vs_delivered_m2": 0.00487,
+   "area_err_vs_footprint_m2": 5e-05
+  },
+  {
+   "guid": "3_Nw$RjYLAI8EdErBS$Saj",
+   "name": "Vorr.",
+   "storey": "OG1",
+   "editable_walls": [
+    "0kxYwIQDj2fwm50lJ09hxr",
+    "2FYKZEHDX19vx9ScwwgGlS",
+    "2IamUxwvDAQeFJyGMogf90"
+   ],
+   "area_prepared_m2": 8.4293,
+   "area_delivered_m2": 8.4293,
+   "area_footprint_m2": 8.4293,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "0iiG7mvLDCpuTwVtElcNBi",
+   "name": "WC",
+   "storey": "OG1",
+   "editable_walls": [
+    "15b8hMYtf0bQrCpin_gUyu"
+   ],
+   "area_prepared_m2": 1.82724,
+   "area_delivered_m2": 1.82724,
+   "area_footprint_m2": 1.82724,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "0T_j7vaDLC_OW5Kx5zR93U",
+   "name": "Wohnküche",
+   "storey": "OG1",
+   "editable_walls": [
+    "2FYKZEHDX19vx9ScwwgGlS"
+   ],
+   "area_prepared_m2": 34.12843,
+   "area_delivered_m2": 34.12843,
+   "area_footprint_m2": 34.12842,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 1e-05
+  },
+  {
+   "guid": "2AxXfbQI17fh5cLNajE0Pq",
+   "name": "Wohnküche",
+   "storey": "OG1",
+   "editable_walls": [
+    "10531jDSz6YfmtNnkhSh0J",
+    "15b8hMYtf0bQrCpin_gUyu",
+    "3qg9Kg0xL3DfdjYt1OlmG3"
+   ],
+   "area_prepared_m2": 42.17856,
+   "area_delivered_m2": 42.17856,
+   "area_footprint_m2": 42.17856,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "05KnGV$z54U9o$H5vgueGO",
+   "name": "Zimmer",
+   "storey": "OG1",
+   "editable_walls": [
+    "1lsQ7HdE96eAAoRqXtkL4P"
+   ],
+   "area_prepared_m2": 13.46526,
+   "area_delivered_m2": 13.46526,
+   "area_footprint_m2": 13.46526,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "2cLbZ_Io54FQOlBSo2fzIJ",
+   "name": "Zimmer",
+   "storey": "OG1",
+   "editable_walls": [
+    "1lsQ7HdE96eAAoRqXtkL4P",
+    "3qg9Kg0xL3DfdjYt1OlmG3"
+   ],
+   "area_prepared_m2": 13.48689,
+   "area_delivered_m2": 13.48689,
+   "area_footprint_m2": 13.48689,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "3rFnAI2hT1y8lDFW1BFK95",
+   "name": "Zimmer",
+   "storey": "OG1",
+   "editable_walls": [
+    "10531jDSz6YfmtNnkhSh0J",
+    "2SMVLBA8v5fPNUhjcP2ZhB"
+   ],
+   "area_prepared_m2": 20.00776,
+   "area_delivered_m2": 20.00776,
+   "area_footprint_m2": 20.00778,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 2e-05
+  },
+  {
+   "guid": "1Mt10mW$r50xXAlVv3oUHS",
+   "name": "Zimmer",
+   "storey": "OG1",
+   "editable_walls": [
+    "0tNDZpy2H75h4YzNpKTRGy",
+    "2FYKZEHDX19vx9ScwwgGlS"
+   ],
+   "area_prepared_m2": 18.50047,
+   "area_delivered_m2": 18.50047,
+   "area_footprint_m2": 18.50048,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 1e-05
+  },
+  {
+   "guid": "1mX6a9$5H4fA0D2hkPwyem",
+   "name": "E-Technik",
+   "storey": "UG1",
+   "editable_walls": [],
+   "area_prepared_m2": 4.77207,
+   "area_delivered_m2": 4.77207,
+   "area_footprint_m2": 4.77207,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "2c_$zv6ob9tRX5aB2_X9UW",
+   "name": "Einstellräume",
+   "storey": "UG1",
+   "editable_walls": [
+    "0KArC1sln8QOzwjJ49UzqN",
+    "3OxDNPPk58zPNqaRlnEr5O",
+    "3SwhYspVPFFuWCE2eu3ATW",
+    "3fH$d$eBrE7PCWUC2jXrzD",
+    "3jjV25BwfE48Xth0t4lkQD"
+   ],
+   "area_prepared_m2": 39.80561,
+   "area_delivered_m2": 39.80561,
+   "area_footprint_m2": 39.80563,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 2e-05
+  },
+  {
+   "guid": "3XeK7K50r1B9xPk3cXMww3",
+   "name": "Haustechnik",
+   "storey": "UG1",
+   "editable_walls": [
+    "0Jp$aDA7n9qxXF80FXkst$"
+   ],
+   "area_prepared_m2": 23.02122,
+   "area_delivered_m2": 23.02122,
+   "area_footprint_m2": 23.02122,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 0.0
+  },
+  {
+   "guid": "1BX2fNxmbFVu2D$EK4fKpX",
+   "name": "KIWA",
+   "storey": "UG1",
+   "editable_walls": [
+    "0KArC1sln8QOzwjJ49UzqN",
+    "3OxDNPPk58zPNqaRlnEr5O",
+    "3jjV25BwfE48Xth0t4lkQD"
+   ],
+   "area_prepared_m2": 5.16774,
+   "area_delivered_m2": 5.16774,
+   "area_footprint_m2": 5.16775,
+   "area_err_vs_delivered_m2": 0.0,
+   "area_err_vs_footprint_m2": 1e-05
+  }
+ ],
+ "corridors": [
+  {
+   "guid": "1xFhgXylX3vg9kzGu1wdRl",
+   "name": "Gang",
+   "storey": "DG1",
+   "kind": "building corridor / stair lobby",
+   "baseline_reproduced": true,
+   "editable_walls": [],
+   "exercised_by_admitted_sweep": [],
+   "exercised_by_admitted_sweep_incl_aperture_flagged": [],
+   "reason": ""
+  },
+  {
+   "guid": "0khZEyN6f8heJWwZ0GrdK4",
+   "name": "Gang",
+   "storey": "DG1",
+   "kind": "apartment hall",
+   "baseline_reproduced": true,
+   "editable_walls": [
+    "19kS4qkqzCY843PpdpO_K0",
+    "2ft479EJHBh8$mWsFFUP7t"
+   ],
+   "exercised_by_admitted_sweep": [],
+   "exercised_by_admitted_sweep_incl_aperture_flagged": [
+    "19kS4qkqzCY843PpdpO_K0",
+    "2ft479EJHBh8$mWsFFUP7t"
+   ],
+   "reason": ""
+  },
+  {
+   "guid": "0x18s_7f985hp8DCVNPiDP",
+   "name": "Gang",
+   "storey": "DG2",
+   "kind": "building corridor / stair lobby",
+   "baseline_reproduced": true,
+   "editable_walls": [],
+   "exercised_by_admitted_sweep": [],
+   "exercised_by_admitted_sweep_incl_aperture_flagged": [],
+   "reason": ""
+  },
+  {
+   "guid": "1ytdm3Hbv7hgXXk8NHUpwE",
+   "name": "Gang",
+   "storey": "DG2",
+   "kind": "apartment hall",
+   "baseline_reproduced": true,
+   "editable_walls": [
+    "2CqMJZlLn3ou6Dy7kJcSbw"
+   ],
+   "exercised_by_admitted_sweep": [],
+   "exercised_by_admitted_sweep_incl_aperture_flagged": [],
+   "reason": ""
+  },
+  {
+   "guid": "1mDF3PHFz6GAcCed3ct7FI",
+   "name": "Gang",
+   "storey": "EG",
+   "kind": "building corridor / stair lobby",
+   "baseline_reproduced": true,
+   "editable_walls": [],
+   "exercised_by_admitted_sweep": [],
+   "exercised_by_admitted_sweep_incl_aperture_flagged": [],
+   "reason": ""
+  },
+  {
+   "guid": "3Pz7ETaoTA9QoCEAdZya3D",
+   "name": "Gang",
+   "storey": "EG",
+   "kind": "apartment hall",
+   "baseline_reproduced": true,
+   "editable_walls": [
+    "0s8D9MUNz36xePiZOyxyW0",
+    "2pMcEDOXLBXfGLcCuitDFQ"
+   ],
+   "exercised_by_admitted_sweep": [],
+   "exercised_by_admitted_sweep_incl_aperture_flagged": [
+    "0s8D9MUNz36xePiZOyxyW0",
+    "2pMcEDOXLBXfGLcCuitDFQ"
+   ],
+   "reason": ""
+  },
+  {
+   "guid": "0Md_qk5wn4RRzuOEPx8h$j",
+   "name": "Gang",
+   "storey": "OG1",
+   "kind": "building corridor / stair lobby",
+   "baseline_reproduced": true,
+   "editable_walls": [],
+   "exercised_by_admitted_sweep": [],
+   "exercised_by_admitted_sweep_incl_aperture_flagged": [],
+   "reason": ""
+  },
+  {
+   "guid": "3mnSox3bP7qBDaxAigrzkz",
+   "name": "Gang",
+   "storey": "OG1",
+   "kind": "apartment hall",
+   "baseline_reproduced": true,
+   "editable_walls": [
+    "10531jDSz6YfmtNnkhSh0J",
+    "15b8hMYtf0bQrCpin_gUyu"
+   ],
+   "exercised_by_admitted_sweep": [],
+   "exercised_by_admitted_sweep_incl_aperture_flagged": [
+    "10531jDSz6YfmtNnkhSh0J",
+    "15b8hMYtf0bQrCpin_gUyu"
+   ],
+   "reason": ""
+  },
+  {
+   "guid": "3gUAiLbvj8s8ApRsdcC4lh",
+   "name": "Gang",
+   "storey": "UG1",
+   "kind": "building corridor / stair lobby",
+   "baseline_reproduced": true,
+   "editable_walls": [
+    "3jjV25BwfE48Xth0t4lkQD"
+   ],
+   "exercised_by_admitted_sweep": [
+    "3jjV25BwfE48Xth0t4lkQD"
+   ],
+   "exercised_by_admitted_sweep_incl_aperture_flagged": [
+    "3jjV25BwfE48Xth0t4lkQD"
+   ],
+   "reason": ""
+  }
+ ]
+}

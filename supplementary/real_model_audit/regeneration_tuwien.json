@@ -1,0 +1,256 @@
+{
+ "model": "TU Wien escape-route",
+ "room_variant": "B_gap_closure",
+ "candidates": 72,
+ "tries": [
+  {
+   "wall": "Wand-002",
+   "regen_errors": []
+  }
+ ],
+ "result": {
+  "model": "TU Wien escape-route",
+  "joins_added_by_inference": [],
+  "fills_moved_explicitly": [],
+  "repair": {
+   "model": "TU Wien escape-route",
+   "axis_repointed": 296,
+   "layer_sets_authored": 296,
+   "walls_skipped_no_axis_or_body": 2,
+   "joins_inferred": 342,
+   "joins_written": 298,
+   "join_kinds": {
+    "T": 130,
+    "L": 212
+   },
+   "sanity_space_boundaries": {
+    "pairs": 342,
+    "wall_without_any_boundary": 83,
+    "no_shared_space": 17
+   }
+  },
+  "wall": {
+   "name": "Wand-002",
+   "guid": "36IM0nx818dQ0Sd$ZGoxir",
+   "cls": "IfcWall",
+   "layers": 1,
+   "thickness_m": 0.42,
+   "normal": [
+    -0.6412,
+    0.7674
+   ],
+   "axis_A": [
+    [
+     -8.684606999158891,
+     19.01171663354708
+    ],
+    [
+     4.937907713649372,
+     30.3946653352731
+    ]
+   ],
+   "axis_B": [
+    [
+     -8.812848903274466,
+     19.165189803934652
+    ],
+    [
+     4.809665809533248,
+     30.548138505660212
+    ]
+   ],
+   "axis_shift_m": 0.2
+  },
+  "regen_errors": [],
+  "joins": [
+   {
+    "wall": "Wand-011",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wand-003",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wand-012",
+    "on_W": "ATPATH",
+    "on_partner": "ATSTART",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wand-003",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wand-006",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wand-003",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wand-002",
+    "on_W": "ATSTART",
+    "on_partner": "ATSTART",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wand-006",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wand-002",
+    "on_W": "ATEND",
+    "on_partner": "ATSTART",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wand-008",
+    "on_W": "ATPATH",
+    "on_partner": "ATSTART",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wand-008",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   }
+  ],
+  "rooms_bounding_W": [
+   {
+    "name": "Zimmer",
+    "bounds_W": true,
+    "shared_len": 3.2103,
+    "expected_dA": 0.6421,
+    "dA": 0.6401,
+    "ratio": 0.9969,
+    "drift_A_vs_D0": -0.0,
+    "area_A": 15.6508
+   },
+   {
+    "name": "A_1_E0_A01_001 Gang",
+    "bounds_W": true,
+    "shared_len": 5.2422,
+    "expected_dA": 1.0484,
+    "dA": 1.0465,
+    "ratio": 0.9981,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 16.4309
+   },
+   {
+    "name": "Bad",
+    "bounds_W": true,
+    "shared_len": 1.955,
+    "expected_dA": 0.391,
+    "dA": 0.389,
+    "ratio": 0.9949,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 5.0107
+   },
+   {
+    "name": "Zimmer",
+    "bounds_W": true,
+    "shared_len": 3.8404,
+    "expected_dA": 0.7681,
+    "dA": 0.7661,
+    "ratio": 0.9974,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 14.5779
+   },
+   {
+    "name": "Aufzug",
+    "bounds_W": true,
+    "shared_len": 1.6597,
+    "expected_dA": 0.3319,
+    "dA": 0.3299,
+    "ratio": 0.9939,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 2.6338
+   },
+   {
+    "name": "A_1_E0_A01_003 Treppenlauf",
+    "bounds_W": true,
+    "shared_len": 5.2422,
+    "expected_dA": 1.0484,
+    "dA": 1.0465,
+    "ratio": 0.9981,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 16.4309
+   },
+   {
+    "name": "M\u00fcll",
+    "bounds_W": true,
+    "shared_len": 4.661,
+    "expected_dA": -0.9322,
+    "dA": -0.9302,
+    "ratio": 0.9979,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 4.9508
+   }
+  ],
+  "other_rooms_same_level": {
+   "n": 17,
+   "changed": []
+  },
+  "hosted_moved": [
+   {
+    "el": "IfcOpeningElement T\u00fcr-001",
+    "shift": [
+     -0.128242,
+     0.153473
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcDoor T\u00fcr-001",
+    "shift": [
+     -0.128242,
+     0.153473
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcOpeningElement T\u00fcr-002",
+    "shift": [
+     -0.128242,
+     0.153473
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcDoor T\u00fcr-002",
+    "shift": [
+     -0.128242,
+     0.153473
+    ],
+    "along_n": 0.2
+   }
+  ]
+ },
+ "seconds": 21.5
+}

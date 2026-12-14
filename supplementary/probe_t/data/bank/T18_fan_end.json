@@ -1,0 +1,7242 @@
+{
+ "id": "T18_fan_end",
+ "probe": "Probe T",
+ "baseline": "supplementary/probe_t/data/scenes/MR18.ifc",
+ "baseline_sha256": "364e336d1249f9100e33c6f93efdb56acebcc2705148d1fba7e41cf24b24a498",
+ "actions": [
+  {
+   "op": "move_element",
+   "guid": "2BZwujx3f26u2IMdkTCptb",
+   "dx": 0.2,
+   "dy": 0.0
+  }
+ ],
+ "actions_alias": [
+  {
+   "op": "move_element",
+   "element": "W26",
+   "dx": 0.2,
+   "dy": 0.0
+  }
+ ],
+ "targets": [],
+ "status_changes": [
+  "route_distance:0A4y2eGWv3KQ75sBxadEjf",
+  "route_distance:0_kwWUNwjBRetUgqoQCy6q",
+  "route_distance:2iNMYeZZX8S8Jxz16mCC9T",
+  "route_distance:2lsl6grgfA0uLdR1jkhOwU",
+  "route_distance:2yBHZTR9T7_PGIQLl29ral",
+  "route_distance:3V9I$CJ1z8luRnU934MSad"
+ ],
+ "status_changes_alias": [
+  "route_distance:S05",
+  "route_distance:S13",
+  "route_distance:S18",
+  "route_distance:S15",
+  "route_distance:S10",
+  "route_distance:S12"
+ ],
+ "flips": [
+  {
+   "check": "route_distance:0A4y2eGWv3KQ75sBxadEjf",
+   "check_alias": "route_distance:S05",
+   "family": "route_distance",
+   "subject": "Room-10",
+   "before": "pass",
+   "after": "fail",
+   "mechanism": "REMOTE-anchor/corridor_exit_moved"
+  },
+  {
+   "check": "route_distance:0_kwWUNwjBRetUgqoQCy6q",
+   "check_alias": "route_distance:S13",
+   "family": "route_distance",
+   "subject": "Room-16",
+   "before": "pass",
+   "after": "fail",
+   "mechanism": "REMOTE-anchor/corridor_exit_moved"
+  },
+  {
+   "check": "route_distance:2iNMYeZZX8S8Jxz16mCC9T",
+   "check_alias": "route_distance:S18",
+   "family": "route_distance",
+   "subject": "Room-13",
+   "before": "pass",
+   "after": "fail",
+   "mechanism": "REMOTE-anchor/corridor_exit_moved"
+  },
+  {
+   "check": "route_distance:2lsl6grgfA0uLdR1jkhOwU",
+   "check_alias": "route_distance:S15",
+   "family": "route_distance",
+   "subject": "Room-4",
+   "before": "pass",
+   "after": "fail",
+   "mechanism": "REMOTE-anchor/corridor_exit_moved"
+  },
+  {
+   "check": "route_distance:2yBHZTR9T7_PGIQLl29ral",
+   "check_alias": "route_distance:S10",
+   "family": "route_distance",
+   "subject": "Room-7",
+   "before": "pass",
+   "after": "fail",
+   "mechanism": "REMOTE-anchor/corridor_exit_moved"
+  },
+  {
+   "check": "route_distance:3V9I$CJ1z8luRnU934MSad",
+   "check_alias": "route_distance:S12",
+   "family": "route_distance",
+   "subject": "Room-1",
+   "before": "pass",
+   "after": "fail",
+   "mechanism": "REMOTE-anchor/corridor_exit_moved"
+  }
+ ],
+ "noop": false,
+ "invalid": [],
+ "validity_flags": [],
+ "contract_divergence": [],
+ "margin_scope": [
+  "egress:0CpSu_smz5VhJYXjAj8FqO",
+  "egress:2arq5oj1r3cABQEx$2FO01",
+  "egress:3OGGsxmDf6KQctC09hGlDM",
+  "opening_fit:0Im2NuzZr5FQQYq7Fu7mJv",
+  "opening_fit:1JqXAaeEL9_Atepc3BiC2J",
+  "opening_fit:1X_2U6U717l9VKMYjU6WTK",
+  "opening_fit:1auTF2hWnBChr0mebiLECH",
+  "opening_fit:1s2uWnB4LAFRBqVVdzVeoN",
+  "opening_fit:2FrFxdcybDvu3T5_kToJyT",
+  "opening_fit:3LN22yL21F3g7fm6q0S2NF",
+  "opening_fit:3U1fV2GGvErh823RxELQie",
+  "room_area:0CpSu_smz5VhJYXjAj8FqO",
+  "room_area:2$ncPJMlj4wQtCO2He46H2",
+  "room_area:2QrroVGo99xBflsLio0Ks1",
+  "room_area:2arq5oj1r3cABQEx$2FO01",
+  "room_area:3JAmn_O9vBv8yDM_Mqljzk",
+  "room_area:3OGGsxmDf6KQctC09hGlDM",
+  "route_distance:063P$ex_55dgUGCq4E8C3n",
+  "route_distance:0A4y2eGWv3KQ75sBxadEjf",
+  "route_distance:0CpSu_smz5VhJYXjAj8FqO",
+  "route_distance:0_kwWUNwjBRetUgqoQCy6q",
+  "route_distance:0c9bdZFMP3XfpNz2henxFC",
+  "route_distance:0v$GFP_aXDIh4M_mo2rca3",
+  "route_distance:2$ncPJMlj4wQtCO2He46H2",
+  "route_distance:2QrroVGo99xBflsLio0Ks1",
+  "route_distance:2TZ9NDjLfFeP6w5B5IG3HY",
+  "route_distance:2XwpuhLkj9KQTHYfUkXd32",
+  "route_distance:2arq5oj1r3cABQEx$2FO01",
+  "route_distance:2iNMYeZZX8S8Jxz16mCC9T",
+  "route_distance:2lsl6grgfA0uLdR1jkhOwU",
+  "route_distance:2yBHZTR9T7_PGIQLl29ral",
+  "route_distance:3JAmn_O9vBv8yDM_Mqljzk",
+  "route_distance:3OGGsxmDf6KQctC09hGlDM",
+  "route_distance:3V9I$CJ1z8luRnU934MSad",
+  "route_distance:3ss$GN4wf5mRrwY5rOsMtR",
+  "window_ratio:0CpSu_smz5VhJYXjAj8FqO",
+  "window_ratio:2$ncPJMlj4wQtCO2He46H2",
+  "window_ratio:2QrroVGo99xBflsLio0Ks1",
+  "window_ratio:2arq5oj1r3cABQEx$2FO01",
+  "window_ratio:3JAmn_O9vBv8yDM_Mqljzk",
+  "window_ratio:3OGGsxmDf6KQctC09hGlDM"
+ ],
+ "margin_violations": [],
+ "changed_elements": [
+  "0$DF$J5lH9UR7eo1ksg4GC",
+  "0CpSu_smz5VhJYXjAj8FqO",
+  "0I34Wfd1LAcviUVBsZUGkc",
+  "0W78UVIQrBf8$SiRWK16x5",
+  "0i1rTvyRn3Vh8aqrd1E_YW",
+  "0v34YEfu9DrRgPEpdoebUH",
+  "0y79gGdNfDNhA$9qWQ$spk",
+  "1Lwbqqlqz60vnZNu2fyNqP",
+  "1TF2Tsrcf6pPrJRvbLrn8f",
+  "2$ncPJMlj4wQtCO2He46H2",
+  "2BZwujx3f26u2IMdkTCptb",
+  "2QebZjZvHB_eW9SPX7yeBt",
+  "2QrroVGo99xBflsLio0Ks1",
+  "2arq5oj1r3cABQEx$2FO01",
+  "2tAqjqmyPC8OCABjll$mqA",
+  "30SLwGLIH5xw$QJA1efUtJ",
+  "3EzMBMUm1FGAIxZb_ifKXi",
+  "3JAmn_O9vBv8yDM_Mqljzk",
+  "3MkJgWaJD1lAb00SjlWiMi",
+  "3OGGsxmDf6KQctC09hGlDM",
+  "3gUu_D2j91FO8RhharkGbI",
+  "3ikEgzxVPCCwT7c_t1dCJX"
+ ],
+ "n_checks": 129,
+ "n_elements": 83,
+ "n_flips_truth": 6,
+ "decisive_inputs": {
+  "route_distance:0A4y2eGWv3KQ75sBxadEjf": {
+   "check_alias": "route_distance:S05",
+   "direct_inputs": [
+    "0$DF$J5lH9UR7eo1ksg4GC",
+    "0A4y2eGWv3KQ75sBxadEjf",
+    "1RNiHvC$jCuPj2FeLqzT3f"
+   ],
+   "transitive_inputs": [
+    "0$DF$J5lH9UR7eo1ksg4GC",
+    "0A4y2eGWv3KQ75sBxadEjf",
+    "0vyJ32Ywb1ePVuAhH1z4wz",
+    "1RNiHvC$jCuPj2FeLqzT3f",
+    "2BZwujx3f26u2IMdkTCptb",
+    "2QebZjZvHB_eW9SPX7yeBt",
+    "3gUu_D2j91FO8RhharkGbI"
+   ],
+   "direct_inputs_alias": [
+    "D04",
+    "S04",
+    "S05"
+   ],
+   "transitive_inputs_alias": [
+    "D04",
+    "S04",
+    "S05",
+    "W04",
+    "W07",
+    "W16",
+    "W26"
+   ]
+  },
+  "route_distance:0_kwWUNwjBRetUgqoQCy6q": {
+   "check_alias": "route_distance:S13",
+   "direct_inputs": [
+    "0W78UVIQrBf8$SiRWK16x5",
+    "0_kwWUNwjBRetUgqoQCy6q",
+    "3cpz$LmzL5Hvkb66uZ4CaJ"
+   ],
+   "transitive_inputs": [
+    "0W78UVIQrBf8$SiRWK16x5",
+    "0_kwWUNwjBRetUgqoQCy6q",
+    "0vyJ32Ywb1ePVuAhH1z4wz",
+    "1TF2Tsrcf6pPrJRvbLrn8f",
+    "2BZwujx3f26u2IMdkTCptb",
+    "2tAqjqmyPC8OCABjll$mqA",
+    "3cpz$LmzL5Hvkb66uZ4CaJ"
+   ],
+   "direct_inputs_alias": [
+    "D12",
+    "S09",
+    "S13"
+   ],
+   "transitive_inputs_alias": [
+    "D12",
+    "S09",
+    "S13",
+    "W02",
+    "W07",
+    "W17",
+    "W26"
+   ]
+  },
+  "route_distance:2iNMYeZZX8S8Jxz16mCC9T": {
+   "check_alias": "route_distance:S18",
+   "direct_inputs": [
+    "0W78UVIQrBf8$SiRWK16x5",
+    "22dYiv7OD6KhhPeb$9L7J7",
+    "2iNMYeZZX8S8Jxz16mCC9T"
+   ],
+   "transitive_inputs": [
+    "0W78UVIQrBf8$SiRWK16x5",
+    "0vyJ32Ywb1ePVuAhH1z4wz",
+    "1TF2Tsrcf6pPrJRvbLrn8f",
+    "22dYiv7OD6KhhPeb$9L7J7",
+    "2BZwujx3f26u2IMdkTCptb",
+    "2iNMYeZZX8S8Jxz16mCC9T",
+    "2tAqjqmyPC8OCABjll$mqA"
+   ],
+   "direct_inputs_alias": [
+    "D13",
+    "S09",
+    "S18"
+   ],
+   "transitive_inputs_alias": [
+    "D13",
+    "S09",
+    "S18",
+    "W02",
+    "W07",
+    "W17",
+    "W26"
+   ]
+  },
+  "route_distance:2lsl6grgfA0uLdR1jkhOwU": {
+   "check_alias": "route_distance:S15",
+   "direct_inputs": [
+    "0i1rTvyRn3Vh8aqrd1E_YW",
+    "2lsl6grgfA0uLdR1jkhOwU",
+    "3KIGwky4D9gfwF5HG_gf0D"
+   ],
+   "transitive_inputs": [
+    "0i1rTvyRn3Vh8aqrd1E_YW",
+    "0vyJ32Ywb1ePVuAhH1z4wz",
+    "1Lwbqqlqz60vnZNu2fyNqP",
+    "2BZwujx3f26u2IMdkTCptb",
+    "2lsl6grgfA0uLdR1jkhOwU",
+    "3EzMBMUm1FGAIxZb_ifKXi",
+    "3KIGwky4D9gfwF5HG_gf0D"
+   ],
+   "direct_inputs_alias": [
+    "D11",
+    "S15",
+    "S19"
+   ],
+   "transitive_inputs_alias": [
+    "D11",
+    "S15",
+    "S19",
+    "W01",
+    "W07",
+    "W18",
+    "W26"
+   ]
+  },
+  "route_distance:2yBHZTR9T7_PGIQLl29ral": {
+   "check_alias": "route_distance:S10",
+   "direct_inputs": [
+    "0$DF$J5lH9UR7eo1ksg4GC",
+    "1c6h2IK5bEnO13OnBua8ba",
+    "2yBHZTR9T7_PGIQLl29ral"
+   ],
+   "transitive_inputs": [
+    "0$DF$J5lH9UR7eo1ksg4GC",
+    "0vyJ32Ywb1ePVuAhH1z4wz",
+    "1c6h2IK5bEnO13OnBua8ba",
+    "2BZwujx3f26u2IMdkTCptb",
+    "2QebZjZvHB_eW9SPX7yeBt",
+    "2yBHZTR9T7_PGIQLl29ral",
+    "3gUu_D2j91FO8RhharkGbI"
+   ],
+   "direct_inputs_alias": [
+    "D01",
+    "S04",
+    "S10"
+   ],
+   "transitive_inputs_alias": [
+    "D01",
+    "S04",
+    "S10",
+    "W04",
+    "W07",
+    "W16",
+    "W26"
+   ]
+  },
+  "route_distance:3V9I$CJ1z8luRnU934MSad": {
+   "check_alias": "route_distance:S12",
+   "direct_inputs": [
+    "0i1rTvyRn3Vh8aqrd1E_YW",
+    "1gVIENtlf7kRzhSxrn$1aw",
+    "3V9I$CJ1z8luRnU934MSad"
+   ],
+   "transitive_inputs": [
+    "0i1rTvyRn3Vh8aqrd1E_YW",
+    "0vyJ32Ywb1ePVuAhH1z4wz",
+    "1Lwbqqlqz60vnZNu2fyNqP",
+    "1gVIENtlf7kRzhSxrn$1aw",
+    "2BZwujx3f26u2IMdkTCptb",
+    "3EzMBMUm1FGAIxZb_ifKXi",
+    "3V9I$CJ1z8luRnU934MSad"
+   ],
+   "direct_inputs_alias": [
+    "D03",
+    "S12",
+    "S19"
+   ],
+   "transitive_inputs_alias": [
+    "D03",
+    "S12",
+    "S19",
+    "W01",
+    "W07",
+    "W18",
+    "W26"
+   ]
+  }
+ },
+ "transitive_cone": [
+  "0$DF$J5lH9UR7eo1ksg4GC",
+  "063P$ex_55dgUGCq4E8C3n",
+  "0A4y2eGWv3KQ75sBxadEjf",
+  "0BP$KxcknECPVI4jPrcMjf",
+  "0CpSu_smz5VhJYXjAj8FqO",
+  "0I34Wfd1LAcviUVBsZUGkc",
+  "0Im2NuzZr5FQQYq7Fu7mJv",
+  "0KrvA8rxX67fX6yrzBkhdh",
+  "0NG3By7O13s8YlpVrUOxH2",
+  "0NtAZ9OSr7CvgctqYwXxY9",
+  "0PXt_bytL8fuR9iKpZH7nO",
+  "0W78UVIQrBf8$SiRWK16x5",
+  "0YHr0eBQz8vfW9f3zWiOK7",
+  "0_kwWUNwjBRetUgqoQCy6q",
+  "0c9bdZFMP3XfpNz2henxFC",
+  "0i1rTvyRn3Vh8aqrd1E_YW",
+  "0kGJrqdg9AdRHCYrDsZ1dm",
+  "0nkUZ0PnL0$eBU82gnSt6v",
+  "0oN_Y8HbL4KArAACmOEXc9",
+  "0uGRGpFiP8guKW0na3ekNO",
+  "0v$GFP_aXDIh4M_mo2rca3",
+  "0v34YEfu9DrRgPEpdoebUH",
+  "0vyJ32Ywb1ePVuAhH1z4wz",
+  "0y79gGdNfDNhA$9qWQ$spk",
+  "1Cswfi4lr7xhn6SxL0gi5w",
+  "1JqXAaeEL9_Atepc3BiC2J",
+  "1Lwbqqlqz60vnZNu2fyNqP",
+  "1Par3BRDj7C9_dZxijKZLl",
+  "1RNiHvC$jCuPj2FeLqzT3f",
+  "1TF2Tsrcf6pPrJRvbLrn8f",
+  "1UM6uLq2nDJP$eFvbK0MoL",
+  "1X_2U6U717l9VKMYjU6WTK",
+  "1auTF2hWnBChr0mebiLECH",
+  "1c0mJWsqf4MhQgpON2J8t$",
+  "1c6h2IK5bEnO13OnBua8ba",
+  "1gVIENtlf7kRzhSxrn$1aw",
+  "1jDy1bAQ9AtBC6tv$OwWpt",
+  "1jNQrkrFr7JvRr5XOEzT4y",
+  "1rTroK1tj1MfrljMyK0sg7",
+  "1s2uWnB4LAFRBqVVdzVeoN",
+  "2$1L12VhfCzPp7ZQMdFW6i",
+  "2$ncPJMlj4wQtCO2He46H2",
+  "20cZgrI8v6SA7x4H45XEhq",
+  "22dYiv7OD6KhhPeb$9L7J7",
+  "22ohkwyc15OOLcF_hTcpBv",
+  "23nQaSPUb4lxet_t5COfn4",
+  "27H5HK$Bj7V9_utCgxbk$_",
+  "2BZwujx3f26u2IMdkTCptb",
+  "2FrFxdcybDvu3T5_kToJyT",
+  "2H47SFqdfFzwYGgumo7Q_B",
+  "2LkZFI6nr94hvuN6BsUFwv",
+  "2OKaXU4xjEth5QsSwxY1r1",
+  "2QebZjZvHB_eW9SPX7yeBt",
+  "2QrroVGo99xBflsLio0Ks1",
+  "2TZ9NDjLfFeP6w5B5IG3HY",
+  "2XwpuhLkj9KQTHYfUkXd32",
+  "2arq5oj1r3cABQEx$2FO01",
+  "2c6GTmEUj9DPZf_cNyEml7",
+  "2iNMYeZZX8S8Jxz16mCC9T",
+  "2lsl6grgfA0uLdR1jkhOwU",
+  "2oVig6gKH3afdSOF4VyASe",
+  "2tAqjqmyPC8OCABjll$mqA",
+  "2yBHZTR9T7_PGIQLl29ral",
+  "30SLwGLIH5xw$QJA1efUtJ",
+  "36uTnPDlHBTOwbIFUsDMVN",
+  "38nySwaPL9aPc$amLlTWyX",
+  "39qeW8kqn1Rfu$I_XN8NUu",
+  "3EzMBMUm1FGAIxZb_ifKXi",
+  "3JAmn_O9vBv8yDM_Mqljzk",
+  "3KIGwky4D9gfwF5HG_gf0D",
+  "3LN22yL21F3g7fm6q0S2NF",
+  "3MkJgWaJD1lAb00SjlWiMi",
+  "3OGGsxmDf6KQctC09hGlDM",
+  "3U1fV2GGvErh823RxELQie",
+  "3V9I$CJ1z8luRnU934MSad",
+  "3Xo7AGZifFK8SY9lAEsV_B",
+  "3cpz$LmzL5Hvkb66uZ4CaJ",
+  "3gUu_D2j91FO8RhharkGbI",
+  "3h6NwsO7L8HfhC26rzPprn",
+  "3iFJYYpL58HvsmQB4GA07U",
+  "3ikEgzxVPCCwT7c_t1dCJX",
+  "3ss$GN4wf5mRrwY5rOsMtR"
+ ],
+ "transitive_cone_alias": [
+  "D01",
+  "D02",
+  "D03",
+  "D04",
+  "D05",
+  "D06",
+  "D07",
+  "D08",
+  "D09",
+  "D10",
+  "D11",
+  "D12",
+  "D13",
+  "D14",
+  "D15",
+  "D16",
+  "D17",
+  "D18",
+  "G01",
+  "G02",
+  "G03",
+  "G04",
+  "G05",
+  "G06",
+  "G07",
+  "G08",
+  "G09",
+  "G10",
+  "G11",
+  "G12",
+  "G13",
+  "G14",
+  "G15",
+  "G16",
+  "G17",
+  "G18",
+  "S01",
+  "S02",
+  "S03",
+  "S04",
+  "S05",
+  "S06",
+  "S07",
+  "S08",
+  "S09",
+  "S10",
+  "S11",
+  "S12",
+  "S13",
+  "S14",
+  "S15",
+  "S16",
+  "S17",
+  "S18",
+  "S19",
+  "S20",
+  "S21",
+  "W01",
+  "W02",
+  "W03",
+  "W04",
+  "W05",
+  "W06",
+  "W07",
+  "W08",
+  "W09",
+  "W10",
+  "W11",
+  "W12",
+  "W13",
+  "W14",
+  "W15",
+  "W16",
+  "W17",
+  "W18",
+  "W20",
+  "W21",
+  "W22",
+  "W23",
+  "W24",
+  "W25",
+  "W26"
+ ],
+ "transitive_cone_size": 82,
+ "transitive_cone_fraction": 0.987952,
+ "cone_components": {
+  "edited": [
+   "W26"
+  ],
+  "changed": [
+   "S04",
+   "S08",
+   "S09",
+   "S11",
+   "S16",
+   "S17",
+   "S19",
+   "S20",
+   "S21",
+   "W01",
+   "W02",
+   "W03",
+   "W04",
+   "W05",
+   "W13",
+   "W14",
+   "W16",
+   "W17",
+   "W18",
+   "W21",
+   "W23",
+   "W26"
+  ],
+  "affected_checks": [
+   "egress:0CpSu_smz5VhJYXjAj8FqO",
+   "egress:2arq5oj1r3cABQEx$2FO01",
+   "egress:3OGGsxmDf6KQctC09hGlDM",
+   "opening_fit:0Im2NuzZr5FQQYq7Fu7mJv",
+   "opening_fit:1JqXAaeEL9_Atepc3BiC2J",
+   "opening_fit:1X_2U6U717l9VKMYjU6WTK",
+   "opening_fit:1auTF2hWnBChr0mebiLECH",
+   "opening_fit:1s2uWnB4LAFRBqVVdzVeoN",
+   "opening_fit:2FrFxdcybDvu3T5_kToJyT",
+   "opening_fit:3LN22yL21F3g7fm6q0S2NF",
+   "opening_fit:3U1fV2GGvErh823RxELQie",
+   "room_area:0CpSu_smz5VhJYXjAj8FqO",
+   "room_area:2$ncPJMlj4wQtCO2He46H2",
+   "room_area:2QrroVGo99xBflsLio0Ks1",
+   "room_area:2arq5oj1r3cABQEx$2FO01",
+   "room_area:3JAmn_O9vBv8yDM_Mqljzk",
+   "room_area:3OGGsxmDf6KQctC09hGlDM",
+   "route_distance:063P$ex_55dgUGCq4E8C3n",
+   "route_distance:0A4y2eGWv3KQ75sBxadEjf",
+   "route_distance:0CpSu_smz5VhJYXjAj8FqO",
+   "route_distance:0_kwWUNwjBRetUgqoQCy6q",
+   "route_distance:0c9bdZFMP3XfpNz2henxFC",
+   "route_distance:0v$GFP_aXDIh4M_mo2rca3",
+   "route_distance:2$ncPJMlj4wQtCO2He46H2",
+   "route_distance:2QrroVGo99xBflsLio0Ks1",
+   "route_distance:2TZ9NDjLfFeP6w5B5IG3HY",
+   "route_distance:2XwpuhLkj9KQTHYfUkXd32",
+   "route_distance:2arq5oj1r3cABQEx$2FO01",
+   "route_distance:2iNMYeZZX8S8Jxz16mCC9T",
+   "route_distance:2lsl6grgfA0uLdR1jkhOwU",
+   "route_distance:2yBHZTR9T7_PGIQLl29ral",
+   "route_distance:3JAmn_O9vBv8yDM_Mqljzk",
+   "route_distance:3OGGsxmDf6KQctC09hGlDM",
+   "route_distance:3V9I$CJ1z8luRnU934MSad",
+   "route_distance:3ss$GN4wf5mRrwY5rOsMtR",
+   "window_ratio:0CpSu_smz5VhJYXjAj8FqO",
+   "window_ratio:2$ncPJMlj4wQtCO2He46H2",
+   "window_ratio:2QrroVGo99xBflsLio0Ks1",
+   "window_ratio:2arq5oj1r3cABQEx$2FO01",
+   "window_ratio:3JAmn_O9vBv8yDM_Mqljzk",
+   "window_ratio:3OGGsxmDf6KQctC09hGlDM"
+  ],
+  "affected_inputs": [
+   "D01",
+   "D02",
+   "D03",
+   "D04",
+   "D05",
+   "D06",
+   "D07",
+   "D08",
+   "D09",
+   "D10",
+   "D11",
+   "D12",
+   "D13",
+   "D14",
+   "D15",
+   "D16",
+   "D17",
+   "D18",
+   "G01",
+   "G02",
+   "G03",
+   "G04",
+   "G05",
+   "G06",
+   "G07",
+   "G08",
+   "G09",
+   "G10",
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "S01",
+   "S02",
+   "S03",
+   "S04",
+   "S05",
+   "S06",
+   "S07",
+   "S08",
+   "S09",
+   "S10",
+   "S11",
+   "S12",
+   "S13",
+   "S14",
+   "S15",
+   "S16",
+   "S17",
+   "S18",
+   "S19",
+   "S20",
+   "S21",
+   "W01",
+   "W02",
+   "W03",
+   "W04",
+   "W05",
+   "W06",
+   "W07",
+   "W08",
+   "W09",
+   "W10",
+   "W11",
+   "W12",
+   "W13",
+   "W14",
+   "W15",
+   "W16",
+   "W17",
+   "W18",
+   "W20",
+   "W21",
+   "W22",
+   "W23",
+   "W24",
+   "W25",
+   "W26"
+  ]
+ },
+ "truth": {
+  "corridor_width:0$DF$J5lH9UR7eo1ksg4GC": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "corridor_width",
+   "subject": "0$DF$J5lH9UR7eo1ksg4GC",
+   "subject_name": "Corridor-2",
+   "value_before": 1.3179,
+   "value_after": 1.3179,
+   "threshold": 1.12,
+   "criteria_raw_before": {
+    "corridor_width": {
+     "value": 1.317894343999999,
+     "threshold": 1.12,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "corridor_width": {
+     "value": 1.317894343999999,
+     "threshold": 1.12,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Corridor-2",
+    "corridor_width:0$DF$J5lH9UR7eo1ksg4GC"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-2",
+    "corridor_width:0$DF$J5lH9UR7eo1ksg4GC"
+   ]
+  },
+  "corridor_width:0W78UVIQrBf8$SiRWK16x5": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "corridor_width",
+   "subject": "0W78UVIQrBf8$SiRWK16x5",
+   "subject_name": "Corridor-3",
+   "value_before": 1.3733,
+   "value_after": 1.3733,
+   "threshold": 1.12,
+   "criteria_raw_before": {
+    "corridor_width": {
+     "value": 1.3733479039999992,
+     "threshold": 1.12,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "corridor_width": {
+     "value": 1.3733479039999992,
+     "threshold": 1.12,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Corridor-3",
+    "corridor_width:0W78UVIQrBf8$SiRWK16x5"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-3",
+    "corridor_width:0W78UVIQrBf8$SiRWK16x5"
+   ]
+  },
+  "corridor_width:0i1rTvyRn3Vh8aqrd1E_YW": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "corridor_width",
+   "subject": "0i1rTvyRn3Vh8aqrd1E_YW",
+   "subject_name": "Corridor-1",
+   "value_before": 1.4363,
+   "value_after": 1.4363,
+   "threshold": 1.12,
+   "criteria_raw_before": {
+    "corridor_width": {
+     "value": 1.436295597,
+     "threshold": 1.12,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "corridor_width": {
+     "value": 1.436295597,
+     "threshold": 1.12,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "corridor_width:0i1rTvyRn3Vh8aqrd1E_YW"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "corridor_width:0i1rTvyRn3Vh8aqrd1E_YW"
+   ]
+  },
+  "door_width:0NG3By7O13s8YlpVrUOxH2": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "0NG3By7O13s8YlpVrUOxH2",
+   "subject_name": "Door-Room-11",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 1.0,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 1.0,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H6",
+    "Door-Room-11",
+    "door_width:0NG3By7O13s8YlpVrUOxH2"
+   ]
+  },
+  "door_width:0PXt_bytL8fuR9iKpZH7nO": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "0PXt_bytL8fuR9iKpZH7nO",
+   "subject_name": "Door-Room-9",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H5",
+    "Door-Room-9",
+    "door_width:0PXt_bytL8fuR9iKpZH7nO"
+   ]
+  },
+  "door_width:0oN_Y8HbL4KArAACmOEXc9": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "0oN_Y8HbL4KArAACmOEXc9",
+   "subject_name": "Door-Room-17",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H10",
+    "Door-Room-17",
+    "door_width:0oN_Y8HbL4KArAACmOEXc9"
+   ]
+  },
+  "door_width:1Cswfi4lr7xhn6SxL0gi5w": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "1Cswfi4lr7xhn6SxL0gi5w",
+   "subject_name": "Door-Room-18",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H10",
+    "Door-Room-18",
+    "door_width:1Cswfi4lr7xhn6SxL0gi5w"
+   ]
+  },
+  "door_width:1JqXAaeEL9_Atepc3BiC2J": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "1JqXAaeEL9_Atepc3BiC2J",
+   "subject_name": "Door-Room-3",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H1",
+    "Door-Room-3",
+    "door_width:1JqXAaeEL9_Atepc3BiC2J"
+   ]
+  },
+  "door_width:1RNiHvC$jCuPj2FeLqzT3f": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "1RNiHvC$jCuPj2FeLqzT3f",
+   "subject_name": "Door-Room-10",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 1.0,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 1.0,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H6",
+    "Door-Room-10",
+    "door_width:1RNiHvC$jCuPj2FeLqzT3f"
+   ]
+  },
+  "door_width:1X_2U6U717l9VKMYjU6WTK": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "1X_2U6U717l9VKMYjU6WTK",
+   "subject_name": "Door-Room-12",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H6",
+    "Door-Room-12",
+    "door_width:1X_2U6U717l9VKMYjU6WTK"
+   ]
+  },
+  "door_width:1c6h2IK5bEnO13OnBua8ba": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "1c6h2IK5bEnO13OnBua8ba",
+   "subject_name": "Door-Room-7",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H5",
+    "Door-Room-7",
+    "door_width:1c6h2IK5bEnO13OnBua8ba"
+   ]
+  },
+  "door_width:1gVIENtlf7kRzhSxrn$1aw": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "1gVIENtlf7kRzhSxrn$1aw",
+   "subject_name": "Door-Room-1",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H1",
+    "Door-Room-1",
+    "door_width:1gVIENtlf7kRzhSxrn$1aw"
+   ]
+  },
+  "door_width:1s2uWnB4LAFRBqVVdzVeoN": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "1s2uWnB4LAFRBqVVdzVeoN",
+   "subject_name": "Door-Room-15",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 1.0,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 1.0,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H9",
+    "Door-Room-15",
+    "door_width:1s2uWnB4LAFRBqVVdzVeoN"
+   ]
+  },
+  "door_width:20cZgrI8v6SA7x4H45XEhq": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "20cZgrI8v6SA7x4H45XEhq",
+   "subject_name": "Door-Room-8",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H5",
+    "Door-Room-8",
+    "door_width:20cZgrI8v6SA7x4H45XEhq"
+   ]
+  },
+  "door_width:22dYiv7OD6KhhPeb$9L7J7": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "22dYiv7OD6KhhPeb$9L7J7",
+   "subject_name": "Door-Room-13",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 1.0,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 1.0,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H9",
+    "Door-Room-13",
+    "door_width:22dYiv7OD6KhhPeb$9L7J7"
+   ]
+  },
+  "door_width:2OKaXU4xjEth5QsSwxY1r1": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "2OKaXU4xjEth5QsSwxY1r1",
+   "subject_name": "Door-Room-2",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H1",
+    "Door-Room-2",
+    "door_width:2OKaXU4xjEth5QsSwxY1r1"
+   ]
+  },
+  "door_width:39qeW8kqn1Rfu$I_XN8NUu": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "39qeW8kqn1Rfu$I_XN8NUu",
+   "subject_name": "Door-Room-14",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 1.0,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 1.0,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H9",
+    "Door-Room-14",
+    "door_width:39qeW8kqn1Rfu$I_XN8NUu"
+   ]
+  },
+  "door_width:3KIGwky4D9gfwF5HG_gf0D": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "3KIGwky4D9gfwF5HG_gf0D",
+   "subject_name": "Door-Room-4",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H2",
+    "Door-Room-4",
+    "door_width:3KIGwky4D9gfwF5HG_gf0D"
+   ]
+  },
+  "door_width:3LN22yL21F3g7fm6q0S2NF": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "3LN22yL21F3g7fm6q0S2NF",
+   "subject_name": "Door-Room-6",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H2",
+    "Door-Room-6",
+    "door_width:3LN22yL21F3g7fm6q0S2NF"
+   ]
+  },
+  "door_width:3Xo7AGZifFK8SY9lAEsV_B": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "3Xo7AGZifFK8SY9lAEsV_B",
+   "subject_name": "Door-Room-5",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H2",
+    "Door-Room-5",
+    "door_width:3Xo7AGZifFK8SY9lAEsV_B"
+   ]
+  },
+  "door_width:3cpz$LmzL5Hvkb66uZ4CaJ": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "door_width",
+   "subject": "3cpz$LmzL5Hvkb66uZ4CaJ",
+   "subject_name": "Door-Room-16",
+   "value_before": 0.9,
+   "value_after": 0.9,
+   "threshold": 0.85,
+   "criteria_raw_before": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "door_width": {
+     "value": 0.9,
+     "threshold": 0.85,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H10",
+    "Door-Room-16",
+    "door_width:3cpz$LmzL5Hvkb66uZ4CaJ"
+   ]
+  },
+  "egress:063P$ex_55dgUGCq4E8C3n": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "063P$ex_55dgUGCq4E8C3n",
+   "subject_name": "Room-8",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.9087386972471214,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.9087386972471214,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-2",
+    "egress:063P$ex_55dgUGCq4E8C3n"
+   ]
+  },
+  "egress:0A4y2eGWv3KQ75sBxadEjf": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "0A4y2eGWv3KQ75sBxadEjf",
+   "subject_name": "Room-10",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.9593603133560338,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.9593603133560338,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "egress:0A4y2eGWv3KQ75sBxadEjf"
+   ]
+  },
+  "egress:0CpSu_smz5VhJYXjAj8FqO": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "0CpSu_smz5VhJYXjAj8FqO",
+   "subject_name": "Room-15",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.321909514820229,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.485458771179771,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-15",
+    "egress:0CpSu_smz5VhJYXjAj8FqO"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "egress:0CpSu_smz5VhJYXjAj8FqO"
+   ]
+  },
+  "egress:0_kwWUNwjBRetUgqoQCy6q": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "0_kwWUNwjBRetUgqoQCy6q",
+   "subject_name": "Room-16",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.3498230327161531,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.3498230327161531,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "egress:0_kwWUNwjBRetUgqoQCy6q"
+   ]
+  },
+  "egress:0c9bdZFMP3XfpNz2henxFC": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "0c9bdZFMP3XfpNz2henxFC",
+   "subject_name": "Room-14",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.1195515755672947,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.1195515755672947,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-3",
+    "egress:0c9bdZFMP3XfpNz2henxFC"
+   ]
+  },
+  "egress:0v$GFP_aXDIh4M_mo2rca3": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "0v$GFP_aXDIh4M_mo2rca3",
+   "subject_name": "Room-2",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.9391074234724903,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.9391074234724903,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "egress:0v$GFP_aXDIh4M_mo2rca3"
+   ]
+  },
+  "egress:2$ncPJMlj4wQtCO2He46H2": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "2$ncPJMlj4wQtCO2He46H2",
+   "subject_name": "Room-9",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.283103875367713,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.283103875367713,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-9",
+    "egress:2$ncPJMlj4wQtCO2He46H2"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "egress:2$ncPJMlj4wQtCO2He46H2"
+   ]
+  },
+  "egress:2QrroVGo99xBflsLio0Ks1": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "2QrroVGo99xBflsLio0Ks1",
+   "subject_name": "Room-18",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.0905206419060844,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.0905206419060844,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-18",
+    "egress:2QrroVGo99xBflsLio0Ks1"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "egress:2QrroVGo99xBflsLio0Ks1"
+   ]
+  },
+  "egress:2TZ9NDjLfFeP6w5B5IG3HY": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "2TZ9NDjLfFeP6w5B5IG3HY",
+   "subject_name": "Room-17",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.2105206419060845,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.2105206419060845,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-3",
+    "egress:2TZ9NDjLfFeP6w5B5IG3HY"
+   ]
+  },
+  "egress:2XwpuhLkj9KQTHYfUkXd32": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "2XwpuhLkj9KQTHYfUkXd32",
+   "subject_name": "Room-11",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.8393603133560337,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.8393603133560337,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-2",
+    "egress:2XwpuhLkj9KQTHYfUkXd32"
+   ]
+  },
+  "egress:2arq5oj1r3cABQEx$2FO01": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "2arq5oj1r3cABQEx$2FO01",
+   "subject_name": "Room-3",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.2104187387226837,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.348554932095154,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-3",
+    "egress:2arq5oj1r3cABQEx$2FO01"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "egress:2arq5oj1r3cABQEx$2FO01"
+   ]
+  },
+  "egress:2iNMYeZZX8S8Jxz16mCC9T": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "2iNMYeZZX8S8Jxz16mCC9T",
+   "subject_name": "Room-13",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.9995515755672946,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.9995515755672946,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "egress:2iNMYeZZX8S8Jxz16mCC9T"
+   ]
+  },
+  "egress:2lsl6grgfA0uLdR1jkhOwU": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "2lsl6grgfA0uLdR1jkhOwU",
+   "subject_name": "Room-4",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.9357216014685377,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.9357216014685377,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "egress:2lsl6grgfA0uLdR1jkhOwU"
+   ]
+  },
+  "egress:2yBHZTR9T7_PGIQLl29ral": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "2yBHZTR9T7_PGIQLl29ral",
+   "subject_name": "Room-7",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.7887386972471213,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.7887386972471213,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "egress:2yBHZTR9T7_PGIQLl29ral"
+   ]
+  },
+  "egress:3JAmn_O9vBv8yDM_Mqljzk": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "3JAmn_O9vBv8yDM_Mqljzk",
+   "subject_name": "Room-12",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.2516302856439667,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.2516302856439667,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-12",
+    "egress:3JAmn_O9vBv8yDM_Mqljzk"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "egress:3JAmn_O9vBv8yDM_Mqljzk"
+   ]
+  },
+  "egress:3OGGsxmDf6KQctC09hGlDM": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "3OGGsxmDf6KQctC09hGlDM",
+   "subject_name": "Room-6",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.8013244253363947,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.0013244253363958,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-6",
+    "egress:3OGGsxmDf6KQctC09hGlDM"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "egress:3OGGsxmDf6KQctC09hGlDM"
+   ]
+  },
+  "egress:3V9I$CJ1z8luRnU934MSad": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "3V9I$CJ1z8luRnU934MSad",
+   "subject_name": "Room-1",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.8191074234724902,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 0.8191074234724902,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "egress:3V9I$CJ1z8luRnU934MSad"
+   ]
+  },
+  "egress:3ss$GN4wf5mRrwY5rOsMtR": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "egress",
+   "subject": "3ss$GN4wf5mRrwY5rOsMtR",
+   "subject_name": "Room-5",
+   "value_before": 1.0,
+   "value_after": 1.0,
+   "threshold": 1,
+   "criteria_raw_before": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.0557216014685373,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "egress": {
+     "value": 1.0,
+     "threshold": 1,
+     "sense": ">=",
+     "unit": "count",
+     "deciding": true
+    },
+    "door_inclusion_clearance": {
+     "value": 1.0557216014685373,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "egress:3ss$GN4wf5mRrwY5rOsMtR"
+   ]
+  },
+  "opening_fit:0Im2NuzZr5FQQYq7Fu7mJv": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "0Im2NuzZr5FQQYq7Fu7mJv",
+   "subject_name": "Window-Room-15",
+   "value_before": 0.3615,
+   "value_after": 0.5615,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.36153136566163013,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.5615313656616294,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H8",
+    "opening_fit:0Im2NuzZr5FQQYq7Fu7mJv"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:0Im2NuzZr5FQQYq7Fu7mJv"
+   ]
+  },
+  "opening_fit:0KrvA8rxX67fX6yrzBkhdh": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "0KrvA8rxX67fX6yrzBkhdh",
+   "subject_name": "Window-Room-17",
+   "value_before": 0.716,
+   "value_after": 0.716,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.7160217491830703,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.7160217491830703,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Ext-N",
+    "opening_fit:0KrvA8rxX67fX6yrzBkhdh"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:0KrvA8rxX67fX6yrzBkhdh"
+   ]
+  },
+  "opening_fit:0NG3By7O13s8YlpVrUOxH2": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "0NG3By7O13s8YlpVrUOxH2",
+   "subject_name": "Door-Room-11",
+   "value_before": 0.3394,
+   "value_after": 0.3394,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.3393603137285677,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.3393603137285677,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H6",
+    "opening_fit:0NG3By7O13s8YlpVrUOxH2"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:0NG3By7O13s8YlpVrUOxH2"
+   ]
+  },
+  "opening_fit:0NtAZ9OSr7CvgctqYwXxY9": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "0NtAZ9OSr7CvgctqYwXxY9",
+   "subject_name": "Window-Room-18",
+   "value_before": 0.3659,
+   "value_after": 0.3659,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.3659195518288252,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.3659195518288252,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Ext-N",
+    "opening_fit:0NtAZ9OSr7CvgctqYwXxY9"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:0NtAZ9OSr7CvgctqYwXxY9"
+   ]
+  },
+  "opening_fit:0PXt_bytL8fuR9iKpZH7nO": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "0PXt_bytL8fuR9iKpZH7nO",
+   "subject_name": "Door-Room-9",
+   "value_before": 0.8331,
+   "value_after": 0.8331,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.8331038748716564,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.8331038748716564,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H5",
+    "opening_fit:0PXt_bytL8fuR9iKpZH7nO"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:0PXt_bytL8fuR9iKpZH7nO"
+   ]
+  },
+  "opening_fit:0YHr0eBQz8vfW9f3zWiOK7": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "0YHr0eBQz8vfW9f3zWiOK7",
+   "subject_name": "Window-Room-5",
+   "value_before": 0.308,
+   "value_after": 0.308,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.3079623223852037,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.3079623223852037,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H3",
+    "opening_fit:0YHr0eBQz8vfW9f3zWiOK7"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:0YHr0eBQz8vfW9f3zWiOK7"
+   ]
+  },
+  "opening_fit:0nkUZ0PnL0$eBU82gnSt6v": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "0nkUZ0PnL0$eBU82gnSt6v",
+   "subject_name": "Window-Room-11",
+   "value_before": 0.5758,
+   "value_after": 0.5758,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.5758062373490569,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.2999999999999998,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.5758062373490569,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.2999999999999998,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H7",
+    "opening_fit:0nkUZ0PnL0$eBU82gnSt6v"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:0nkUZ0PnL0$eBU82gnSt6v"
+   ]
+  },
+  "opening_fit:0oN_Y8HbL4KArAACmOEXc9": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "0oN_Y8HbL4KArAACmOEXc9",
+   "subject_name": "Door-Room-17",
+   "value_before": 0.9512,
+   "value_after": 0.9512,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.9512444706593994,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.9512444706593994,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H10",
+    "opening_fit:0oN_Y8HbL4KArAACmOEXc9"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:0oN_Y8HbL4KArAACmOEXc9"
+   ]
+  },
+  "opening_fit:0uGRGpFiP8guKW0na3ekNO": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "0uGRGpFiP8guKW0na3ekNO",
+   "subject_name": "Window-Room-8",
+   "value_before": 0.4802,
+   "value_after": 0.4802,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.4801771621347717,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.4801771621347717,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H4",
+    "opening_fit:0uGRGpFiP8guKW0na3ekNO"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:0uGRGpFiP8guKW0na3ekNO"
+   ]
+  },
+  "opening_fit:1Cswfi4lr7xhn6SxL0gi5w": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "1Cswfi4lr7xhn6SxL0gi5w",
+   "subject_name": "Door-Room-18",
+   "value_before": 0.6405,
+   "value_after": 0.6405,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.6405206418779361,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.6405206418779361,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H10",
+    "opening_fit:1Cswfi4lr7xhn6SxL0gi5w"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:1Cswfi4lr7xhn6SxL0gi5w"
+   ]
+  },
+  "opening_fit:1JqXAaeEL9_Atepc3BiC2J": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "1JqXAaeEL9_Atepc3BiC2J",
+   "subject_name": "Door-Room-3",
+   "value_before": 0.7604,
+   "value_after": 0.9604,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.7604187383563499,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.9604187383563492,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H1",
+    "opening_fit:1JqXAaeEL9_Atepc3BiC2J"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:1JqXAaeEL9_Atepc3BiC2J"
+   ]
+  },
+  "opening_fit:1Par3BRDj7C9_dZxijKZLl": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "1Par3BRDj7C9_dZxijKZLl",
+   "subject_name": "Window-Room-12",
+   "value_before": 1.296,
+   "value_after": 1.296,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 1.2960004095626827,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.2999999999999998,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 1.2960004095626827,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.2999999999999998,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H7",
+    "opening_fit:1Par3BRDj7C9_dZxijKZLl"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:1Par3BRDj7C9_dZxijKZLl"
+   ]
+  },
+  "opening_fit:1RNiHvC$jCuPj2FeLqzT3f": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "1RNiHvC$jCuPj2FeLqzT3f",
+   "subject_name": "Door-Room-10",
+   "value_before": 0.6336,
+   "value_after": 0.6336,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.6335638691553087,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.6335638691553087,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H6",
+    "opening_fit:1RNiHvC$jCuPj2FeLqzT3f"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:1RNiHvC$jCuPj2FeLqzT3f"
+   ]
+  },
+  "opening_fit:1X_2U6U717l9VKMYjU6WTK": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "1X_2U6U717l9VKMYjU6WTK",
+   "subject_name": "Door-Room-12",
+   "value_before": 1.3855,
+   "value_after": 1.5824,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 1.3854705715424966,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 1.5823535528691206,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H6",
+    "opening_fit:1X_2U6U717l9VKMYjU6WTK"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:1X_2U6U717l9VKMYjU6WTK"
+   ]
+  },
+  "opening_fit:1auTF2hWnBChr0mebiLECH": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "1auTF2hWnBChr0mebiLECH",
+   "subject_name": "Window-Room-9",
+   "value_before": 0.9514,
+   "value_after": 1.1514,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.9514458865554989,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 1.1514458865554982,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H4",
+    "opening_fit:1auTF2hWnBChr0mebiLECH"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:1auTF2hWnBChr0mebiLECH"
+   ]
+  },
+  "opening_fit:1c0mJWsqf4MhQgpON2J8t$": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "1c0mJWsqf4MhQgpON2J8t$",
+   "subject_name": "Window-Room-16",
+   "value_before": 0.1686,
+   "value_after": 0.1686,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.16860948298048095,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.16860948298048095,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Ext-N",
+    "opening_fit:1c0mJWsqf4MhQgpON2J8t$"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:1c0mJWsqf4MhQgpON2J8t$"
+   ]
+  },
+  "opening_fit:1c6h2IK5bEnO13OnBua8ba": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "1c6h2IK5bEnO13OnBua8ba",
+   "subject_name": "Door-Room-7",
+   "value_before": 0.3387,
+   "value_after": 0.3387,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.3387386968134005,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.3387386968134005,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H5",
+    "opening_fit:1c6h2IK5bEnO13OnBua8ba"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:1c6h2IK5bEnO13OnBua8ba"
+   ]
+  },
+  "opening_fit:1gVIENtlf7kRzhSxrn$1aw": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "1gVIENtlf7kRzhSxrn$1aw",
+   "subject_name": "Door-Room-1",
+   "value_before": 0.3691,
+   "value_after": 0.3691,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.36910742341618574,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.36910742341618574,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H1",
+    "opening_fit:1gVIENtlf7kRzhSxrn$1aw"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:1gVIENtlf7kRzhSxrn$1aw"
+   ]
+  },
+  "opening_fit:1s2uWnB4LAFRBqVVdzVeoN": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "1s2uWnB4LAFRBqVVdzVeoN",
+   "subject_name": "Door-Room-15",
+   "value_before": 0.8219,
+   "value_after": 0.9855,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.8219095144538962,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.9854587708842244,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H9",
+    "opening_fit:1s2uWnB4LAFRBqVVdzVeoN"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:1s2uWnB4LAFRBqVVdzVeoN"
+   ]
+  },
+  "opening_fit:20cZgrI8v6SA7x4H45XEhq": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "20cZgrI8v6SA7x4H45XEhq",
+   "subject_name": "Door-Room-8",
+   "value_before": 0.6079,
+   "value_after": 0.6079,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.6078759728845413,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.6078759728845413,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H5",
+    "opening_fit:20cZgrI8v6SA7x4H45XEhq"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:20cZgrI8v6SA7x4H45XEhq"
+   ]
+  },
+  "opening_fit:22dYiv7OD6KhhPeb$9L7J7": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "22dYiv7OD6KhhPeb$9L7J7",
+   "subject_name": "Door-Room-13",
+   "value_before": 0.4996,
+   "value_after": 0.4996,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.4995515757269873,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.4995515757269873,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H9",
+    "opening_fit:22dYiv7OD6KhhPeb$9L7J7"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:22dYiv7OD6KhhPeb$9L7J7"
+   ]
+  },
+  "opening_fit:23nQaSPUb4lxet_t5COfn4": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "23nQaSPUb4lxet_t5COfn4",
+   "subject_name": "Window-Room-2",
+   "value_before": 0.554,
+   "value_after": 0.554,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.554047310106121,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.2999999999999998,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.554047310106121,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.2999999999999998,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Ext-S",
+    "opening_fit:23nQaSPUb4lxet_t5COfn4"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:23nQaSPUb4lxet_t5COfn4"
+   ]
+  },
+  "opening_fit:27H5HK$Bj7V9_utCgxbk$_": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "27H5HK$Bj7V9_utCgxbk$_",
+   "subject_name": "Window-Room-1",
+   "value_before": 0.8499,
+   "value_after": 0.8499,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.8499104386443599,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.8499104386443599,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Ext-S",
+    "opening_fit:27H5HK$Bj7V9_utCgxbk$_"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:27H5HK$Bj7V9_utCgxbk$_"
+   ]
+  },
+  "opening_fit:2FrFxdcybDvu3T5_kToJyT": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "2FrFxdcybDvu3T5_kToJyT",
+   "subject_name": "Window-Room-3",
+   "value_before": 0.4822,
+   "value_after": 0.6822,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.48215733470404487,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.2999999999999998,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.6821573347040442,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.2999999999999998,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Ext-S",
+    "opening_fit:2FrFxdcybDvu3T5_kToJyT"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:2FrFxdcybDvu3T5_kToJyT"
+   ]
+  },
+  "opening_fit:2H47SFqdfFzwYGgumo7Q_B": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "2H47SFqdfFzwYGgumo7Q_B",
+   "subject_name": "Window-Room-14",
+   "value_before": 0.4899,
+   "value_after": 0.4899,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.4899417399647872,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.4899417399647872,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H8",
+    "opening_fit:2H47SFqdfFzwYGgumo7Q_B"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:2H47SFqdfFzwYGgumo7Q_B"
+   ]
+  },
+  "opening_fit:2LkZFI6nr94hvuN6BsUFwv": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "2LkZFI6nr94hvuN6BsUFwv",
+   "subject_name": "Window-Room-4",
+   "value_before": 0.7447,
+   "value_after": 0.7447,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.7446649663857605,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.7446649663857605,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H3",
+    "opening_fit:2LkZFI6nr94hvuN6BsUFwv"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:2LkZFI6nr94hvuN6BsUFwv"
+   ]
+  },
+  "opening_fit:2OKaXU4xjEth5QsSwxY1r1": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "2OKaXU4xjEth5QsSwxY1r1",
+   "subject_name": "Door-Room-2",
+   "value_before": 0.7786,
+   "value_after": 0.7786,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.7785549318214464,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.7785549318214464,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H1",
+    "opening_fit:2OKaXU4xjEth5QsSwxY1r1"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:2OKaXU4xjEth5QsSwxY1r1"
+   ]
+  },
+  "opening_fit:2c6GTmEUj9DPZf_cNyEml7": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "2c6GTmEUj9DPZf_cNyEml7",
+   "subject_name": "Window-Room-10",
+   "value_before": 0.9928,
+   "value_after": 0.9928,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.9928179599533914,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.9928179599533914,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H7",
+    "opening_fit:2c6GTmEUj9DPZf_cNyEml7"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:2c6GTmEUj9DPZf_cNyEml7"
+   ]
+  },
+  "opening_fit:2oVig6gKH3afdSOF4VyASe": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "2oVig6gKH3afdSOF4VyASe",
+   "subject_name": "Window-Room-13",
+   "value_before": 0.7411,
+   "value_after": 0.7411,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.7411111103089771,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.7411111103089771,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H8",
+    "opening_fit:2oVig6gKH3afdSOF4VyASe"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:2oVig6gKH3afdSOF4VyASe"
+   ]
+  },
+  "opening_fit:39qeW8kqn1Rfu$I_XN8NUu": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "39qeW8kqn1Rfu$I_XN8NUu",
+   "subject_name": "Door-Room-14",
+   "value_before": 0.8686,
+   "value_after": 0.8686,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.8685803031625534,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.8685803031625534,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H9",
+    "opening_fit:39qeW8kqn1Rfu$I_XN8NUu"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:39qeW8kqn1Rfu$I_XN8NUu"
+   ]
+  },
+  "opening_fit:3KIGwky4D9gfwF5HG_gf0D": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "3KIGwky4D9gfwF5HG_gf0D",
+   "subject_name": "Door-Room-4",
+   "value_before": 0.4857,
+   "value_after": 0.4857,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.48572160188353264,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.48572160188353264,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H2",
+    "opening_fit:3KIGwky4D9gfwF5HG_gf0D"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:3KIGwky4D9gfwF5HG_gf0D"
+   ]
+  },
+  "opening_fit:3LN22yL21F3g7fm6q0S2NF": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "3LN22yL21F3g7fm6q0S2NF",
+   "subject_name": "Door-Room-6",
+   "value_before": 0.3513,
+   "value_after": 0.5513,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.35132442497006267,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.551324424970062,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H2",
+    "opening_fit:3LN22yL21F3g7fm6q0S2NF"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:3LN22yL21F3g7fm6q0S2NF"
+   ]
+  },
+  "opening_fit:3U1fV2GGvErh823RxELQie": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "3U1fV2GGvErh823RxELQie",
+   "subject_name": "Window-Room-6",
+   "value_before": 0.4117,
+   "value_after": 0.6117,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.41166430878845794,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.6116643087884572,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H3",
+    "opening_fit:3U1fV2GGvErh823RxELQie"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:3U1fV2GGvErh823RxELQie"
+   ]
+  },
+  "opening_fit:3Xo7AGZifFK8SY9lAEsV_B": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "3Xo7AGZifFK8SY9lAEsV_B",
+   "subject_name": "Door-Room-5",
+   "value_before": 0.9775,
+   "value_after": 0.9775,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.9775103542281718,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.9775103542281718,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H2",
+    "opening_fit:3Xo7AGZifFK8SY9lAEsV_B"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:3Xo7AGZifFK8SY9lAEsV_B"
+   ]
+  },
+  "opening_fit:3cpz$LmzL5Hvkb66uZ4CaJ": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "3cpz$LmzL5Hvkb66uZ4CaJ",
+   "subject_name": "Door-Room-16",
+   "value_before": 0.8998,
+   "value_after": 0.8998,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 0.8998230329790542,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 0.8998230329790542,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.49999999999999956,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Int-H10",
+    "opening_fit:3cpz$LmzL5Hvkb66uZ4CaJ"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:3cpz$LmzL5Hvkb66uZ4CaJ"
+   ]
+  },
+  "opening_fit:3h6NwsO7L8HfhC26rzPprn": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "opening_fit",
+   "subject": "3h6NwsO7L8HfhC26rzPprn",
+   "subject_name": "Window-Room-7",
+   "value_before": 1.0417,
+   "value_after": 1.0417,
+   "threshold": 0.1,
+   "criteria_raw_before": {
+    "edge_clear": {
+     "value": 1.0416639451106242,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "edge_clear": {
+     "value": 1.0416639451106242,
+     "threshold": 0.1,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    },
+    "lintel_headroom": {
+     "value": 0.19999999999999973,
+     "threshold": 0.0,
+     "sense": ">=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "JOIN",
+   "label_sub": "JOIN-Trim",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Wall-Court-H4",
+    "opening_fit:3h6NwsO7L8HfhC26rzPprn"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "opening_fit:3h6NwsO7L8HfhC26rzPprn"
+   ]
+  },
+  "room_area:063P$ex_55dgUGCq4E8C3n": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "063P$ex_55dgUGCq4E8C3n",
+   "subject_name": "Room-8",
+   "value_before": 7.9595,
+   "value_after": 7.9595,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 7.959452792996654,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 7.959452792996654,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Court-H4",
+    "Room-8",
+    "room_area:063P$ex_55dgUGCq4E8C3n"
+   ]
+  },
+  "room_area:0A4y2eGWv3KQ75sBxadEjf": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "0A4y2eGWv3KQ75sBxadEjf",
+   "subject_name": "Room-10",
+   "value_before": 10.3195,
+   "value_after": 10.3195,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 10.319474582539769,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 10.319474582539769,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H6",
+    "Room-10",
+    "room_area:0A4y2eGWv3KQ75sBxadEjf"
+   ]
+  },
+  "room_area:0CpSu_smz5VhJYXjAj8FqO": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "0CpSu_smz5VhJYXjAj8FqO",
+   "subject_name": "Room-15",
+   "value_before": 9.1277,
+   "value_after": 9.778,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 9.127748012687995,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 9.77801880618231,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-15",
+    "room_area:0CpSu_smz5VhJYXjAj8FqO"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Room-15",
+    "room_area:0CpSu_smz5VhJYXjAj8FqO"
+   ]
+  },
+  "room_area:0_kwWUNwjBRetUgqoQCy6q": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "0_kwWUNwjBRetUgqoQCy6q",
+   "subject_name": "Room-16",
+   "value_before": 11.8883,
+   "value_after": 11.8883,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 11.888332121014058,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 11.888332121014058,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H10",
+    "Room-16",
+    "room_area:0_kwWUNwjBRetUgqoQCy6q"
+   ]
+  },
+  "room_area:0c9bdZFMP3XfpNz2henxFC": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "0c9bdZFMP3XfpNz2henxFC",
+   "subject_name": "Room-14",
+   "value_before": 10.1452,
+   "value_after": 10.1452,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 10.145204964550164,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 10.145204964550164,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Court-H8",
+    "Room-14",
+    "room_area:0c9bdZFMP3XfpNz2henxFC"
+   ]
+  },
+  "room_area:0v$GFP_aXDIh4M_mo2rca3": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "0v$GFP_aXDIh4M_mo2rca3",
+   "subject_name": "Room-2",
+   "value_before": 9.3059,
+   "value_after": 9.3059,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 9.305899939347684,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 9.305899939347684,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Ext-S",
+    "Room-2",
+    "room_area:0v$GFP_aXDIh4M_mo2rca3"
+   ]
+  },
+  "room_area:2$ncPJMlj4wQtCO2He46H2": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "2$ncPJMlj4wQtCO2He46H2",
+   "subject_name": "Room-9",
+   "value_before": 10.3672,
+   "value_after": 10.9615,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 10.367233674649828,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 10.96149654823949,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-9",
+    "room_area:2$ncPJMlj4wQtCO2He46H2"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Room-9",
+    "room_area:2$ncPJMlj4wQtCO2He46H2"
+   ]
+  },
+  "room_area:2QrroVGo99xBflsLio0Ks1": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "2QrroVGo99xBflsLio0Ks1",
+   "subject_name": "Room-18",
+   "value_before": 9.1142,
+   "value_after": 9.8433,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 9.114169888342664,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 9.843321826446196,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-18",
+    "room_area:2QrroVGo99xBflsLio0Ks1"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Room-18",
+    "room_area:2QrroVGo99xBflsLio0Ks1"
+   ]
+  },
+  "room_area:2TZ9NDjLfFeP6w5B5IG3HY": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "2TZ9NDjLfFeP6w5B5IG3HY",
+   "subject_name": "Room-17",
+   "value_before": 11.2699,
+   "value_after": 11.2699,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 11.269871519135956,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 11.269871519135956,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H10",
+    "Room-17",
+    "room_area:2TZ9NDjLfFeP6w5B5IG3HY"
+   ]
+  },
+  "room_area:2XwpuhLkj9KQTHYfUkXd32": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "2XwpuhLkj9KQTHYfUkXd32",
+   "subject_name": "Room-11",
+   "value_before": 6.7501,
+   "value_after": 6.7501,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 6.750127916093727,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 6.750127916093727,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H6",
+    "Room-11",
+    "room_area:2XwpuhLkj9KQTHYfUkXd32"
+   ]
+  },
+  "room_area:2arq5oj1r3cABQEx$2FO01": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "2arq5oj1r3cABQEx$2FO01",
+   "subject_name": "Room-3",
+   "value_before": 11.2424,
+   "value_after": 11.9168,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 11.242378939301654,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 11.91675454139652,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-3",
+    "room_area:2arq5oj1r3cABQEx$2FO01"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Room-3",
+    "room_area:2arq5oj1r3cABQEx$2FO01"
+   ]
+  },
+  "room_area:2iNMYeZZX8S8Jxz16mCC9T": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "2iNMYeZZX8S8Jxz16mCC9T",
+   "subject_name": "Room-13",
+   "value_before": 9.5081,
+   "value_after": 9.5081,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 9.508129326266719,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 9.508129326266719,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Court-H8",
+    "Room-13",
+    "room_area:2iNMYeZZX8S8Jxz16mCC9T"
+   ]
+  },
+  "room_area:2lsl6grgfA0uLdR1jkhOwU": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "2lsl6grgfA0uLdR1jkhOwU",
+   "subject_name": "Room-4",
+   "value_before": 10.3064,
+   "value_after": 10.3064,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 10.30635284185194,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 10.30635284185194,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H2",
+    "Room-4",
+    "room_area:2lsl6grgfA0uLdR1jkhOwU"
+   ]
+  },
+  "room_area:2yBHZTR9T7_PGIQLl29ral": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "2yBHZTR9T7_PGIQLl29ral",
+   "subject_name": "Room-7",
+   "value_before": 7.9755,
+   "value_after": 7.9755,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 7.975476947679843,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 7.975476947679843,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Court-H4",
+    "Room-7",
+    "room_area:2yBHZTR9T7_PGIQLl29ral"
+   ]
+  },
+  "room_area:3JAmn_O9vBv8yDM_Mqljzk": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "3JAmn_O9vBv8yDM_Mqljzk",
+   "subject_name": "Room-12",
+   "value_before": 13.2463,
+   "value_after": 13.9312,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 13.246287223339312,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 13.931234976766666,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-12",
+    "room_area:3JAmn_O9vBv8yDM_Mqljzk"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Room-12",
+    "room_area:3JAmn_O9vBv8yDM_Mqljzk"
+   ]
+  },
+  "room_area:3OGGsxmDf6KQctC09hGlDM": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "3OGGsxmDf6KQctC09hGlDM",
+   "subject_name": "Room-6",
+   "value_before": 10.6523,
+   "value_after": 11.3689,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 10.652270450560321,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 11.368867759245637,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-6",
+    "room_area:3OGGsxmDf6KQctC09hGlDM"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Room-6",
+    "room_area:3OGGsxmDf6KQctC09hGlDM"
+   ]
+  },
+  "room_area:3V9I$CJ1z8luRnU934MSad": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "3V9I$CJ1z8luRnU934MSad",
+   "subject_name": "Room-1",
+   "value_before": 9.2997,
+   "value_after": 9.2997,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 9.299685848583461,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 9.299685848583461,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Ext-S",
+    "Room-1",
+    "room_area:3V9I$CJ1z8luRnU934MSad"
+   ]
+  },
+  "room_area:3ss$GN4wf5mRrwY5rOsMtR": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "room_area",
+   "subject": "3ss$GN4wf5mRrwY5rOsMtR",
+   "subject_name": "Room-5",
+   "value_before": 10.7581,
+   "value_after": 10.7581,
+   "threshold": 6.5,
+   "criteria_raw_before": {
+    "room_area": {
+     "value": 10.758080465592947,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "room_area": {
+     "value": 10.758080465592947,
+     "threshold": 6.5,
+     "sense": ">=",
+     "unit": "area",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 3,
+   "path_regen_edges": 2,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H2",
+    "Room-5",
+    "room_area:3ss$GN4wf5mRrwY5rOsMtR"
+   ]
+  },
+  "route_distance:063P$ex_55dgUGCq4E8C3n": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "063P$ex_55dgUGCq4E8C3n",
+   "subject_name": "Room-8",
+   "value_before": 5.9489,
+   "value_after": 6.1489,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 5.948943123308006,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 6.148943123308007,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-2",
+    "route_distance:063P$ex_55dgUGCq4E8C3n"
+   ]
+  },
+  "route_distance:0A4y2eGWv3KQ75sBxadEjf": {
+   "before": "pass",
+   "after": "fail",
+   "changed": true,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "0A4y2eGWv3KQ75sBxadEjf",
+   "subject_name": "Room-10",
+   "value_before": 7.9313,
+   "value_after": 8.1313,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 7.931325765063155,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 8.131325765063156,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-2",
+    "route_distance:0A4y2eGWv3KQ75sBxadEjf"
+   ]
+  },
+  "route_distance:0CpSu_smz5VhJYXjAj8FqO": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "0CpSu_smz5VhJYXjAj8FqO",
+   "subject_name": "Room-15",
+   "value_before": 2.0686,
+   "value_after": 2.2686,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 2.0685834671200016,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 2.2685834671200027,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-15",
+    "route_distance:0CpSu_smz5VhJYXjAj8FqO"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Room-15",
+    "route_distance:0CpSu_smz5VhJYXjAj8FqO"
+   ]
+  },
+  "route_distance:0_kwWUNwjBRetUgqoQCy6q": {
+   "before": "pass",
+   "after": "fail",
+   "changed": true,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "0_kwWUNwjBRetUgqoQCy6q",
+   "subject_name": "Room-16",
+   "value_before": 7.9277,
+   "value_after": 8.1277,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 7.927661279714293,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 8.127661279714294,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-3",
+    "route_distance:0_kwWUNwjBRetUgqoQCy6q"
+   ]
+  },
+  "route_distance:0c9bdZFMP3XfpNz2henxFC": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "0c9bdZFMP3XfpNz2henxFC",
+   "subject_name": "Room-14",
+   "value_before": 5.0426,
+   "value_after": 5.2426,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 5.042622541166779,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 5.24262254116678,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-3",
+    "route_distance:0c9bdZFMP3XfpNz2henxFC"
+   ]
+  },
+  "route_distance:0v$GFP_aXDIh4M_mo2rca3": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "0v$GFP_aXDIh4M_mo2rca3",
+   "subject_name": "Room-2",
+   "value_before": 5.4609,
+   "value_after": 5.6609,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 5.460862182120814,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 5.660862182120815,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "route_distance:0v$GFP_aXDIh4M_mo2rca3"
+   ]
+  },
+  "route_distance:2$ncPJMlj4wQtCO2He46H2": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "2$ncPJMlj4wQtCO2He46H2",
+   "subject_name": "Room-9",
+   "value_before": 2.925,
+   "value_after": 3.125,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 2.9249502683911146,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 3.1249502683911157,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-9",
+    "route_distance:2$ncPJMlj4wQtCO2He46H2"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Room-9",
+    "route_distance:2$ncPJMlj4wQtCO2He46H2"
+   ]
+  },
+  "route_distance:2QrroVGo99xBflsLio0Ks1": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "2QrroVGo99xBflsLio0Ks1",
+   "subject_name": "Room-18",
+   "value_before": 2.1561,
+   "value_after": 2.3561,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 2.1560904050920557,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 2.356090405092057,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-18",
+    "route_distance:2QrroVGo99xBflsLio0Ks1"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-3",
+    "route_distance:2QrroVGo99xBflsLio0Ks1"
+   ]
+  },
+  "route_distance:2TZ9NDjLfFeP6w5B5IG3HY": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "2TZ9NDjLfFeP6w5B5IG3HY",
+   "subject_name": "Room-17",
+   "value_before": 4.7679,
+   "value_after": 4.9679,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 4.767855517629391,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 4.967855517629392,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-3",
+    "route_distance:2TZ9NDjLfFeP6w5B5IG3HY"
+   ]
+  },
+  "route_distance:2XwpuhLkj9KQTHYfUkXd32": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "2XwpuhLkj9KQTHYfUkXd32",
+   "subject_name": "Room-11",
+   "value_before": 5.8384,
+   "value_after": 6.0384,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 5.838401582179278,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 6.038401582179279,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-2",
+    "route_distance:2XwpuhLkj9KQTHYfUkXd32"
+   ]
+  },
+  "route_distance:2arq5oj1r3cABQEx$2FO01": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "2arq5oj1r3cABQEx$2FO01",
+   "subject_name": "Room-3",
+   "value_before": 1.9886,
+   "value_after": 2.1886,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 1.988566536748344,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 2.188566536748345,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-3",
+    "route_distance:2arq5oj1r3cABQEx$2FO01"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Room-3",
+    "route_distance:2arq5oj1r3cABQEx$2FO01"
+   ]
+  },
+  "route_distance:2iNMYeZZX8S8Jxz16mCC9T": {
+   "before": "pass",
+   "after": "fail",
+   "changed": true,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "2iNMYeZZX8S8Jxz16mCC9T",
+   "subject_name": "Room-13",
+   "value_before": 7.9139,
+   "value_after": 8.1139,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 7.913895406867067,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 8.11389540686707,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-3",
+    "route_distance:2iNMYeZZX8S8Jxz16mCC9T"
+   ]
+  },
+  "route_distance:2lsl6grgfA0uLdR1jkhOwU": {
+   "before": "pass",
+   "after": "fail",
+   "changed": true,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "2lsl6grgfA0uLdR1jkhOwU",
+   "subject_name": "Room-4",
+   "value_before": 7.9294,
+   "value_after": 8.1294,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 7.929429358042798,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 8.129429358042799,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "route_distance:2lsl6grgfA0uLdR1jkhOwU"
+   ]
+  },
+  "route_distance:2yBHZTR9T7_PGIQLl29ral": {
+   "before": "pass",
+   "after": "fail",
+   "changed": true,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "2yBHZTR9T7_PGIQLl29ral",
+   "subject_name": "Room-7",
+   "value_before": 7.9156,
+   "value_after": 8.1156,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 7.915557793005949,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 8.11555779300595,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-2",
+    "route_distance:2yBHZTR9T7_PGIQLl29ral"
+   ]
+  },
+  "route_distance:3JAmn_O9vBv8yDM_Mqljzk": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "3JAmn_O9vBv8yDM_Mqljzk",
+   "subject_name": "Room-12",
+   "value_before": 2.5544,
+   "value_after": 2.7544,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 2.5544177434441417,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 2.754417743444143,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-12",
+    "route_distance:3JAmn_O9vBv8yDM_Mqljzk"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-2",
+    "route_distance:3JAmn_O9vBv8yDM_Mqljzk"
+   ]
+  },
+  "route_distance:3OGGsxmDf6KQctC09hGlDM": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "3OGGsxmDf6KQctC09hGlDM",
+   "subject_name": "Room-6",
+   "value_before": 1.5795,
+   "value_after": 1.7795,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 1.5794722239106553,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 1.7794722239106564,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-6",
+    "route_distance:3OGGsxmDf6KQctC09hGlDM"
+   ],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "route_distance:3OGGsxmDf6KQctC09hGlDM"
+   ]
+  },
+  "route_distance:3V9I$CJ1z8luRnU934MSad": {
+   "before": "pass",
+   "after": "fail",
+   "changed": true,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "3V9I$CJ1z8luRnU934MSad",
+   "subject_name": "Room-1",
+   "value_before": 7.9313,
+   "value_after": 8.1313,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 7.93127132049815,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 8.13127132049815,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "route_distance:3V9I$CJ1z8luRnU934MSad"
+   ]
+  },
+  "route_distance:3ss$GN4wf5mRrwY5rOsMtR": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "subject": "3ss$GN4wf5mRrwY5rOsMtR",
+   "subject_name": "Room-5",
+   "value_before": 5.2987,
+   "value_after": 5.4987,
+   "threshold": 8.0,
+   "criteria_raw_before": {
+    "route_length": {
+     "value": 5.298672514638574,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "criteria_raw_after": {
+    "route_length": {
+     "value": 5.498672514638575,
+     "threshold": 8.0,
+     "sense": "<=",
+     "unit": "length",
+     "deciding": true
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Corridor-1",
+    "route_distance:3ss$GN4wf5mRrwY5rOsMtR"
+   ]
+  },
+  "window_ratio:063P$ex_55dgUGCq4E8C3n": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "063P$ex_55dgUGCq4E8C3n",
+   "subject_name": "Room-8",
+   "value_before": 0.1023,
+   "value_after": 0.1023,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.1022593697915322,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.7514867038044768,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.1022593697915322,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.7514867038044768,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Court-H4",
+    "window_ratio:063P$ex_55dgUGCq4E8C3n"
+   ]
+  },
+  "window_ratio:0A4y2eGWv3KQ75sBxadEjf": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "0A4y2eGWv3KQ75sBxadEjf",
+   "subject_name": "Room-10",
+   "value_before": 0.1047,
+   "value_after": 0.1047,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.10472349313749958,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.2699407774632698,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.10472349313749958,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.2699407774632698,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H6",
+    "window_ratio:0A4y2eGWv3KQ75sBxadEjf"
+   ]
+  },
+  "window_ratio:0CpSu_smz5VhJYXjAj8FqO": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "0CpSu_smz5VhJYXjAj8FqO",
+   "subject_name": "Room-15",
+   "value_before": 0.1087,
+   "value_after": 0.1014,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.10865551933013065,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.7747731162917884,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.10142956567092232,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.9747731162917894,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-15",
+    "window_ratio:0CpSu_smz5VhJYXjAj8FqO"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "window_ratio:0CpSu_smz5VhJYXjAj8FqO"
+   ]
+  },
+  "window_ratio:0_kwWUNwjBRetUgqoQCy6q": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "0_kwWUNwjBRetUgqoQCy6q",
+   "subject_name": "Room-16",
+   "value_before": 0.1274,
+   "value_after": 0.1274,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.12741248324554744,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.6735167884463156,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.12741248324554744,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.6735167884463156,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H10",
+    "window_ratio:0_kwWUNwjBRetUgqoQCy6q"
+   ]
+  },
+  "window_ratio:0c9bdZFMP3XfpNz2henxFC": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "0c9bdZFMP3XfpNz2henxFC",
+   "subject_name": "Room-14",
+   "value_before": 0.1238,
+   "value_after": 0.1238,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.12380815903152098,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.013299718693574,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.12380815903152098,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.013299718693574,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Court-H8",
+    "window_ratio:0c9bdZFMP3XfpNz2henxFC"
+   ]
+  },
+  "window_ratio:0v$GFP_aXDIh4M_mo2rca3": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "0v$GFP_aXDIh4M_mo2rca3",
+   "subject_name": "Room-2",
+   "value_before": 0.1298,
+   "value_after": 0.1298,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.12984129550387735,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.9855794903635271,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.12984129550387735,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.9855794903635271,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Ext-S",
+    "window_ratio:0v$GFP_aXDIh4M_mo2rca3"
+   ]
+  },
+  "window_ratio:2$ncPJMlj4wQtCO2He46H2": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "2$ncPJMlj4wQtCO2He46H2",
+   "subject_name": "Room-9",
+   "value_before": 0.1012,
+   "value_after": 0.0957,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.10123141111140166,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.8714867038044769,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.0957432855621344,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.8714867038044769,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-9",
+    "window_ratio:2$ncPJMlj4wQtCO2He46H2"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "window_ratio:2$ncPJMlj4wQtCO2He46H2"
+   ]
+  },
+  "window_ratio:2QrroVGo99xBflsLio0Ks1": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "2QrroVGo99xBflsLio0Ks1",
+   "subject_name": "Room-18",
+   "value_before": 0.1214,
+   "value_after": 0.1124,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.12136418523312809,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.8268086362632303,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.11237403613109058,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.8268086362632303,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-18",
+    "window_ratio:2QrroVGo99xBflsLio0Ks1"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "window_ratio:2QrroVGo99xBflsLio0Ks1"
+   ]
+  },
+  "window_ratio:2TZ9NDjLfFeP6w5B5IG3HY": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "2TZ9NDjLfFeP6w5B5IG3HY",
+   "subject_name": "Room-17",
+   "value_before": 0.1149,
+   "value_after": 0.1149,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.11485038388573388,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.7935167884463157,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.11485038388573388,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.7935167884463157,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H10",
+    "window_ratio:2TZ9NDjLfFeP6w5B5IG3HY"
+   ]
+  },
+  "window_ratio:2XwpuhLkj9KQTHYfUkXd32": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "2XwpuhLkj9KQTHYfUkXd32",
+   "subject_name": "Room-11",
+   "value_before": 0.1017,
+   "value_after": 0.1017,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.10172874423757682,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.8210498215367306,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.10172874423757682,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.8210498215367306,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H6",
+    "window_ratio:2XwpuhLkj9KQTHYfUkXd32"
+   ]
+  },
+  "window_ratio:2arq5oj1r3cABQEx$2FO01": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "2arq5oj1r3cABQEx$2FO01",
+   "subject_name": "Room-3",
+   "value_before": 0.1102,
+   "value_after": 0.1039,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.1101522746553785,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.9244336253210204,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.10391869769574645,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.1055794903635272,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-3",
+    "window_ratio:2arq5oj1r3cABQEx$2FO01"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "window_ratio:2arq5oj1r3cABQEx$2FO01"
+   ]
+  },
+  "window_ratio:2iNMYeZZX8S8Jxz16mCC9T": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "2iNMYeZZX8S8Jxz16mCC9T",
+   "subject_name": "Room-13",
+   "value_before": 0.1119,
+   "value_after": 0.1119,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.11186032735447357,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.1842704680513119,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.11186032735447357,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.1842704680513119,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Court-H8",
+    "window_ratio:2iNMYeZZX8S8Jxz16mCC9T"
+   ]
+  },
+  "window_ratio:2lsl6grgfA0uLdR1jkhOwU": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "2lsl6grgfA0uLdR1jkhOwU",
+   "subject_name": "Room-4",
+   "value_before": 0.106,
+   "value_after": 0.106,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.10596608702058442,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.1087062600056088,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.10596608702058442,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.1087062600056088,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H2",
+    "window_ratio:2lsl6grgfA0uLdR1jkhOwU"
+   ]
+  },
+  "window_ratio:2yBHZTR9T7_PGIQLl29ral": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "2yBHZTR9T7_PGIQLl29ral",
+   "subject_name": "Room-7",
+   "value_before": 0.1118,
+   "value_after": 0.1118,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.11184843785609076,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.3390121576957086,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.11184843785609076,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.3390121576957086,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Court-H4",
+    "window_ratio:2yBHZTR9T7_PGIQLl29ral"
+   ]
+  },
+  "window_ratio:3JAmn_O9vBv8yDM_Mqljzk": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "3JAmn_O9vBv8yDM_Mqljzk",
+   "subject_name": "Room-12",
+   "value_before": 0.1051,
+   "value_after": 0.0999,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.1050833431328545,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.9410498215367307,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.09991678037502859,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.9410498215367307,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-12",
+    "window_ratio:3JAmn_O9vBv8yDM_Mqljzk"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "window_ratio:3JAmn_O9vBv8yDM_Mqljzk"
+   ]
+  },
+  "window_ratio:3OGGsxmDf6KQctC09hGlDM": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "3OGGsxmDf6KQctC09hGlDM",
+   "subject_name": "Room-6",
+   "value_before": 0.1026,
+   "value_after": 0.0962,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.10263682837415361,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.7832858837430994,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.09616747042730778,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.7832858837430994,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "LOCAL",
+   "label_sub": "c",
+   "chain_names": [
+    "Wall-Ext-E",
+    "Room-6",
+    "window_ratio:3OGGsxmDf6KQctC09hGlDM"
+   ],
+   "chain_verified": true,
+   "path_len": 1,
+   "path_regen_edges": 0,
+   "path": [
+    "Wall-Ext-E",
+    "window_ratio:3OGGsxmDf6KQctC09hGlDM"
+   ]
+  },
+  "window_ratio:3V9I$CJ1z8luRnU934MSad": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "3V9I$CJ1z8luRnU934MSad",
+   "subject_name": "Room-1",
+   "value_before": 0.108,
+   "value_after": 0.108,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.10804656271279396,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.268576726304104,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.10804656271279396,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 1.268576726304104,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Ext-S",
+    "window_ratio:3V9I$CJ1z8luRnU934MSad"
+   ]
+  },
+  "window_ratio:3ss$GN4wf5mRrwY5rOsMtR": {
+   "before": "pass",
+   "after": "pass",
+   "changed": false,
+   "category": "nontarget_existing",
+   "family": "window_ratio",
+   "subject": "3ss$GN4wf5mRrwY5rOsMtR",
+   "subject_name": "Room-5",
+   "value_before": 0.0991,
+   "value_after": 0.0991,
+   "threshold": 0.08,
+   "criteria_raw_before": {
+    "window_ratio": {
+     "value": 0.09908558389895901,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.6632858837430993,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "criteria_raw_after": {
+    "window_ratio": {
+     "value": 0.09908558389895901,
+     "threshold": 0.08,
+     "sense": ">=",
+     "unit": "ratio",
+     "deciding": true
+    },
+    "window_inclusion_clearance": {
+     "value": 0.6632858837430993,
+     "threshold": 0.0,
+     "sense": "abs",
+     "unit": "length",
+     "deciding": false
+    }
+   },
+   "label": "UNCLASSIFIED",
+   "label_sub": "",
+   "chain_names": [],
+   "chain_verified": true,
+   "path_len": 2,
+   "path_regen_edges": 1,
+   "path": [
+    "Wall-Ext-E",
+    "Wall-Int-H2",
+    "window_ratio:3ss$GN4wf5mRrwY5rOsMtR"
+   ]
+  }
+ },
+ "scale": 18,
+ "scene": "MR18",
+ "kind": "fan_end",
+ "role": "damaging",
+ "scope": "global",
+ "element": "Wall-Ext-E",
+ "delta": 0.2,
+ "note": "corridor east end wall +0.20 m: every corridor's exit anchor x_max moves east",
+ "alias_file": "supplementary/probe_t/data/aliases/MR18.json",
+ "system_prompt": {
+  "file": "supplementary/probe_t/data/prompts/SYSTEM.txt",
+  "sha256": "bd012602c9dad0bdf5f52cd51848ba93c7454268c777394449041d3e2065ae10"
+ },
+ "prompts": {
+  "GEO-Query": {
+   "file": "supplementary/probe_t/data/prompts/T18_fan_end_GEO-Query.txt",
+   "sha256": "e4cb6aa2cae12ce092c27ffd78063e9bed6dfb061088190c40fd16cd6965c866",
+   "n_chars": 4681
+  },
+  "REL-Query": {
+   "file": "supplementary/probe_t/data/prompts/T18_fan_end_REL-Query.txt",
+   "sha256": "91c5fd2fecf6c6eda264c3f2cd536d40b2e84fe359b058989e968247e7f3df7a",
+   "n_chars": 4843
+  }
+ }
+}

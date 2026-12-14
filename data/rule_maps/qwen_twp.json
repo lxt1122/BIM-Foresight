@@ -1,0 +1,61 @@
+{
+ "model": "qwen_twp",
+ "compiler": "qwen",
+ "compiler_identity": "Qwen3.8-27B-FP8",
+ "status": "no_schema_valid_compile",
+ "compile_messages_sha256": "d5b9ec2b5da87a7fc588034b2097647d2002ebc3cab8a9ff5b76f8d3d8c48381",
+ "compiles": [
+  {
+   "file": "compile_1.json",
+   "sha256": "70e36fa8f219c9073f93568994a30c1fa04a5c51c8a533db65090089315b56dc",
+   "compile_no": 1,
+   "status": "completed",
+   "valid": false,
+   "problems": [
+    "rule_read_schema[0].reads: a non-empty list of at most 32 entries"
+   ]
+  },
+  {
+   "file": "compile_2.json",
+   "sha256": "d91793590ffe4dcecfd10db9319694e339016536997901184215de2829e0887b",
+   "compile_no": 2,
+   "status": "completed",
+   "valid": false,
+   "problems": [
+    "rule_read_schema[0].reads: a non-empty list of at most 32 entries"
+   ]
+  },
+  {
+   "file": "compile_3.json",
+   "sha256": "b05e8fa96dafcb5ae84699e2d08898eddb46c9f8ab2533aa3d2811eaf74d92d5",
+   "compile_no": 3,
+   "status": "completed",
+   "valid": false,
+   "problems": [
+    "rule_read_schema[0].reads: a non-empty list of at most 32 entries"
+   ]
+  }
+ ],
+ "n_valid": 0,
+ "retained_draw_tokens": {
+  "prompt_tokens": 9867,
+  "completion_tokens": 133728,
+  "reasoning_tokens": 114084
+ },
+ "failed_attempts": [],
+ "dev_edit": {
+  "action": {
+   "op": "move_element",
+   "element": "W013",
+   "dx": 0.0,
+   "dy": 0.1
+  },
+  "note": "W013 moved 0.1 m: the first wall by id that bounds a ROOM and a CIRCULATION space and that none of the 23 TWP records edits; chosen by this rule before the compile",
+  "n_candidates": null
+ },
+ "max_steps": 8,
+ "max_steps_reason": "a sanity bound chosen so that it does not bind; not tuned to any oracle path length (the oracle needs 5 for served_area at d>=3)",
+ "tables": null,
+ "tables_sha256": null,
+ "rule": "every schema-valid compile, each matched on its own, candidate IDs unioned; checked only for schema validity (TWP vocabulary) and a non-empty list on the dev edit; the oracle and the checker read sets are used only after freezing, for compile accuracy"
+}

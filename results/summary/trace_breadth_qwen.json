@@ -1,0 +1,263 @@
+{
+ "note": "tool-call arguments only; unit for the shares: (episode, truth flip); ITT",
+ "arms": {
+  "A0": {
+   "route_2hop": {
+    "n_episodes": 120,
+    "n_flips": 120,
+    "flip_room_named": {
+     "n": 50,
+     "of": 120,
+     "share": 0.417
+    },
+    "door_named": {
+     "n": 54,
+     "of": 120,
+     "share": 0.45
+    },
+    "spaces_named_mean": 8.3,
+    "doors_named_mean": 5.0,
+    "hit": {
+     "n_flips": 45,
+     "flip_room_named": {
+      "n": 45,
+      "of": 45,
+      "share": 1.0
+     },
+     "door_named": {
+      "n": 45,
+      "of": 45,
+      "share": 1.0
+     }
+    },
+    "miss": {
+     "n_flips": 75,
+     "flip_room_named": {
+      "n": 5,
+      "of": 75,
+      "share": 0.067
+     },
+     "door_named": {
+      "n": 9,
+      "of": 75,
+      "share": 0.12
+     }
+    }
+   },
+   "route_far": {
+    "n_episodes": 40,
+    "n_flips": 120,
+    "flip_room_named": {
+     "n": 96,
+     "of": 120,
+     "share": 0.8
+    },
+    "door_named": {
+     "n": 114,
+     "of": 120,
+     "share": 0.95
+    },
+    "spaces_named_mean": 48.8,
+    "doors_named_mean": 45.6,
+    "hit": {
+     "n_flips": 93,
+     "flip_room_named": {
+      "n": 93,
+      "of": 93,
+      "share": 1.0
+     },
+     "door_named": {
+      "n": 93,
+      "of": 93,
+      "share": 1.0
+     }
+    },
+    "miss": {
+     "n_flips": 27,
+     "flip_room_named": {
+      "n": 3,
+      "of": 27,
+      "share": 0.111
+     },
+     "door_named": {
+      "n": 21,
+      "of": 27,
+      "share": 0.778
+     }
+    }
+   }
+  },
+  "I1": {
+   "route_2hop": {
+    "n_episodes": 48,
+    "n_flips": 48,
+    "flip_room_named": {
+     "n": 19,
+     "of": 48,
+     "share": 0.396
+    },
+    "door_named": {
+     "n": 20,
+     "of": 48,
+     "share": 0.417
+    },
+    "spaces_named_mean": 7.3,
+    "doors_named_mean": 5.1,
+    "hit": {
+     "n_flips": 19,
+     "flip_room_named": {
+      "n": 19,
+      "of": 19,
+      "share": 1.0
+     },
+     "door_named": {
+      "n": 19,
+      "of": 19,
+      "share": 1.0
+     }
+    },
+    "miss": {
+     "n_flips": 29,
+     "flip_room_named": {
+      "n": 0,
+      "of": 29,
+      "share": 0.0
+     },
+     "door_named": {
+      "n": 1,
+      "of": 29,
+      "share": 0.034
+     }
+    }
+   },
+   "route_far": {
+    "n_episodes": 16,
+    "n_flips": 48,
+    "flip_room_named": {
+     "n": 45,
+     "of": 48,
+     "share": 0.938
+    },
+    "door_named": {
+     "n": 45,
+     "of": 48,
+     "share": 0.938
+    },
+    "spaces_named_mean": 54,
+    "doors_named_mean": 45,
+    "hit": {
+     "n_flips": 45,
+     "flip_room_named": {
+      "n": 45,
+      "of": 45,
+      "share": 1.0
+     },
+     "door_named": {
+      "n": 45,
+      "of": 45,
+      "share": 1.0
+     }
+    },
+    "miss": {
+     "n_flips": 3,
+     "flip_room_named": {
+      "n": 0,
+      "of": 3,
+      "share": 0.0
+     },
+     "door_named": {
+      "n": 0,
+      "of": 3,
+      "share": 0.0
+     }
+    }
+   }
+  },
+  "I2": {
+   "route_2hop": {
+    "n_episodes": 48,
+    "n_flips": 48,
+    "flip_room_named": {
+     "n": 40,
+     "of": 48,
+     "share": 0.833
+    },
+    "door_named": {
+     "n": 42,
+     "of": 48,
+     "share": 0.875
+    },
+    "spaces_named_mean": 7.7,
+    "doors_named_mean": 7.4,
+    "hit": {
+     "n_flips": 39,
+     "flip_room_named": {
+      "n": 39,
+      "of": 39,
+      "share": 1.0
+     },
+     "door_named": {
+      "n": 39,
+      "of": 39,
+      "share": 1.0
+     }
+    },
+    "miss": {
+     "n_flips": 9,
+     "flip_room_named": {
+      "n": 1,
+      "of": 9,
+      "share": 0.111
+     },
+     "door_named": {
+      "n": 3,
+      "of": 9,
+      "share": 0.333
+     }
+    }
+   },
+   "route_far": {
+    "n_episodes": 16,
+    "n_flips": 48,
+    "flip_room_named": {
+     "n": 39,
+     "of": 48,
+     "share": 0.812
+    },
+    "door_named": {
+     "n": 48,
+     "of": 48,
+     "share": 1.0
+    },
+    "spaces_named_mean": 48.4,
+    "doors_named_mean": 48,
+    "hit": {
+     "n_flips": 36,
+     "flip_room_named": {
+      "n": 36,
+      "of": 36,
+      "share": 1.0
+     },
+     "door_named": {
+      "n": 36,
+      "of": 36,
+      "share": 1.0
+     }
+    },
+    "miss": {
+     "n_flips": 12,
+     "flip_room_named": {
+      "n": 3,
+      "of": 12,
+      "share": 0.25
+     },
+     "door_named": {
+      "n": 12,
+      "of": 12,
+      "share": 1.0
+     }
+    }
+   }
+  }
+ }
+}

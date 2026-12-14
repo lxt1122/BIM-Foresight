@@ -1,0 +1,306 @@
+{
+ "model": "RWTH DigitalHub (SB v1)",
+ "room_variant": "A_bonsai",
+ "candidates": 45,
+ "tries": [
+  {
+   "wall": "Basiswand:STB 200:2432834",
+   "regen_errors": []
+  }
+ ],
+ "result": {
+  "model": "RWTH DigitalHub (SB v1)",
+  "joins_added_by_inference": [],
+  "fills_moved_explicitly": [],
+  "repair": {
+   "model": "RWTH DigitalHub (SB v1)",
+   "axis_repointed": 178
+  },
+  "wall": {
+   "name": "Basiswand:STB 200:2432834",
+   "guid": "3LJODRGPbDdfXHXShFLBq$",
+   "cls": "IfcWall",
+   "layers": 1,
+   "thickness_m": 0.2,
+   "normal": [
+    0.0,
+    1.0
+   ],
+   "axis_A": [
+    [
+     13.975000000000051,
+     22.39999999999989
+    ],
+    [
+     63.025000000000055,
+     22.39999999999989
+    ]
+   ],
+   "axis_B": [
+    [
+     13.975000000000051,
+     22.599999999999888
+    ],
+    [
+     63.025000000000055,
+     22.599999999999888
+    ]
+   ],
+   "axis_shift_m": 0.2
+  },
+  "regen_errors": [],
+  "joins": [
+   {
+    "wall": "Basiswand:STB 250:2433081",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Basiswand:STB 250:2433142",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Basiswand:STB 250:2433172",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Basiswand:STB 250:2433236",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Basiswand:STB 250:2433245",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Basiswand:STB 200:2435885",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Basiswand:STB 300:2397830",
+    "on_W": "ATSTART",
+    "on_partner": "ATPATH",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Basiswand:STB 300:2397985",
+    "on_W": "ATEND",
+    "on_partner": "ATPATH",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   }
+  ],
+  "rooms_bounding_W": [
+   {
+    "name": "0-2 Putzmittel",
+    "bounds_W": true,
+    "shared_len": 3.985,
+    "expected_dA": 0.797,
+    "dA": 113.955,
+    "ratio": 142.9799,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 10.335
+   },
+   {
+    "name": "0-3 Hausanschluss",
+    "bounds_W": true,
+    "shared_len": 6.76,
+    "expected_dA": -1.352,
+    "dA": -1.35,
+    "ratio": 0.9985,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 26.4938
+   },
+   {
+    "name": "0-4 Wasser-/Gasverteilung",
+    "bounds_W": true,
+    "shared_len": 6.76,
+    "expected_dA": -1.352,
+    "dA": -1.35,
+    "ratio": 0.9985,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 26.4938
+   },
+   {
+    "name": "0-5 Heizzentrale",
+    "bounds_W": true,
+    "shared_len": 13.76,
+    "expected_dA": -2.752,
+    "dA": -2.75,
+    "ratio": 0.9993,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 53.9688
+   },
+   {
+    "name": "0-6 NSHV",
+    "bounds_W": true,
+    "shared_len": 6.76,
+    "expected_dA": -1.352,
+    "dA": -1.35,
+    "ratio": 0.9985,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 26.4938
+   },
+   {
+    "name": "0-7 Lager 1",
+    "bounds_W": true,
+    "shared_len": 6.76,
+    "expected_dA": -1.352,
+    "dA": -1.35,
+    "ratio": 0.9985,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 26.4938
+   },
+   {
+    "name": "0-8 Lager2",
+    "bounds_W": true,
+    "shared_len": 6.76,
+    "expected_dA": -1.352,
+    "dA": -1.35,
+    "ratio": 0.9985,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 26.4938
+   },
+   {
+    "name": "0-9 BMZ",
+    "bounds_W": true,
+    "shared_len": 3.985,
+    "expected_dA": 0.797,
+    "dA": 0.795,
+    "ratio": 0.9975,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 10.335
+   },
+   {
+    "name": "0-1 Flur - UG",
+    "bounds_W": true,
+    "shared_len": 40.41,
+    "expected_dA": 8.082,
+    "dA": 19.25,
+    "ratio": 2.3818,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 105.04
+   }
+  ],
+  "other_rooms_same_level": {
+   "n": 5,
+   "changed": []
+  },
+  "hosted_moved": [
+   {
+    "el": "IfcOpeningElement TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2434145:1",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcDoor TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2434145",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcOpeningElement TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2434320:1",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcDoor TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2434320",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcOpeningElement TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2434342:1",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcDoor TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2434342",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcOpeningElement TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2434521:1",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcDoor TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2434521",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcOpeningElement TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2434549:1",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcDoor TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2434549",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcOpeningElement TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2439813:1",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcDoor TU DF 1 - Rahmenstock fl\u00e4chenb\u00fcndig:DL - 1000 x 2000:2439813",
+    "shift": [
+     0.0,
+     0.2
+    ],
+    "along_n": 0.2
+   }
+  ]
+ },
+ "seconds": 6.1
+}

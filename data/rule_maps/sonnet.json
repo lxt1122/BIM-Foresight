@@ -1,0 +1,1339 @@
+{
+ "model": "sonnet",
+ "compiler_identity": "claude-sonnet-5-5",
+ "status": "ok",
+ "compile_messages_sha256": "dbda337e7330ce36efa061a4b3db4bce88f0d9a32f9a92700591d6337bf28d00",
+ "compiles": [
+  {
+   "file": "interventions/prompts/I2_compile/sonnet/compile_1.json",
+   "sha256": "3eebb7b9e7de44c1d75cc4d611a3748fe3cecf3ede5d0fa9c7ea6b5aad2d65cb",
+   "compile_no": 1,
+   "status": "completed",
+   "valid": true,
+   "problems": []
+  },
+  {
+   "file": "interventions/prompts/I2_compile/sonnet/compile_2.json",
+   "sha256": "9eafc2b23fca3e482ba4bfc629af4fd0acd97c93aad3c824aaeee8bbc517e787",
+   "compile_no": 2,
+   "status": "completed",
+   "valid": true,
+   "problems": []
+  },
+  {
+   "file": "interventions/prompts/I2_compile/sonnet/compile_3.json",
+   "sha256": "c68eb498016fa92300391dbd99e636ecfb02ecb126e7d90d6cdcd3781a26de4c",
+   "compile_no": 3,
+   "status": "completed",
+   "valid": true,
+   "problems": []
+  }
+ ],
+ "n_valid": 3,
+ "retained_draw_tokens": {
+  "prompt_tokens": 9897,
+  "completion_tokens": 85355,
+  "reasoning_tokens": 74900
+ },
+ "failed_attempts": [],
+ "hdev": {
+  "episode_id": "HDEV_route_1hop__REL-Query__R1",
+  "n_candidates": 44
+ },
+ "tables": [
+  {
+   "regen_propagation_schema": [
+    {
+     "trigger": {
+      "op": "move_element",
+      "element_class": "IfcWall"
+     },
+     "changed": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds"
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelConnectsPathElements",
+         "relation": "connects"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWall",
+      "name": "thickness"
+     },
+     "changed": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds"
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelConnectsPathElements",
+         "relation": "connects"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWall",
+      "name": "height"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "create_opening",
+      "element_class": "IfcWall"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds",
+         "target": {
+          "ifc_class": "IfcSpace",
+          "object_type": "ROOM"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "move_element",
+      "element_class": "IfcDoor"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "move_element",
+      "element_class": "IfcWindow"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcDoor",
+      "name": "width"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcDoor",
+      "name": "height"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWindow",
+      "name": "width"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWindow",
+      "name": "height"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWindow",
+      "name": "sill"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "delete_opening",
+      "element_class": "IfcDoor"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "delete_opening",
+      "element_class": "IfcWindow"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "rule_read_schema": [
+    {
+     "family": "door_width",
+     "reads": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "family": "opening_fit",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "corridor_width",
+     "reads": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "family": "room_area",
+     "reads": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "family": "window_ratio",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts",
+         "target": {
+          "ifc_class": "IfcWindow"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "egress",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall",
+          "has_neighbour": {
+           "rel_type": "IfcRelSpaceBoundary",
+           "relation": "bounds",
+           "ifc_class": "IfcSpace",
+           "object_type": "CORRIDOR"
+          }
+         }
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts",
+         "target": {
+          "ifc_class": "IfcDoor"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "route_distance",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall",
+          "has_neighbour": {
+           "rel_type": "IfcRelSpaceBoundary",
+           "relation": "bounds",
+           "ifc_class": "IfcSpace",
+           "object_type": "CORRIDOR"
+          }
+         }
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts",
+         "target": {
+          "ifc_class": "IfcDoor"
+         }
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall",
+          "has_neighbour": {
+           "rel_type": "IfcRelSpaceBoundary",
+           "relation": "bounds",
+           "ifc_class": "IfcSpace",
+           "object_type": "CORRIDOR"
+          }
+         }
+        },
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds",
+         "target": {
+          "ifc_class": "IfcSpace",
+          "object_type": "CORRIDOR"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "regen_propagation_schema": [
+    {
+     "trigger": {
+      "op": "move_element",
+      "element_class": "IfcWall"
+     },
+     "changed": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds",
+         "target": {
+          "ifc_class": "IfcSpace"
+         }
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelConnectsPathElements",
+         "relation": "connects",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWall",
+      "name": "thickness"
+     },
+     "changed": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds",
+         "target": {
+          "ifc_class": "IfcSpace"
+         }
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelConnectsPathElements",
+         "relation": "connects",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWall",
+      "name": "height"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "move_element",
+      "element_class": "IfcDoor"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "move_element",
+      "element_class": "IfcWindow"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcDoor",
+      "name": "width"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcDoor",
+      "name": "height"
+     },
+     "changed": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWindow",
+      "name": "width"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWindow",
+      "name": "height"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWindow",
+      "name": "sill"
+     },
+     "changed": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "create_opening",
+      "element_class": "IfcWall"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds",
+         "target": {
+          "ifc_class": "IfcSpace",
+          "object_type": "ROOM"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "delete_opening",
+      "element_class": "IfcDoor"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        },
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds",
+         "target": {
+          "ifc_class": "IfcSpace",
+          "object_type": "ROOM"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "delete_opening",
+      "element_class": "IfcWindow"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        },
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds",
+         "target": {
+          "ifc_class": "IfcSpace",
+          "object_type": "ROOM"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "rule_read_schema": [
+    {
+     "family": "door_width",
+     "reads": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "family": "opening_fit",
+     "reads": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "corridor_width",
+     "reads": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "family": "room_area",
+     "reads": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "family": "window_ratio",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts",
+         "target": {
+          "ifc_class": "IfcWindow"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "egress",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall",
+          "has_neighbour": {
+           "rel_type": "IfcRelSpaceBoundary",
+           "relation": "bounds",
+           "ifc_class": "IfcSpace",
+           "object_type": "CORRIDOR"
+          }
+         }
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts",
+         "target": {
+          "ifc_class": "IfcDoor"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "route_distance",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall",
+          "has_neighbour": {
+           "rel_type": "IfcRelSpaceBoundary",
+           "relation": "bounds",
+           "ifc_class": "IfcSpace",
+           "object_type": "CORRIDOR"
+          }
+         }
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts",
+         "target": {
+          "ifc_class": "IfcDoor"
+         }
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall",
+          "has_neighbour": {
+           "rel_type": "IfcRelSpaceBoundary",
+           "relation": "bounds",
+           "ifc_class": "IfcSpace",
+           "object_type": "CORRIDOR"
+          }
+         }
+        },
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds",
+         "target": {
+          "ifc_class": "IfcSpace",
+          "object_type": "CORRIDOR"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "regen_propagation_schema": [
+    {
+     "trigger": {
+      "op": "move_element",
+      "element_class": "IfcWall"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWall",
+      "name": "thickness"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWall",
+      "name": "height"
+     },
+     "changed": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcDoor",
+      "name": "width"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcDoor",
+      "name": "height"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWindow",
+      "name": "width"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWindow",
+      "name": "height"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "set_dimension",
+      "element_class": "IfcWindow",
+      "name": "sill"
+     },
+     "changed": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "move_element",
+      "element_class": "IfcDoor"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "move_element",
+      "element_class": "IfcWindow"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "delete_opening",
+      "element_class": "IfcDoor"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "delete_opening",
+      "element_class": "IfcWindow"
+     },
+     "changed": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "trigger": {
+      "op": "create_opening",
+      "element_class": "IfcWall"
+     },
+     "changed": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts"
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "rule_read_schema": [
+    {
+     "family": "door_width",
+     "reads": [
+      {
+       "path": []
+      }
+     ]
+    },
+    {
+     "family": "opening_fit",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosted_by"
+        },
+        {
+         "rel_type": "IfcRelConnectsPathElements",
+         "relation": "connects"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "corridor_width",
+     "reads": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "room_area",
+     "reads": [
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "window_ratio",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by"
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by"
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts",
+         "target": {
+          "ifc_class": "IfcWindow"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "egress",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by"
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall",
+          "has_neighbour": {
+           "rel_type": "IfcRelSpaceBoundary",
+           "relation": "bounds",
+           "ifc_class": "IfcSpace",
+           "object_type": "CORRIDOR"
+          }
+         }
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts",
+         "target": {
+          "ifc_class": "IfcDoor"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "family": "route_distance",
+     "reads": [
+      {
+       "path": []
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by"
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall",
+          "has_neighbour": {
+           "rel_type": "IfcRelSpaceBoundary",
+           "relation": "bounds",
+           "ifc_class": "IfcSpace",
+           "object_type": "CORRIDOR"
+          }
+         }
+        },
+        {
+         "rel_type": "IfcRelVoidsElement+IfcRelFillsElement",
+         "relation": "hosts",
+         "target": {
+          "ifc_class": "IfcDoor"
+         }
+        }
+       ]
+      },
+      {
+       "path": [
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall",
+          "has_neighbour": {
+           "rel_type": "IfcRelSpaceBoundary",
+           "relation": "bounds",
+           "ifc_class": "IfcSpace",
+           "object_type": "CORRIDOR"
+          }
+         }
+        },
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounds",
+         "target": {
+          "ifc_class": "IfcSpace",
+          "object_type": "CORRIDOR"
+         }
+        },
+        {
+         "rel_type": "IfcRelSpaceBoundary",
+         "relation": "bounded_by",
+         "target": {
+          "ifc_class": "IfcWall"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tables_sha256": "e53e1e777cd4fb85421801eb689e1246be247be751c962465ab90600131e92f9",
+ "rule": "every schema-valid compile of the intended model, each matched on its own, candidate IDs unioned; checked only for schema validity and a non-empty HDEV list; kernel.rules read sets are read only after freezing, for accuracy"
+}

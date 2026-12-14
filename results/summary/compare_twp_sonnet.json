@@ -1,0 +1,249 @@
+{
+ "policy": "ITT",
+ "note": "TWP A0: Sonnet (results/twp/sonnet/a0) next to Qwen (results/twp/qwen/a0_m2, arm A0); descriptive, outside the MR48 Holm\nfamily. Same layout and rules as compare_twp.py / answer_lost_twp.py (Qwen), so the two columns read alike.",
+ "sonnet": {
+  "n_episodes": 46,
+  "miss_by_cell": {
+   "corridor_width d<=1": {
+    "n_episodes": 10,
+    "misses": 2,
+    "rate": 0.2,
+    "of_which_unscoreable": 0,
+    "genuine_misses": 2
+   },
+   "route_distance d<=1": {
+    "n_episodes": 4,
+    "misses": 2,
+    "rate": 0.5,
+    "of_which_unscoreable": 0,
+    "genuine_misses": 2
+   },
+   "served_area d=2": {
+    "n_episodes": 2,
+    "misses": 0,
+    "rate": 0.0,
+    "of_which_unscoreable": 0,
+    "genuine_misses": 0
+   },
+   "served_area d>=3": {
+    "n_episodes": 12,
+    "misses": 3,
+    "rate": 0.25,
+    "of_which_unscoreable": 0,
+    "genuine_misses": 3
+   }
+  },
+  "miss_damaging_all": {
+   "n_episodes": 28,
+   "misses": 7,
+   "rate": 0.25,
+   "of_which_unscoreable": 0,
+   "genuine_misses": 7
+  },
+  "control_fp": {
+   "near_miss": {
+    "n_episodes": 8,
+    "fp": 0,
+    "rate": 0.0,
+    "unscoreable": 0
+   },
+   "zero_shift": {
+    "n_episodes": 10,
+    "fp": 0,
+    "rate": 0.0,
+    "unscoreable": 0
+   }
+  },
+  "unscoreable": {
+   "n": 0,
+   "by_cause": {}
+  },
+  "answer_loss": {
+   "n": 0,
+   "flip_subject_or_host_observed": 0,
+   "subject_fetched": 0,
+   "episodes": []
+  },
+  "compactions": {
+   "episodes_compacted": 0,
+   "compactions": 0,
+   "unscoreable_compacted": 0
+  },
+  "main_loop_tokens_per_episode": {
+   "n": 46,
+   "n_known": 46,
+   "mean": 113334,
+   "median": 81467,
+   "total": 5213354,
+   "known_subtotal": 5213354
+  },
+  "main_loop_complete": 46,
+  "latency_s_per_episode": {
+   "n": 46,
+   "n_known": 46,
+   "mean": 60,
+   "median": 52,
+   "total": 2776,
+   "known_subtotal": 2776
+  },
+  "attempts": {
+   "n_ledger": 46,
+   "infra": 0,
+   "accounting": {
+    "tokens": 5213354,
+    "n_attempts": 46,
+    "n_lower_bound": 0,
+    "n_unknown_tokens": 0
+   }
+  },
+  "statuses": {
+   "completed": 46
+  },
+  "limits": "1M context, 128k output per turn (Claude Agent SDK defaults; not changed)"
+ },
+ "qwen": {
+  "n_episodes": 46,
+  "miss_by_cell": {
+   "corridor_width d<=1": {
+    "n_episodes": 10,
+    "misses": 2,
+    "rate": 0.2,
+    "of_which_unscoreable": 2,
+    "genuine_misses": 0
+   },
+   "route_distance d<=1": {
+    "n_episodes": 4,
+    "misses": 1,
+    "rate": 0.25,
+    "of_which_unscoreable": 0,
+    "genuine_misses": 1
+   },
+   "served_area d=2": {
+    "n_episodes": 2,
+    "misses": 2,
+    "rate": 1.0,
+    "of_which_unscoreable": 2,
+    "genuine_misses": 0
+   },
+   "served_area d>=3": {
+    "n_episodes": 12,
+    "misses": 4,
+    "rate": 0.333,
+    "of_which_unscoreable": 2,
+    "genuine_misses": 2
+   }
+  },
+  "miss_damaging_all": {
+   "n_episodes": 28,
+   "misses": 9,
+   "rate": 0.321,
+   "of_which_unscoreable": 6,
+   "genuine_misses": 3
+  },
+  "control_fp": {
+   "near_miss": {
+    "n_episodes": 8,
+    "fp": 0,
+    "rate": 0.0,
+    "unscoreable": 1
+   },
+   "zero_shift": {
+    "n_episodes": 10,
+    "fp": 1,
+    "rate": 0.1,
+    "unscoreable": 1
+   }
+  },
+  "unscoreable": {
+   "n": 8,
+   "by_cause": {
+    "context_or_compaction": 2,
+    "empty_final_message": 2,
+    "output_cap": 4
+   }
+  },
+  "answer_loss": {
+   "n": 6,
+   "flip_subject_or_host_observed": 6,
+   "subject_fetched": 6,
+   "episodes": [
+    {
+     "episode": "TWP09_sa_d3__REL-Query__R1__A0__k1",
+     "cell": "served_area d>=3",
+     "cause": "output_cap",
+     "n_compactions": null,
+     "subject_fetched": true,
+     "flip_subject_or_host_observed": true
+    },
+    {
+     "episode": "TWP03_sa_d3__REL-Query__R1__A0__k1",
+     "cell": "served_area d>=3",
+     "cause": "empty_final_message",
+     "n_compactions": null,
+     "subject_fetched": true,
+     "flip_subject_or_host_observed": true
+    },
+    {
+     "episode": "TWP06_sa_d2__REL-Query__R1__A0__k1",
+     "cell": "served_area d=2",
+     "cause": "output_cap",
+     "n_compactions": null,
+     "subject_fetched": true,
+     "flip_subject_or_host_observed": true
+    },
+    {
+     "episode": "TWP06_sa_d2__REL-Query__R1__A0__k2",
+     "cell": "served_area d=2",
+     "cause": "context_or_compaction",
+     "n_compactions": null,
+     "subject_fetched": true,
+     "flip_subject_or_host_observed": true
+    },
+    {
+     "episode": "TWP10_cw_d1__REL-Query__R1__A0__k2",
+     "cell": "corridor_width d<=1",
+     "cause": "empty_final_message",
+     "n_compactions": null,
+     "subject_fetched": true,
+     "flip_subject_or_host_observed": true
+    },
+    {
+     "episode": "TWP10_cw_d1__REL-Query__R1__A0__k1",
+     "cell": "corridor_width d<=1",
+     "cause": "output_cap",
+     "n_compactions": null,
+     "subject_fetched": true,
+     "flip_subject_or_host_observed": true
+    }
+   ]
+  },
+  "compactions": null,
+  "context_exhausted_episodes": 2,
+  "tokens_total_per_episode": {
+   "n": 46,
+   "n_known": 46,
+   "mean": 564054,
+   "median": 517240,
+   "total": 25946465,
+   "known_subtotal": 25946465
+  },
+  "latency_s_per_episode": {
+   "n": 46,
+   "n_known": 46,
+   "mean": 1727,
+   "median": 1664,
+   "total": 79429,
+   "known_subtotal": 79429
+  },
+  "attempts": {
+   "n": 46,
+   "infra": 0
+  },
+  "statuses": {
+   "completed": 40,
+   "context_exhausted": 2,
+   "truncated": 4
+  },
+  "limits": "262,144 context (max_model_len), request max_tokens 98,304 clamped to the context left"
+ }
+}

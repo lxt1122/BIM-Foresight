@@ -1,0 +1,22 @@
+[
+ {
+  "arm": "P4",
+  "repeats": 2,
+  "note": "same-context self-review: stage 1 = A0, then prompts/P4_followup.txt with 30 more turns",
+  "followups": [
+   "Before your answer is final, check it again. Do not assume your first answer is right. Use the query tools to look\nfor check instances whose status changes but that you did not list, and for listed instances whose status does not\nchange. Then give your final answer in the OUTPUT format above.\n"
+  ],
+  "stage2_turns": 30
+ },
+ {
+  "arm": "M2",
+  "repeats": 2,
+  "note": "fresh-context critic (LangGraph): stage 1 = A0, critic <= 20 turns (prompts/M2_critic.txt), revise >= 10 of the 30 stage-2 turns (prompts/M2_revise.txt)",
+  "graph": "m2",
+  "stage2_turns": 30,
+  "critic_turns": 20,
+  "revise_min_turns": 10,
+  "critic_prompt": "Another analyst answered this task. Their answer is below. You are the reviewer: use the query tools to look for\ncheck instances whose status changes but that are missing from the answer, and for listed instances whose status\ndoes not change. Do not assume the answer is right. Reply with ONE JSON object and nothing else:\n{\"missing\": [\"<family>:<subject id>\", ...], \"wrong\": [\"<family>:<subject id>\", ...], \"notes\": \"<at most 3 short sentences>\"}\nANSWER UNDER REVIEW:\n{answer}\n",
+  "revise_prompt": "A reviewer checked your answer and provided the review below. Check it with the query tools; keep or change your\nanswer as the evidence shows. Then give your final answer in the OUTPUT format above.\nREVIEW:\n{review}\n"
+ }
+]

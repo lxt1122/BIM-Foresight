@@ -1,0 +1,159 @@
+{
+ "tables_sha256": null,
+ "n_valid": 0,
+ "status": "no_schema_valid_compile",
+ "lists": {
+  "N": {
+   "control route_distance d<=1": {
+    "n_records": 2,
+    "size_mean": 209,
+    "size_median": 209.0,
+    "size_min": 209,
+    "size_max": 209,
+    "targets_in_list": 2,
+    "targets": 2,
+    "recall": 1.0
+   },
+   "control served_area d=2": {
+    "n_records": 1,
+    "size_mean": 209,
+    "size_median": 209,
+    "size_min": 209,
+    "size_max": 209,
+    "targets_in_list": 1,
+    "targets": 1,
+    "recall": 1.0
+   },
+   "control served_area d>=3": {
+    "n_records": 6,
+    "size_mean": 209,
+    "size_median": 209.0,
+    "size_min": 209,
+    "size_max": 209,
+    "targets_in_list": 6,
+    "targets": 6,
+    "recall": 1.0
+   },
+   "corridor_width d<=1": {
+    "n_records": 5,
+    "size_mean": 209,
+    "size_median": 209,
+    "size_min": 209,
+    "size_max": 209,
+    "targets_in_list": 5,
+    "targets": 5,
+    "recall": 1.0,
+    "precision_pooled": 0.0048
+   },
+   "route_distance d<=1": {
+    "n_records": 2,
+    "size_mean": 209,
+    "size_median": 209.0,
+    "size_min": 209,
+    "size_max": 209,
+    "targets_in_list": 2,
+    "targets": 2,
+    "recall": 1.0,
+    "precision_pooled": 0.0048
+   },
+   "served_area d=2": {
+    "n_records": 1,
+    "size_mean": 209,
+    "size_median": 209,
+    "size_min": 209,
+    "size_max": 209,
+    "targets_in_list": 1,
+    "targets": 1,
+    "recall": 1.0,
+    "precision_pooled": 0.0048
+   },
+   "served_area d>=3": {
+    "n_records": 6,
+    "size_mean": 209,
+    "size_median": 209.0,
+    "size_min": 209,
+    "size_max": 209,
+    "targets_in_list": 6,
+    "targets": 6,
+    "recall": 1.0,
+    "precision_pooled": 0.0048
+   }
+  },
+  "oracle (5-step, reference)": {
+   "control route_distance d<=1": {
+    "n_records": 2,
+    "size_mean": 19,
+    "size_median": 19.0,
+    "size_min": 16,
+    "size_max": 22,
+    "targets_in_list": 2,
+    "targets": 2,
+    "recall": 1.0
+   },
+   "control served_area d=2": {
+    "n_records": 1,
+    "size_mean": 26,
+    "size_median": 26,
+    "size_min": 26,
+    "size_max": 26,
+    "targets_in_list": 1,
+    "targets": 1,
+    "recall": 1.0
+   },
+   "control served_area d>=3": {
+    "n_records": 6,
+    "size_mean": 14.7,
+    "size_median": 14.5,
+    "size_min": 12,
+    "size_max": 18,
+    "targets_in_list": 6,
+    "targets": 6,
+    "recall": 1.0
+   },
+   "corridor_width d<=1": {
+    "n_records": 5,
+    "size_mean": 13.2,
+    "size_median": 13,
+    "size_min": 11,
+    "size_max": 16,
+    "targets_in_list": 5,
+    "targets": 5,
+    "recall": 1.0,
+    "precision_pooled": 0.0758
+   },
+   "route_distance d<=1": {
+    "n_records": 2,
+    "size_mean": 10,
+    "size_median": 10.0,
+    "size_min": 9,
+    "size_max": 11,
+    "targets_in_list": 2,
+    "targets": 2,
+    "recall": 1.0,
+    "precision_pooled": 0.1
+   },
+   "served_area d=2": {
+    "n_records": 1,
+    "size_mean": 18,
+    "size_median": 18,
+    "size_min": 18,
+    "size_max": 18,
+    "targets_in_list": 1,
+    "targets": 1,
+    "recall": 1.0,
+    "precision_pooled": 0.0556
+   },
+   "served_area d>=3": {
+    "n_records": 6,
+    "size_mean": 20.3,
+    "size_median": 18.0,
+    "size_min": 7,
+    "size_max": 39,
+    "targets_in_list": 6,
+    "targets": 6,
+    "recall": 1.0,
+    "precision_pooled": 0.0492
+   }
+  }
+ }
+}

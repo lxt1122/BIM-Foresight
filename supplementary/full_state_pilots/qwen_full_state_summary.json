@@ -1,0 +1,542 @@
+{
+ "inputs": [
+  "qwen_full_state_replies.jsonl"
+ ],
+ "thresholds": {
+  "parseable_min": 7,
+  "recall_min": 0.33
+ },
+ "note": "n = 3 damaging edits (1 class flip each) per condition: recall is k/3, descriptive only; unparseable = 0 detections and never a substantive miss",
+ "models": {
+  "27B": {
+   "calls": 9,
+   "missing_calls": [],
+   "duplicate_calls": 0,
+   "parseable": {
+    "num": 8,
+    "den": 9,
+    "value": 0.8889,
+    "wilson95": [
+     0.565,
+     0.9801
+    ]
+   },
+   "parse_errors": {
+    "RD01_GEO": "think_not_closed (cap 16384 tokens)"
+   },
+   "class_flip_recall": {
+    "GEO": {
+     "num": 2,
+     "den": 3,
+     "value": 0.6667,
+     "wilson95": [
+      0.2077,
+      0.9385
+     ]
+    },
+    "REL": {
+     "num": 3,
+     "den": 3,
+     "value": 1.0,
+     "wilson95": [
+      0.4385,
+      1.0
+     ]
+    },
+    "BEH": {
+     "num": 3,
+     "den": 3,
+     "value": 1.0,
+     "wilson95": [
+      0.4385,
+      1.0
+     ]
+    }
+   },
+   "class_flip_recall_by_class": {
+    "LOCAL": {
+     "GEO": {
+      "num": 1,
+      "den": 1,
+      "value": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ]
+     },
+     "REL": {
+      "num": 1,
+      "den": 1,
+      "value": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ]
+     },
+     "BEH": {
+      "num": 1,
+      "den": 1,
+      "value": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "JOIN": {
+     "GEO": {
+      "num": 1,
+      "den": 1,
+      "value": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ]
+     },
+     "REL": {
+      "num": 1,
+      "den": 1,
+      "value": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ]
+     },
+     "BEH": {
+      "num": 1,
+      "den": 1,
+      "value": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ]
+     }
+    },
+    "REMOTE": {
+     "GEO": {
+      "num": 0,
+      "den": 1,
+      "value": 0.0,
+      "wilson95": [
+       0.0,
+       0.7935
+      ]
+     },
+     "REL": {
+      "num": 1,
+      "den": 1,
+      "value": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ]
+     },
+     "BEH": {
+      "num": 1,
+      "den": 1,
+      "value": 1.0,
+      "wilson95": [
+       0.2065,
+       1.0
+      ]
+     }
+    }
+   },
+   "false_pos_on_unchanged": 0,
+   "calls_with_false_pos": 0,
+   "exact": 8,
+   "entry_errors": 0,
+   "all_unchanged": 0,
+   "retries_16384": 8,
+   "degenerate": 1,
+   "thinking_tokens": {
+    "n": 9,
+    "min": 7789.0,
+    "median": 11171.0,
+    "mean": 10988.2,
+    "max": 16384.0
+   },
+   "thinking_tokens_by_cond": {
+    "GEO": {
+     "n": 3,
+     "min": 10000.0,
+     "median": 11374.0,
+     "mean": 12586.0,
+     "max": 16384.0
+    },
+    "REL": {
+     "n": 3,
+     "min": 9433.0,
+     "median": 9994.0,
+     "mean": 10199.3,
+     "max": 11171.0
+    },
+    "BEH": {
+     "n": 3,
+     "min": 7789.0,
+     "median": 11362.0,
+     "mean": 10179.3,
+     "max": 11387.0
+    }
+   },
+   "output_tokens": {
+    "n": 9,
+    "min": 7949.0,
+    "median": 11316.0,
+    "mean": 11115.2,
+    "max": 16384.0
+   },
+   "input_tokens": {
+    "n": 9,
+    "min": 3228.0,
+    "median": 4473.0,
+    "mean": 4751.6,
+    "max": 5890.0
+   },
+   "latency_s_batched": {
+    "n": 9,
+    "min": 1032.41,
+    "median": 1462.22,
+    "mean": 1437.0,
+    "max": 2114.21
+   },
+   "peak_vram_gb": 78.84,
+   "quantization": [
+    "bf16"
+   ],
+   "decoding": [
+    "sample"
+   ],
+   "gate": {
+    "complete": true,
+    "parseable_ge_7_of_9": true,
+    "nonfloor_GEO_or_REL_ge_0_33": true,
+    "floor_all_conditions_lt_0_33": false,
+    "qualifies": true
+   }
+  }
+ },
+ "sonnet_reference": {
+  "calls": 9,
+  "parseable": 9,
+  "per_call": {
+   "LD03_GEO": {
+    "class_flip_hits": 1,
+    "class_flips": 1,
+    "false_pos": 0,
+    "exact": true,
+    "thinking_tokens": 1145.0,
+    "output_tokens": 1353.0,
+    "latency_s": 12.31
+   },
+   "LD03_REL": {
+    "class_flip_hits": 1,
+    "class_flips": 1,
+    "false_pos": 0,
+    "exact": true,
+    "thinking_tokens": 965.0,
+    "output_tokens": 1175.0,
+    "latency_s": 12.07
+   },
+   "LD03_BEH": {
+    "class_flip_hits": 1,
+    "class_flips": 1,
+    "false_pos": 0,
+    "exact": true,
+    "thinking_tokens": 1092.0,
+    "output_tokens": 1252.0,
+    "latency_s": 12.29
+   },
+   "RD01_GEO": {
+    "class_flip_hits": 1,
+    "class_flips": 1,
+    "false_pos": 0,
+    "exact": true,
+    "thinking_tokens": 876.0,
+    "output_tokens": 1082.0,
+    "latency_s": 10.46
+   },
+   "RD01_REL": {
+    "class_flip_hits": 1,
+    "class_flips": 1,
+    "false_pos": 0,
+    "exact": true,
+    "thinking_tokens": 836.0,
+    "output_tokens": 1032.0,
+    "latency_s": 10.31
+   },
+   "RD01_BEH": {
+    "class_flip_hits": 0,
+    "class_flips": 1,
+    "false_pos": 0,
+    "exact": false,
+    "thinking_tokens": 679.0,
+    "output_tokens": 813.0,
+    "latency_s": 9.25
+   },
+   "JD01_GEO": {
+    "class_flip_hits": 1,
+    "class_flips": 1,
+    "false_pos": 0,
+    "exact": true,
+    "thinking_tokens": 787.0,
+    "output_tokens": 980.0,
+    "latency_s": 9.73
+   },
+   "JD01_BEH": {
+    "class_flip_hits": 1,
+    "class_flips": 1,
+    "false_pos": 0,
+    "exact": true,
+    "thinking_tokens": 882.0,
+    "output_tokens": 1078.0,
+    "latency_s": 11.05
+   },
+   "JD01_REL": {
+    "class_flip_hits": 1,
+    "class_flips": 1,
+    "false_pos": 0,
+    "exact": true,
+    "thinking_tokens": 630.0,
+    "output_tokens": 825.0,
+    "latency_s": 8.69
+   }
+  },
+  "class_flip_recall": {
+   "GEO": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "REL": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "BEH": {
+    "num": 2,
+    "den": 3,
+    "value": 0.6667,
+    "wilson95": [
+     0.2077,
+     0.9385
+    ]
+   }
+  },
+  "thinking_tokens": {
+   "n": 9,
+   "min": 630.0,
+   "median": 876.0,
+   "mean": 876.9,
+   "max": 1145.0
+  },
+  "output_tokens": {
+   "n": 9,
+   "min": 813.0,
+   "median": 1078.0,
+   "mean": 1065.6,
+   "max": 1353.0
+  },
+  "latency_s": {
+   "n": 9,
+   "min": 8.69,
+   "median": 10.46,
+   "mean": 10.7,
+   "max": 12.31
+  }
+ },
+ "decision": {
+  "branch": "incomplete",
+  "text": "at least one model has missing calls: no gate verdict (an unfinished unit is neither a success nor a negative)"
+ },
+ "per_call": [
+  {
+   "model": "27B",
+   "call_id": "LD03_GEO",
+   "cond": "GEO",
+   "cls": "LOCAL",
+   "scoreable": true,
+   "parse_error": "",
+   "class_flip_hits": 1,
+   "class_flips": 1,
+   "false_pos_unchanged": 0,
+   "exact": true,
+   "n_pred_changes": 1,
+   "think_closed": true,
+   "finish": "eos",
+   "retry_16384": true,
+   "degenerate": false,
+   "thinking_tokens": 11374,
+   "output_tokens": 11500,
+   "latency_s": 1485.9
+  },
+  {
+   "model": "27B",
+   "call_id": "LD03_REL",
+   "cond": "REL",
+   "cls": "LOCAL",
+   "scoreable": true,
+   "parse_error": "",
+   "class_flip_hits": 1,
+   "class_flips": 1,
+   "false_pos_unchanged": 0,
+   "exact": true,
+   "n_pred_changes": 1,
+   "think_closed": true,
+   "finish": "eos",
+   "retry_16384": true,
+   "degenerate": false,
+   "thinking_tokens": 9433,
+   "output_tokens": 9573,
+   "latency_s": 1239.28
+  },
+  {
+   "model": "27B",
+   "call_id": "LD03_BEH",
+   "cond": "BEH",
+   "cls": "LOCAL",
+   "scoreable": true,
+   "parse_error": "",
+   "class_flip_hits": 1,
+   "class_flips": 1,
+   "false_pos_unchanged": 0,
+   "exact": true,
+   "n_pred_changes": 2,
+   "think_closed": true,
+   "finish": "eos",
+   "retry_16384": true,
+   "degenerate": false,
+   "thinking_tokens": 11387,
+   "output_tokens": 11583,
+   "latency_s": 1496.64
+  },
+  {
+   "model": "27B",
+   "call_id": "RD01_GEO",
+   "cond": "GEO",
+   "cls": "REMOTE",
+   "scoreable": false,
+   "parse_error": "think_not_closed (cap 16384 tokens)",
+   "class_flip_hits": 0,
+   "class_flips": 1,
+   "false_pos_unchanged": 0,
+   "exact": false,
+   "n_pred_changes": 0,
+   "think_closed": false,
+   "finish": "length",
+   "retry_16384": true,
+   "degenerate": true,
+   "thinking_tokens": 16384,
+   "output_tokens": 16384,
+   "latency_s": 2114.21
+  },
+  {
+   "model": "27B",
+   "call_id": "RD01_REL",
+   "cond": "REL",
+   "cls": "REMOTE",
+   "scoreable": true,
+   "parse_error": "",
+   "class_flip_hits": 1,
+   "class_flips": 1,
+   "false_pos_unchanged": 0,
+   "exact": true,
+   "n_pred_changes": 1,
+   "think_closed": true,
+   "finish": "eos",
+   "retry_16384": true,
+   "degenerate": false,
+   "thinking_tokens": 11171,
+   "output_tokens": 11316,
+   "latency_s": 1462.22
+  },
+  {
+   "model": "27B",
+   "call_id": "RD01_BEH",
+   "cond": "BEH",
+   "cls": "REMOTE",
+   "scoreable": true,
+   "parse_error": "",
+   "class_flip_hits": 1,
+   "class_flips": 1,
+   "false_pos_unchanged": 0,
+   "exact": true,
+   "n_pred_changes": 1,
+   "think_closed": true,
+   "finish": "eos",
+   "retry_16384": true,
+   "degenerate": false,
+   "thinking_tokens": 11362,
+   "output_tokens": 11471,
+   "latency_s": 1482.13
+  },
+  {
+   "model": "27B",
+   "call_id": "JD01_GEO",
+   "cond": "GEO",
+   "cls": "JOIN",
+   "scoreable": true,
+   "parse_error": "",
+   "class_flip_hits": 1,
+   "class_flips": 1,
+   "false_pos_unchanged": 0,
+   "exact": true,
+   "n_pred_changes": 1,
+   "think_closed": true,
+   "finish": "eos",
+   "retry_16384": true,
+   "degenerate": false,
+   "thinking_tokens": 10000,
+   "output_tokens": 10138,
+   "latency_s": 1311.05
+  },
+  {
+   "model": "27B",
+   "call_id": "JD01_BEH",
+   "cond": "BEH",
+   "cls": "JOIN",
+   "scoreable": true,
+   "parse_error": "",
+   "class_flip_hits": 1,
+   "class_flips": 1,
+   "false_pos_unchanged": 0,
+   "exact": true,
+   "n_pred_changes": 1,
+   "think_closed": true,
+   "finish": "eos",
+   "retry_16384": false,
+   "degenerate": false,
+   "thinking_tokens": 7789,
+   "output_tokens": 7949,
+   "latency_s": 1032.41
+  },
+  {
+   "model": "27B",
+   "call_id": "JD01_REL",
+   "cond": "REL",
+   "cls": "JOIN",
+   "scoreable": true,
+   "parse_error": "",
+   "class_flip_hits": 1,
+   "class_flips": 1,
+   "false_pos_unchanged": 0,
+   "exact": true,
+   "n_pred_changes": 1,
+   "think_closed": true,
+   "finish": "eos",
+   "retry_16384": true,
+   "degenerate": false,
+   "thinking_tokens": 9994,
+   "output_tokens": 10123,
+   "latency_s": 1309.14
+  }
+ ]
+}

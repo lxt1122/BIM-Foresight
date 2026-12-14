@@ -1,0 +1,8 @@
+IMPACT CHECKLIST (work through it before you answer):
+1. List the elements the edit changes directly.
+2. For each changed element, use the query tools to find every element and space whose
+   geometry or derived values depend on it; repeat for those until nothing new is added.
+3. For each rule R1-R7, check every instance whose inputs appear in that list.
+4. Do not assume that a check instance is unaffected: decide each one from values you
+   obtained with the tools, recomputed with the post-edit values.
+Then reply in the OUTPUT format above.

@@ -1,0 +1,8 @@
+[
+ {
+  "arm": "P2",
+  "repeats": 2,
+  "note": "generic impact checklist + no-assume (prompts/P2_suffix.txt)",
+  "user_suffix": "\n\nIMPACT CHECKLIST (work through it before you answer):\n1. List the elements the edit changes directly.\n2. For each changed element, use the query tools to find every element and space whose\n   geometry or derived values depend on it; repeat for those until nothing new is added.\n3. For each rule R1-R7, check every instance whose inputs appear in that list.\n4. Do not assume that a check instance is unaffected: decide each one from values you\n   obtained with the tools, recomputed with the post-edit values.\nThen reply in the OUTPUT format above."
+ }
+]

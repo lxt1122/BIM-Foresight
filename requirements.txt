@@ -1,0 +1,6 @@
+ifcopenshell==0.9.0.post1
+numpy==2.5.5
+shapely==2.2.0
+matplotlib==3.11.2
+claude-agent-sdk==0.2.189
+langgraph==1.2.25

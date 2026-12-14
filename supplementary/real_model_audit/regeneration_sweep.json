@@ -1,0 +1,3855 @@
+{
+ "rwth": {
+  "model": "RWTH DigitalHub (SB v1)",
+  "summary": {
+   "walls": 45,
+   "crashed": 0,
+   "regen_errors": 0,
+   "joins_land": 41,
+   "rooms_all_within_5pct": 42,
+   "rooms_ok": 115,
+   "rooms": 120,
+   "others_unchanged": 45,
+   "hosted_all_moved": 45,
+   "hosted_ok": 85,
+   "hosted": 85,
+   "full_pass": 40
+  },
+  "walls": [
+   {
+    "wall": "Basiswand:STB 200:2432834",
+    "id": 100207,
+    "joins": [
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 7,
+    "rooms": 9,
+    "others_changed": 0,
+    "hosted_ok": 12,
+    "hosted": 12,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2546889",
+    "id": 187843,
+    "joins": [
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 8,
+    "rooms": 8,
+    "others_changed": 0,
+    "hosted_ok": 16,
+    "hosted": 16,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2551287",
+    "id": 196961,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 6,
+    "rooms": 6,
+    "others_changed": 0,
+    "hosted_ok": 12,
+    "hosted": 12,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 200:2432742",
+    "id": 100158,
+    "joins": [
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 6,
+    "rooms": 6,
+    "others_changed": 0,
+    "hosted_ok": 10,
+    "hosted": 10,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2551026",
+    "id": 196863,
+    "joins": [
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 5,
+    "rooms": 5,
+    "others_changed": 0,
+    "hosted_ok": 10,
+    "hosted": 10,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2553078",
+    "id": 197794,
+    "joins": [
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2552169",
+    "id": 197353,
+    "joins": [
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2548335",
+    "id": 188186,
+    "joins": [
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATSTART",
+      0.25
+     ],
+     [
+      "ATSTART",
+      "ATSTART",
+      0.25
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2548962",
+    "id": 188333,
+    "joins": [
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 5,
+    "hosted": 5,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2549177",
+    "id": 188424,
+    "joins": [
+     [
+      "ATSTART",
+      "ATSTART",
+      0.15
+     ],
+     [
+      "ATSTART",
+      "ATSTART",
+      0.15
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2548497",
+    "id": 188235,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 200:2435885",
+    "id": 106259,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 200:2435715",
+    "id": 106167,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 200:2423924",
+    "id": 89787,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.2
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.2
+     ],
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 200:2421082",
+    "id": 53014,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.2
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.2
+     ],
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 200:2423937",
+    "id": 90161,
+    "joins": [
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 200:2421240",
+    "id": 61481,
+    "joins": [
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2554081",
+    "id": 198445,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2552933",
+    "id": 197745,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2552638",
+    "id": 197598,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2552560",
+    "id": 197549,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2552457",
+    "id": 197500,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2552368",
+    "id": 197451,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2551962",
+    "id": 197255,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2551882",
+    "id": 197206,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2551808",
+    "id": 197157,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2551710",
+    "id": 197108,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2551590",
+    "id": 197059,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2548592",
+    "id": 188284,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2547958",
+    "id": 188137,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2547895",
+    "id": 188088,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2547839",
+    "id": 188039,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2547726",
+    "id": 187990,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2547640",
+    "id": 187941,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2547526",
+    "id": 187892,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:Metall-Einfachst\u00e4nderwand 2-lagig beplankt  (MW12BF):2546401",
+    "id": 187738,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 250:2433245",
+    "id": 105649,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 250:2433236",
+    "id": 105600,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 250:2433172",
+    "id": 105551,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 250:2433142",
+    "id": 105502,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 250:2433081",
+    "id": 105453,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 200:2423928",
+    "id": 89934,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 250:2423926",
+    "id": 89836,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 200:2421086",
+    "id": 53161,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Basiswand:STB 250:2421084",
+    "id": 53063,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   }
+  ]
+ },
+ "dcr": {
+  "model": "DCR LOD300 Arch",
+  "summary": {
+   "walls": 20,
+   "crashed": 0,
+   "regen_errors": 0,
+   "joins_land": 20,
+   "rooms_all_within_5pct": 20,
+   "rooms_ok": 63,
+   "rooms": 63,
+   "others_unchanged": 20,
+   "hosted_all_moved": 20,
+   "hosted_ok": 54,
+   "hosted": 54,
+   "full_pass": 20
+  },
+  "walls": [
+   {
+    "wall": "Wall",
+    "id": 4810006,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 3587868,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 2788930,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 1999116,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 1201950,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 403258,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 17144,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 3030893,
+    "joins": [
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 3030222,
+    "joins": [
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 2231821,
+    "joins": [
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 2231150,
+    "joins": [
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 1401201,
+    "joins": [
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 1400530,
+    "joins": [
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 642826,
+    "joins": [
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 642155,
+    "joins": [
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 111168,
+    "joins": [
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 4810337,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 3588137,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 2789199,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wall",
+    "id": 1999385,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   }
+  ]
+ },
+ "tuwien": {
+  "model": "TU Wien escape-route",
+  "summary": {
+   "walls": 72,
+   "crashed": 0,
+   "regen_errors": 0,
+   "joins_land": 72,
+   "rooms_all_within_5pct": 51,
+   "rooms_ok": 166,
+   "rooms": 192,
+   "others_unchanged": 70,
+   "hosted_all_moved": 72,
+   "hosted_ok": 74,
+   "hosted": 74,
+   "full_pass": 51
+  },
+  "walls": [
+   {
+    "wall": "Wand-002",
+    "id": 118522,
+    "joins": [
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 7,
+    "rooms": 7,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 181932,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 127702,
+    "joins": [
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 271209,
+    "joins": [
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 193392,
+    "joins": [
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 64225,
+    "joins": [
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 264523,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 270752,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 192935,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 63768,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 267428,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 189386,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 54861,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-003",
+    "id": 196766,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 189843,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-003",
+    "id": 76848,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 57980,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 269113,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 267885,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 191296,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 183124,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 126065,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 62091,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 4,
+    "hosted": 4,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-003",
+    "id": 274017,
+    "joins": [
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 269795,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 191978,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 62773,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-008",
+    "id": 21564,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 2,
+    "hosted": 2,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-003",
+    "id": 196963,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 5,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-003",
+    "id": 79698,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 5,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-003",
+    "id": 274214,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 271765,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 193948,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 67435,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 268790,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 0,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 190973,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 0,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 61767,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 0,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-004",
+    "id": 25720,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATPATH",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 4,
+    "rooms": 4,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-010",
+    "id": 14358,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-011",
+    "id": 10441,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 3,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-004",
+    "id": 279074,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-004",
+    "id": 276328,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 268566,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-004",
+    "id": 266980,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 265926,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-006",
+    "id": 262155,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-013",
+    "id": 201194,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 1,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-004",
+    "id": 200580,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 200184,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 190525,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-004",
+    "id": 188938,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-006",
+    "id": 188766,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-004",
+    "id": 183621,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 182614,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-006",
+    "id": 129803,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 129354,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-004",
+    "id": 116112,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-013",
+    "id": 115818,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 1,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-004",
+    "id": 93149,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 92752,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 61543,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 61319,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-004",
+    "id": 54160,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-008",
+    "id": 26455,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-009",
+    "id": 25218,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.0
+     ],
+     [
+      "ATEND",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-006",
+    "id": 362521,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.0
+     ]
+    ],
+    "rooms_ok": 0,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-013",
+    "id": 266150,
+    "joins": [
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-006",
+    "id": 200408,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-012",
+    "id": 190749,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 0,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-013",
+    "id": 182838,
+    "joins": [
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-013",
+    "id": 129068,
+    "joins": [
+     [
+      "ATEND",
+      "ATEND",
+      0.0
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "Wand-006",
+    "id": 92976,
+    "joins": [
+     [
+      "ATSTART",
+      "ATPATH",
+      0.0
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   }
+  ]
+ },
+ "schep": {
+  "model": "Schependomlaan",
+  "summary": {
+   "walls": 9,
+   "crashed": 0,
+   "regen_errors": 0,
+   "joins_land": 0,
+   "rooms_all_within_5pct": 4,
+   "rooms_ok": 12,
+   "rooms": 19,
+   "others_unchanged": 9,
+   "hosted_all_moved": 9,
+   "hosted_ok": 0,
+   "hosted": 0,
+   "full_pass": 0
+  },
+  "walls": [
+   {
+    "wall": "separatiewand",
+    "id": 228854,
+    "joins": [
+     [
+      "ATPATH",
+      "ATPATH",
+      0.0345
+     ]
+    ],
+    "rooms_ok": 0,
+    "rooms": 3,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "separatiewand",
+    "id": 582791,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.2
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "separatiewand",
+    "id": 582514,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.2
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "separatiewand",
+    "id": 582304,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.2
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "separatiewand",
+    "id": 551661,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.2
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "separatiewand",
+    "id": 533830,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.2
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "separatiewand",
+    "id": 533420,
+    "joins": [
+     [
+      "ATEND",
+      "ATSTART",
+      0.2
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "separatiewand",
+    "id": 306300,
+    "joins": [
+     [
+      "ATSTART",
+      "ATEND",
+      0.2
+     ]
+    ],
+    "rooms_ok": 2,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   },
+   {
+    "wall": "separatiewand",
+    "id": 303071,
+    "joins": [
+     [
+      "ATPATH",
+      "ATPATH",
+      0.05
+     ]
+    ],
+    "rooms_ok": 1,
+    "rooms": 2,
+    "others_changed": 0,
+    "hosted_ok": 0,
+    "hosted": 0,
+    "regen_errors": 0
+   }
+  ]
+ }
+}

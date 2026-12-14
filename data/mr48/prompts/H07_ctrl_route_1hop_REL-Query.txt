@@ -1,0 +1,52 @@
+TASK: The edit below will be applied to the IFC building model behind the query tools. Predict which automated check instances change status because of the edit (pass -> fail, fail -> pass). The model itself is not shown here: inspect the pre-edit model with the query tools.
+
+RULES CHECKED:
+R1 door_width: every door has OverallWidth >= 0.85 m.
+R2 opening_fit: every door/window must sit inside ONE clear segment of its host wall (a segment is bounded by the wall's end faces and by the faces of walls joined to it), keep >= 0.1 m from both segment ends and from any other opening in the same wall, and sill + height <= wall height - 0.2 m.
+R3 corridor_width: every corridor has clear width (smaller clear dimension) >= 1.12 m.
+R4 room_area: every room has net floor area >= 6.5 m^2.
+R5 window_ratio: for every room, total window area (width x height) of windows in the room's EXTERNAL bounding walls for which the opening's centre, measured along its host wall's axis, lies within the room's clear extent along that axis, divided by the room floor area, >= 0.08.
+R6 egress: every room has at least one door in a wall it shares with a corridor, where the opening's centre, measured along its host wall's axis, lies within the room's clear extent along that axis.
+R7 route_distance: EVERY room (IfcSpace with ObjectType ROOM) is checked for route_distance; corridors (ObjectType CORRIDOR) are not. A room's egress door is the door in the boundary wall that the room shares with a corridor, where the opening's centre, measured along its host wall's axis, lies within the room's clear extent along that axis; the route runs to that corridor. P is the door midpoint: along the door's host wall axis P is the centre of the door, (start + end) / 2; across the axis P lies on the host wall's centreline (for a host wall running along x: P_x = door centre, P_y = wall centreline y). From P the route runs perpendicular to the corridor's long axis to the corridor centreline c_y = (corridor clear y_min + corridor clear y_max) / 2, then along the centreline to the corridor's east-end inner face at x = corridor clear x_max (the exit anchor). Route length L = |P_y - c_y| + |corridor clear x_max - P_x|. The check passes iff L <= 8.0 m.
+
+CHECK INSTANCES: one door_width instance per door; one opening_fit instance per door and per window;
+one corridor_width instance per corridor; one room_area, one window_ratio, one egress and one route_distance
+instance per room. A check id is "<family>:<subject id>" (subject = the door/window for door_width and opening_fit,
+the space for all other families; subject id = the element id used by the query tools). There is no check inventory
+in this task: the pre-existing FAILING check instances, if any, are listed by get_building_summary, and every other
+check instance currently passes.
+
+OPERATION SEMANTICS (all coordinates in metres, world frame):
+  move_element(element, dx, dy): a wall moves only perpendicular to its axis (the along-axis component is ignored).
+      A door/window moves only along the axis of the wall it sits in (the perpendicular component is ignored).
+  set_dimension(element, name, value): door/window width, height, or (windows only) sill. When the width changes the
+      opening's start coordinate (its lower end along the wall axis) stays fixed and the opening grows or shrinks at
+      its upper end. Walls: thickness or height.
+  create_opening(host, kind, start, width, height, sill): adds a door or window to wall `host`; `start` is the
+      WORLD coordinate along that wall's axis where the new opening begins.
+  delete_opening(element): removes the door/window and its opening.
+All operations of the edit are applied first, in the listed order; the model is then regenerated once.
+REGENERATION (the single regeneration after all operations):
+  - When a wall moves perpendicular to its axis, the doors/windows hosted in it move with it; their offset along the
+      wall axis is unchanged.
+  - Wall end points are re-solved from the wall joins: a wall whose start or end is joined to another wall starts /
+      ends on that wall's centreline, so it stretches or shrinks when that wall moves; the doors/windows hosted in
+      such a wall keep their world coordinate along its axis.
+  - Every room / corridor clear extent is bounded by the inner faces of its four bounding walls (wall centreline
+      +/- thickness / 2); net floor area = clear x-extent x clear y-extent.
+  - Nothing else moves; in particular no door/window is shifted to stay inside a room or a wall segment.
+
+EDIT (frozen action list, applied in this order):
+{"op": "move_element", "element": "W29", "dx": 0.0, "dy": 0.2}
+
+QUERY TOOLS (every tool returns the PRE-EDIT model as JSON; element ids such as W01 are arbitrary labels; coordinates in metres, world frame, 4 decimals):
+  - get_building_summary(): storeys, element counts per IFC class, pre-existing FAILING check issues
+  - list_elements(ifc_class=None, storey=None, limit=50, offset=0): paged element ids, optional IFC class / storey filter
+  - query_spatial_box(xmin, ymin, zmin, xmax, ymax, zmax, ifc_class=None, limit=50, offset=0): paged element ids whose bounding box intersects a 3D box
+  - get_elements(element_ids): full geometry and attributes of up to 50 elements
+  - get_related_elements(element_ids, rel_types=None, limit=50, offset=0): native IFC relationships (one hop) of up to 50 elements, grouped by source element; for space boundaries, `description` is the side of the space on which the wall lies (N, S, E or W)
+
+OUTPUT: when you have finished querying, reply with ONE JSON object and nothing else:
+{"notes": "<at most 3 short sentences>", "changed_checks": ["<family>:<subject id>", ...]}
+List EVERY check instance whose pass/fail status after the edit differs from its status before the edit. Check
+instances you do not list are taken as UNCHANGED. If you predict that nothing changes, return "changed_checks": [].

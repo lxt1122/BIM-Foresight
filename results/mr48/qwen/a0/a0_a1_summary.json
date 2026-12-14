@@ -1,0 +1,865 @@
+{
+ "policy": "ITT",
+ "primary": true,
+ "policy_label": "ITT (primary): every scheduled attempt counts; an unscoreable attempt is an empty contribution (a miss on damaging items, no FP on controls); tokens of all attempts count",
+ "arm": "A0",
+ "n_items": 64,
+ "n_episodes": 320,
+ "n_items_by_n_repeats": {
+  "5": 64
+ },
+ "n_unscoreable": 6,
+ "unanswered": {
+  "arm": "A0",
+  "repeats": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "n_scheduled": 320,
+  "n_unanswered": 6,
+  "rate": 0.0187,
+  "by_role": {
+   "control": {
+    "n_scheduled": 80,
+    "n_unanswered": 2,
+    "rate": 0.025
+   },
+   "damaging": {
+    "n_scheduled": 240,
+    "n_unanswered": 4,
+    "rate": 0.0167
+   }
+  },
+  "by_repeat": {
+   "1": {
+    "n_scheduled": 64,
+    "n_unanswered": 1,
+    "rate": 0.0156
+   },
+   "2": {
+    "n_scheduled": 64,
+    "n_unanswered": 2,
+    "rate": 0.0312
+   },
+   "3": {
+    "n_scheduled": 64,
+    "n_unanswered": 1,
+    "rate": 0.0156
+   },
+   "4": {
+    "n_scheduled": 64,
+    "n_unanswered": 0,
+    "rate": 0.0
+   },
+   "5": {
+    "n_scheduled": 64,
+    "n_unanswered": 2,
+    "rate": 0.0312
+   }
+  }
+ },
+ "ignored_rows_by_arm": {},
+ "a0_mean_tokens_per_item": 212563,
+ "A1_x_tokens_by_k": {
+  "1": 212563,
+  "2": 425127,
+  "3": 637690,
+  "4": 850253,
+  "5": 1062817
+ },
+ "A1_by_k": {
+  "1": {
+   "primary (beyond 1 hop: route_2hop + route_far)": {
+    "n_items": 16,
+    "miss_episode_rate": 0.45,
+    "ci95": [
+     0.287,
+     0.613
+    ],
+    "item_mean_flip_miss_share": 0.45,
+    "ci95_item_mean_flip_miss_share": [
+     0.287,
+     0.613
+    ],
+    "n_truth_flips": 32,
+    "expected_missed_flips": 10.8,
+    "flip_miss_rate_pooled": 0.3375,
+    "ci95_flip_pooled": [
+     0.206,
+     0.5
+    ],
+    "tokens_mean": 322618,
+    "unanswered_episode_rate": 0.038,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 322618
+   },
+   "1-hop": {
+    "n_items": 24,
+    "miss_episode_rate": 0.008,
+    "ci95": [
+     0,
+     0.025
+    ],
+    "item_mean_flip_miss_share": 0.008,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.025
+    ],
+    "n_truth_flips": 24,
+    "expected_missed_flips": 0.2,
+    "flip_miss_rate_pooled": 0.0083,
+    "ci95_flip_pooled": [
+     0.0,
+     0.025
+    ],
+    "tokens_mean": 159826,
+    "unanswered_episode_rate": 0,
+    "ci95_unanswered": [
+     0,
+     0
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 159826
+   },
+   "1-hop connected": {
+    "n_items": 8,
+    "miss_episode_rate": 0.1,
+    "ci95": [
+     0.025,
+     0.2
+    ],
+    "item_mean_flip_miss_share": 0.1,
+    "ci95_item_mean_flip_miss_share": [
+     0.025,
+     0.2
+    ],
+    "n_truth_flips": 8,
+    "expected_missed_flips": 0.8,
+    "flip_miss_rate_pooled": 0.1,
+    "ci95_flip_pooled": [
+     0.025,
+     0.2
+    ],
+    "tokens_mean": 144346,
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 144346
+   },
+   "2-hop across corridor": {
+    "n_items": 8,
+    "miss_episode_rate": 0.675,
+    "ci95": [
+     0.5,
+     0.85
+    ],
+    "item_mean_flip_miss_share": 0.675,
+    "ci95_item_mean_flip_miss_share": [
+     0.5,
+     0.85
+    ],
+    "n_truth_flips": 8,
+    "expected_missed_flips": 5.4,
+    "flip_miss_rate_pooled": 0.675,
+    "ci95_flip_pooled": [
+     0.5,
+     0.85
+    ],
+    "tokens_mean": 163465,
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 163465
+   },
+   "remote": {
+    "n_items": 8,
+    "miss_episode_rate": 0.225,
+    "ci95": [
+     0.075,
+     0.375
+    ],
+    "item_mean_flip_miss_share": 0.225,
+    "ci95_item_mean_flip_miss_share": [
+     0.075,
+     0.375
+    ],
+    "n_truth_flips": 24,
+    "expected_missed_flips": 5.4,
+    "flip_miss_rate_pooled": 0.225,
+    "ci95_flip_pooled": [
+     0.075,
+     0.375
+    ],
+    "tokens_mean": 481771,
+    "unanswered_episode_rate": 0.05,
+    "ci95_unanswered": [
+     0,
+     0.125
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 481771
+   },
+   "controls": {
+    "n_items": 16,
+    "fp_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.062
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 215723,
+    "tokens_mean": 215723
+   }
+  },
+  "2": {
+   "primary (beyond 1 hop: route_2hop + route_far)": {
+    "n_items": 16,
+    "miss_episode_rate": 0.275,
+    "ci95": [
+     0.119,
+     0.456
+    ],
+    "item_mean_flip_miss_share": 0.275,
+    "ci95_item_mean_flip_miss_share": [
+     0.119,
+     0.456
+    ],
+    "n_truth_flips": 32,
+    "expected_missed_flips": 5.4,
+    "flip_miss_rate_pooled": 0.1688,
+    "ci95_flip_pooled": [
+     0.072,
+     0.307
+    ],
+    "tokens_mean": 645237,
+    "unanswered_episode_rate": 0.038,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 645237
+   },
+   "1-hop": {
+    "n_items": 24,
+    "miss_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "item_mean_flip_miss_share": 0.0,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.0
+    ],
+    "n_truth_flips": 24,
+    "expected_missed_flips": 0,
+    "flip_miss_rate_pooled": 0.0,
+    "ci95_flip_pooled": [
+     0.0,
+     0.0
+    ],
+    "tokens_mean": 319652,
+    "unanswered_episode_rate": 0,
+    "ci95_unanswered": [
+     0,
+     0
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 319652
+   },
+   "1-hop connected": {
+    "n_items": 8,
+    "miss_episode_rate": 0.013,
+    "ci95": [
+     0,
+     0.038
+    ],
+    "item_mean_flip_miss_share": 0.013,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.038
+    ],
+    "n_truth_flips": 8,
+    "expected_missed_flips": 0.1,
+    "flip_miss_rate_pooled": 0.0125,
+    "ci95_flip_pooled": [
+     0.0,
+     0.038
+    ],
+    "tokens_mean": 288693,
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 288693
+   },
+   "2-hop across corridor": {
+    "n_items": 8,
+    "miss_episode_rate": 0.487,
+    "ci95": [
+     0.237,
+     0.738
+    ],
+    "item_mean_flip_miss_share": 0.487,
+    "ci95_item_mean_flip_miss_share": [
+     0.237,
+     0.738
+    ],
+    "n_truth_flips": 8,
+    "expected_missed_flips": 3.9,
+    "flip_miss_rate_pooled": 0.4875,
+    "ci95_flip_pooled": [
+     0.238,
+     0.738
+    ],
+    "tokens_mean": 326931,
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 326931
+   },
+   "remote": {
+    "n_items": 8,
+    "miss_episode_rate": 0.062,
+    "ci95": [
+     0.013,
+     0.138
+    ],
+    "item_mean_flip_miss_share": 0.062,
+    "ci95_item_mean_flip_miss_share": [
+     0.013,
+     0.138
+    ],
+    "n_truth_flips": 24,
+    "expected_missed_flips": 1.5,
+    "flip_miss_rate_pooled": 0.0625,
+    "ci95_flip_pooled": [
+     0.012,
+     0.137
+    ],
+    "tokens_mean": 963543,
+    "unanswered_episode_rate": 0.05,
+    "ci95_unanswered": [
+     0,
+     0.125
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 963543
+   },
+   "controls": {
+    "n_items": 16,
+    "fp_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.062
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 431445,
+    "tokens_mean": 431445
+   }
+  },
+  "3": {
+   "primary (beyond 1 hop: route_2hop + route_far)": {
+    "n_items": 16,
+    "miss_episode_rate": 0.194,
+    "ci95": [
+     0.05,
+     0.369
+    ],
+    "item_mean_flip_miss_share": 0.194,
+    "ci95_item_mean_flip_miss_share": [
+     0.05,
+     0.369
+    ],
+    "n_truth_flips": 32,
+    "expected_missed_flips": 3.3,
+    "flip_miss_rate_pooled": 0.1031,
+    "ci95_flip_pooled": [
+     0.026,
+     0.229
+    ],
+    "tokens_mean": 967855,
+    "unanswered_episode_rate": 0.038,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 967855
+   },
+   "1-hop": {
+    "n_items": 24,
+    "miss_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "item_mean_flip_miss_share": 0.0,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.0
+    ],
+    "n_truth_flips": 24,
+    "expected_missed_flips": 0,
+    "flip_miss_rate_pooled": 0.0,
+    "ci95_flip_pooled": [
+     0.0,
+     0.0
+    ],
+    "tokens_mean": 479479,
+    "unanswered_episode_rate": 0,
+    "ci95_unanswered": [
+     0,
+     0
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 479479
+   },
+   "1-hop connected": {
+    "n_items": 8,
+    "miss_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "item_mean_flip_miss_share": 0.0,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.0
+    ],
+    "n_truth_flips": 8,
+    "expected_missed_flips": 0,
+    "flip_miss_rate_pooled": 0.0,
+    "ci95_flip_pooled": [
+     0.0,
+     0.0
+    ],
+    "tokens_mean": 433039,
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 433039
+   },
+   "2-hop across corridor": {
+    "n_items": 8,
+    "miss_episode_rate": 0.375,
+    "ci95": [
+     0.113,
+     0.662
+    ],
+    "item_mean_flip_miss_share": 0.375,
+    "ci95_item_mean_flip_miss_share": [
+     0.113,
+     0.662
+    ],
+    "n_truth_flips": 8,
+    "expected_missed_flips": 3.0,
+    "flip_miss_rate_pooled": 0.375,
+    "ci95_flip_pooled": [
+     0.113,
+     0.663
+    ],
+    "tokens_mean": 490396,
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 490396
+   },
+   "remote": {
+    "n_items": 8,
+    "miss_episode_rate": 0.013,
+    "ci95": [
+     0,
+     0.038
+    ],
+    "item_mean_flip_miss_share": 0.013,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.038
+    ],
+    "n_truth_flips": 24,
+    "expected_missed_flips": 0.3,
+    "flip_miss_rate_pooled": 0.0125,
+    "ci95_flip_pooled": [
+     0.0,
+     0.037
+    ],
+    "tokens_mean": 1445314,
+    "unanswered_episode_rate": 0.05,
+    "ci95_unanswered": [
+     0,
+     0.125
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 1445314
+   },
+   "controls": {
+    "n_items": 16,
+    "fp_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.062
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 647168,
+    "tokens_mean": 647168
+   }
+  },
+  "4": {
+   "primary (beyond 1 hop: route_2hop + route_far)": {
+    "n_items": 16,
+    "miss_episode_rate": 0.15,
+    "ci95": [
+     0.013,
+     0.325
+    ],
+    "item_mean_flip_miss_share": 0.15,
+    "ci95_item_mean_flip_miss_share": [
+     0.013,
+     0.325
+    ],
+    "n_truth_flips": 32,
+    "expected_missed_flips": 2.4,
+    "flip_miss_rate_pooled": 0.075,
+    "ci95_flip_pooled": [
+     0.006,
+     0.2
+    ],
+    "tokens_mean": 1290474,
+    "unanswered_episode_rate": 0.038,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 1290474
+   },
+   "1-hop": {
+    "n_items": 24,
+    "miss_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "item_mean_flip_miss_share": 0.0,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.0
+    ],
+    "n_truth_flips": 24,
+    "expected_missed_flips": 0,
+    "flip_miss_rate_pooled": 0.0,
+    "ci95_flip_pooled": [
+     0.0,
+     0.0
+    ],
+    "tokens_mean": 639305,
+    "unanswered_episode_rate": 0,
+    "ci95_unanswered": [
+     0,
+     0
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 639305
+   },
+   "1-hop connected": {
+    "n_items": 8,
+    "miss_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "item_mean_flip_miss_share": 0.0,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.0
+    ],
+    "n_truth_flips": 8,
+    "expected_missed_flips": 0,
+    "flip_miss_rate_pooled": 0.0,
+    "ci95_flip_pooled": [
+     0.0,
+     0.0
+    ],
+    "tokens_mean": 577385,
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 577385
+   },
+   "2-hop across corridor": {
+    "n_items": 8,
+    "miss_episode_rate": 0.3,
+    "ci95": [
+     0.05,
+     0.625
+    ],
+    "item_mean_flip_miss_share": 0.3,
+    "ci95_item_mean_flip_miss_share": [
+     0.05,
+     0.625
+    ],
+    "n_truth_flips": 8,
+    "expected_missed_flips": 2.4,
+    "flip_miss_rate_pooled": 0.3,
+    "ci95_flip_pooled": [
+     0.05,
+     0.625
+    ],
+    "tokens_mean": 653862,
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 653862
+   },
+   "remote": {
+    "n_items": 8,
+    "miss_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "item_mean_flip_miss_share": 0.0,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.0
+    ],
+    "n_truth_flips": 24,
+    "expected_missed_flips": 0,
+    "flip_miss_rate_pooled": 0.0,
+    "ci95_flip_pooled": [
+     0.0,
+     0.0
+    ],
+    "tokens_mean": 1927086,
+    "unanswered_episode_rate": 0.05,
+    "ci95_unanswered": [
+     0,
+     0.125
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 1927086
+   },
+   "controls": {
+    "n_items": 16,
+    "fp_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.062
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 862890,
+    "tokens_mean": 862890
+   }
+  },
+  "5": {
+   "primary (beyond 1 hop: route_2hop + route_far)": {
+    "n_items": 16,
+    "miss_episode_rate": 0.125,
+    "ci95": [
+     0,
+     0.312
+    ],
+    "item_mean_flip_miss_share": 0.125,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.312
+    ],
+    "n_truth_flips": 32,
+    "expected_missed_flips": 2,
+    "flip_miss_rate_pooled": 0.0625,
+    "ci95_flip_pooled": [
+     0.0,
+     0.179
+    ],
+    "tokens_mean": 1613092,
+    "unanswered_episode_rate": 0.038,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 1613092
+   },
+   "1-hop": {
+    "n_items": 24,
+    "miss_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "item_mean_flip_miss_share": 0.0,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.0
+    ],
+    "n_truth_flips": 24,
+    "expected_missed_flips": 0,
+    "flip_miss_rate_pooled": 0.0,
+    "ci95_flip_pooled": [
+     0.0,
+     0.0
+    ],
+    "tokens_mean": 799131,
+    "unanswered_episode_rate": 0,
+    "ci95_unanswered": [
+     0,
+     0
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 799131
+   },
+   "1-hop connected": {
+    "n_items": 8,
+    "miss_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "item_mean_flip_miss_share": 0.0,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.0
+    ],
+    "n_truth_flips": 8,
+    "expected_missed_flips": 0,
+    "flip_miss_rate_pooled": 0.0,
+    "ci95_flip_pooled": [
+     0.0,
+     0.0
+    ],
+    "tokens_mean": 721732,
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 721732
+   },
+   "2-hop across corridor": {
+    "n_items": 8,
+    "miss_episode_rate": 0.25,
+    "ci95": [
+     0,
+     0.625
+    ],
+    "item_mean_flip_miss_share": 0.25,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.625
+    ],
+    "n_truth_flips": 8,
+    "expected_missed_flips": 2,
+    "flip_miss_rate_pooled": 0.25,
+    "ci95_flip_pooled": [
+     0.0,
+     0.625
+    ],
+    "tokens_mean": 817327,
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.075
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 817327
+   },
+   "remote": {
+    "n_items": 8,
+    "miss_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "item_mean_flip_miss_share": 0.0,
+    "ci95_item_mean_flip_miss_share": [
+     0.0,
+     0.0
+    ],
+    "n_truth_flips": 24,
+    "expected_missed_flips": 0,
+    "flip_miss_rate_pooled": 0.0,
+    "ci95_flip_pooled": [
+     0.0,
+     0.0
+    ],
+    "tokens_mean": 2408857,
+    "unanswered_episode_rate": 0.05,
+    "ci95_unanswered": [
+     0,
+     0.125
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 2408857
+   },
+   "controls": {
+    "n_items": 16,
+    "fp_episode_rate": 0,
+    "ci95": [
+     0,
+     0
+    ],
+    "unanswered_episode_rate": 0.025,
+    "ci95_unanswered": [
+     0,
+     0.062
+    ],
+    "n_items_r_lt_k": 0,
+    "x_tokens": 1078613,
+    "tokens_mean": 1078613
+   }
+  }
+ }
+}

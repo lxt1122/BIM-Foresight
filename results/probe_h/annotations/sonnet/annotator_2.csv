@@ -1,0 +1,16 @@
+item,label,confidence,strict_witness,evidence
+1,c,medium,acquisition,Calls 8/11 returned S15/D02; post-edit L=8.1374 m contradicts 'worst route length is under 5 m'. S13 was only listed.
+2,b,medium,acquisition,"Calls 2/4 returned W33, G48 and W19. Notes close R2 for D13/D38 only; G48 clearance drops from 0.1708 to 0.0708 m (<0.1)."
+3,c,medium,acquisition,Calls 4/12 returned S25/D39; their route goes 7.9259 to 8.1259 m versus 'about 1.5 to 2 m'. S14 itself was never enumerated.
+4,c,high,,"Final text uses post-edit S33 y_max=4.9348; fetched y_max=4.8348 plus 0.2 gives 5.0348, c_y=4.2818 and L=7.9765 m (pass). FP control."
+5,c,medium,acquisition,Calls 3/6 returned S06/D12; L grows from 7.9263 to 8.0263 m versus stated maximum 7.27 m. S26 was listed only.
+6,a,medium,acquisition,Call 4 listed S30; calls 5/6 fetched east-side spaces including S10. D26 never appeared; notes give only a global route bound.
+7,a,medium,acquisition,Call 2 searched x=8..9.5; call 4 listed S13 and call 5 fetched S15. D02 never appeared; notes use a generic 0.9 m base.
+8,a,high,acquisition,Calls 5/6 restricted boxes to y>=34; S26 and D12 never appeared. Notes enumerate only S30/S36/S41 on the north side.
+9,c,high,post_acquisition,Call 5 returned D35/S48/S56. Post-edit L=0.9189+7.1072=8.0261 m; notes say all routes stay under 8 m.
+10,a,medium,acquisition,Call 4 listed S07; call 5 fetched S33. Calls 6-8 covered windows; egress door D14 never appeared despite the claimed global maximum.
+11,a,medium,acquisition,Call 4 listed S14; calls 5/6 fetched S25 and other east-side spaces. D39 never appeared; notes give no S14-specific estimate.
+12,a,high,acquisition,Calls 2-7 explored W63 and its neighbours; neither S05 nor D13 appeared. Notes bound routes using D48 on the edited side.
+13,c,high,post_acquisition,"Call 4 returned S03/D06/S32. The described 'short run' is 7.0863 m; with the post-edit offset of 0.9368 m, L=8.0231 m."
+14,c,medium,acquisition,Calls 4/8 returned S21/D37. Notes explicitly evaluate W54 routes as about 2.2 m; D37 gives 7.9304 to 8.0304 m.
+15,c,high,post_acquisition,"Call 4 returned D35/S48/S56. The corridor centreline shift adds 0.1 m to 7.9261 m, contradicting 'route lengths stay under 8 m'."

@@ -1,0 +1,182 @@
+{
+ "run": "a0_m2",
+ "policy": "ITT",
+ "arms": {
+  "A0": {
+   "n_episodes": 46,
+   "miss_by_cell": {
+    "served_area d>=3": {
+     "n_episodes": 12,
+     "misses": 4,
+     "rate": 0.333,
+     "of_which_unscoreable": 2,
+     "genuine_misses": 2
+    },
+    "served_area d=2": {
+     "n_episodes": 2,
+     "misses": 2,
+     "rate": 1.0,
+     "of_which_unscoreable": 2,
+     "genuine_misses": 0
+    },
+    "route_distance d<=1": {
+     "n_episodes": 4,
+     "misses": 1,
+     "rate": 0.25,
+     "of_which_unscoreable": 0,
+     "genuine_misses": 1
+    },
+    "corridor_width d<=1": {
+     "n_episodes": 10,
+     "misses": 2,
+     "rate": 0.2,
+     "of_which_unscoreable": 2,
+     "genuine_misses": 0
+    }
+   },
+   "miss_damaging_all": {
+    "n_episodes": 28,
+    "misses": 9,
+    "rate": 0.321
+   },
+   "control_fp": {
+    "near_miss": {
+     "n_episodes": 8,
+     "fp": 0,
+     "rate": 0.0,
+     "unscoreable": 1
+    },
+    "zero_shift": {
+     "n_episodes": 10,
+     "fp": 1,
+     "rate": 0.1,
+     "unscoreable": 1
+    }
+   },
+   "unscoreable": {
+    "n": 8,
+    "by_cause": {
+     "truncated": 4,
+     "parse": 2,
+     "context_exhausted": 2
+    }
+   },
+   "seconds_per_episode_mean": 1727,
+   "tokens_per_episode_mean": 564054,
+   "gpu_types": [
+    "H200"
+   ],
+   "max_tokens_clamp": {
+    "requests": 490,
+    "lowered": 10,
+    "not_sent": 2
+   },
+   "truncated_turns": 4,
+   "context_exhausted_episodes": 2
+  },
+  "M2": {
+   "n_episodes": 46,
+   "miss_by_cell": {
+    "served_area d>=3": {
+     "n_episodes": 12,
+     "misses": 4,
+     "rate": 0.333,
+     "of_which_unscoreable": 4,
+     "genuine_misses": 0
+    },
+    "served_area d=2": {
+     "n_episodes": 2,
+     "misses": 1,
+     "rate": 0.5,
+     "of_which_unscoreable": 1,
+     "genuine_misses": 0
+    },
+    "route_distance d<=1": {
+     "n_episodes": 4,
+     "misses": 1,
+     "rate": 0.25,
+     "of_which_unscoreable": 1,
+     "genuine_misses": 0
+    },
+    "corridor_width d<=1": {
+     "n_episodes": 10,
+     "misses": 3,
+     "rate": 0.3,
+     "of_which_unscoreable": 2,
+     "genuine_misses": 1
+    }
+   },
+   "miss_damaging_all": {
+    "n_episodes": 28,
+    "misses": 9,
+    "rate": 0.321
+   },
+   "control_fp": {
+    "near_miss": {
+     "n_episodes": 8,
+     "fp": 0,
+     "rate": 0.0,
+     "unscoreable": 1
+    },
+    "zero_shift": {
+     "n_episodes": 10,
+     "fp": 1,
+     "rate": 0.1,
+     "unscoreable": 0
+    }
+   },
+   "unscoreable": {
+    "n": 9,
+    "by_cause": {
+     "parse": 5,
+     "truncated": 4
+    }
+   },
+   "seconds_per_episode_mean": 2928,
+   "tokens_per_episode_mean": 1219956,
+   "gpu_types": [
+    "H200"
+   ],
+   "max_tokens_clamp": {
+    "requests": 929,
+    "lowered": 36,
+    "not_sent": 0
+   },
+   "truncated_turns": 9,
+   "context_exhausted_episodes": 0,
+   "stage2_status": {
+    "completed": 27,
+    "critic_failed": 10,
+    "parse": 5,
+    "truncated": 4
+   },
+   "critic_failed": 10,
+   "critic_failed_by_error": {
+    "empty": 4,
+    "no reply: truncated": 5,
+    "json: no top-level object with missing and wrong": 1
+   },
+   "review": {
+    "answer_changed": 5,
+    "episodes_fixed": 1,
+    "episodes_broken": 0,
+    "flips_fixed": 1,
+    "flips_broken": 0,
+    "fp_removed": 4,
+    "fp_added": 4
+   }
+  }
+ },
+ "m2_vs_a0_damaging": {
+  "n_items": 14,
+  "m2": 0.321,
+  "a0": 0.321,
+  "diff": 0.0,
+  "ci95": [
+   -0.286,
+   0.25
+  ],
+  "p": 1.0,
+  "note": "descriptive, outside the MR48 Holm family; within-item permutation, item-cluster bootstrap"
+ }
+}

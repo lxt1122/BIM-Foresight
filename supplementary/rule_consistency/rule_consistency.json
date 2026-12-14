@@ -1,0 +1,10 @@
+{
+ "buildings": 12,
+ "rooms": 576,
+ "baseline_failing_checks": 0,
+ "r5_r6_mismatches": 0,
+ "earlier_wording_egress_fails": 576,
+ "earlier_wording_window_ratio_fails": 576,
+ "r7_room_states": 6144,
+ "r7_mismatches": 0
+}

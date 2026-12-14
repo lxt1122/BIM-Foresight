@@ -1,0 +1,20 @@
+[
+ {
+  "arm": "I1",
+  "repeats": 2,
+  "note": "scope candidates: every check instance whose subject is within 2 native hops of the edited element (pre-edit model), as a per-item prompt suffix (prompts/I_candidates.txt)",
+  "item_suffix": {
+   "file": "data/candidate_lists/candidates_I1.json",
+   "sha256": "54a2a2a493094b865bb3109cf5cdc9eb112dc0df469dcfe2567e349aa0661404"
+  }
+ },
+ {
+  "arm": "I2",
+  "repeats": 2,
+  "note": "compiled rule dependencies: the model's own compiles (prompts/I2_tables_<model>.json), matched on the pre-edit model, as a per-item prompt suffix (prompts/I_candidates.txt)",
+  "item_suffix": {
+   "file": "data/candidate_lists/candidates_I2_sonnet.json",
+   "sha256": "34faca8e31f247ddf8d795d377c15a37dba96c57a81b56e54764c060272e410b"
+  }
+ }
+]

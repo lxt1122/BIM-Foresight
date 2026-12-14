@@ -1,0 +1,122 @@
+{
+ "model": "Schependomlaan",
+ "room_variant": "C_gap_closure+doors_windows",
+ "candidates": 9,
+ "tries": [
+  {
+   "wall": "separatiewand",
+   "regen_errors": []
+  }
+ ],
+ "result": {
+  "model": "Schependomlaan",
+  "joins_added_by_inference": [],
+  "fills_moved_explicitly": [],
+  "repair": {
+   "model": "Schependomlaan",
+   "axis_repointed": 932,
+   "layer_sets_authored": 650,
+   "walls_skipped_no_axis_or_body": 2
+  },
+  "wall": {
+   "name": "separatiewand",
+   "guid": "2Ceuxj28f1jeasNbgQdOxb",
+   "cls": "IfcWall",
+   "layers": 1,
+   "thickness_m": 0.1,
+   "normal": [
+    1.0,
+    0.0
+   ],
+   "axis_A": [
+    [
+     15.749999045000001,
+     13.6245231815
+    ],
+    [
+     15.749999045000001,
+     10.300023181
+    ]
+   ],
+   "axis_B": [
+    [
+     15.949999045,
+     13.6245231815
+    ],
+    [
+     15.949999045,
+     10.300023181
+    ]
+   ],
+   "axis_shift_m": 0.2
+  },
+  "regen_errors": [],
+  "joins": [
+   {
+    "wall": "separatiewand",
+    "on_W": "ATPATH",
+    "on_partner": "ATPATH",
+    "end_to_moved_axis_m": 0.0345,
+    "partner_has_layers": true
+   }
+  ],
+  "rooms_bounding_W": [
+   {
+    "name": "2.10 berging",
+    "bounds_W": true,
+    "shared_len": 1.0035,
+    "expected_dA": -0.2007,
+    "dA": 6.499,
+    "ratio": -32.3811,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 5.7498
+   },
+   {
+    "name": "2.08 badkamer",
+    "bounds_W": true,
+    "shared_len": 3.07,
+    "expected_dA": 0.614,
+    "dA": 6.1273,
+    "ratio": 9.9793,
+    "drift_A_vs_D0": -0.0838,
+    "area_A": 6.1215
+   },
+   {
+    "name": "2.05 gang",
+    "bounds_W": true,
+    "shared_len": 1.1935,
+    "expected_dA": -0.2387,
+    "dA": -0.4032,
+    "ratio": 1.6894,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 6.1531
+   },
+   {
+    "name": "2.03 woonkamer",
+    "bounds_W": true,
+    "shared_len": 0.04,
+    "expected_dA": 0.008,
+    "dA": 0.0,
+    "ratio": 0.0,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 52.0652
+   },
+   {
+    "name": "2.04 keuken",
+    "bounds_W": true,
+    "shared_len": 0.04,
+    "expected_dA": 0.008,
+    "dA": 0.0,
+    "ratio": 0.0,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 52.0652
+   }
+  ],
+  "other_rooms_same_level": {
+   "n": 26,
+   "changed": []
+  },
+  "hosted_moved": []
+ },
+ "seconds": 15.3
+}

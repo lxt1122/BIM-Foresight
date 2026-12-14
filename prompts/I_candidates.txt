@@ -1,0 +1,2 @@
+CANDIDATE CHECK INSTANCES: ids of candidate check instances to verify for this edit, computed from the pre-edit model. Each candidate may or may not change status; inspect the relevant elements with the query tools before answering.
+{candidates}

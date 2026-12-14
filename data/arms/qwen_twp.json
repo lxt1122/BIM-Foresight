@@ -1,0 +1,23 @@
+[
+ {
+  "arm": "A0",
+  "repeats": 2,
+  "request": {
+   "max_tokens": 98304
+  }
+ },
+ {
+  "arm": "M2",
+  "repeats": 2,
+  "note": "fresh-context critic (LangGraph): stage 1 = A0, critic <= 20 turns (prompts/M2_critic.txt), revise >= 10 of the 30 stage-2 turns (prompts/M2_revise.txt)",
+  "request": {
+   "max_tokens": 98304
+  },
+  "graph": "m2",
+  "stage2_turns": 30,
+  "critic_turns": 20,
+  "revise_min_turns": 10,
+  "critic_prompt": "Another analyst answered this task. Their answer is below. You are the reviewer: use the query tools to look for\ncheck instances whose status changes but that are missing from the answer, and for listed instances whose status\ndoes not change. Do not assume the answer is right. Reply with ONE JSON object and nothing else:\n{\"missing\": [\"<family>:<subject id>\", ...], \"wrong\": [\"<family>:<subject id>\", ...], \"notes\": \"<at most 3 short sentences>\"}\nANSWER UNDER REVIEW:\n{answer}\n",
+  "revise_prompt": "A reviewer checked your answer and provided the review below. Check it with the query tools; keep or change your\nanswer as the evidence shows. Then give your final answer in the OUTPUT format above.\nREVIEW:\n{review}\n"
+ }
+]

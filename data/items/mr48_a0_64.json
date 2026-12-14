@@ -1,0 +1,258 @@
+[
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H07_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H05_area_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H12_ctrl_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H04_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H05_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H08_ctrl_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H10_ctrl_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H05_width_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H06_ctrl_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H08_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H01_width_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H08_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H07_ctrl_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H04_ctrl_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H06_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H06_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H02_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H06_width_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H06_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H06_area_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H02_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H03_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H01_area_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H01_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H06_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H05_ctrl_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H07_width_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H05_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H02_ctrl_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H07_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H03_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H04_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H02_ctrl_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H08_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H03_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H02_width_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H09_ctrl_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H03_area_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H08_width_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H03_ctrl_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H01_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H01_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H03_width_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H05_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H05_ctrl_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H04_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H05_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H04_area_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H08_area_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H01_ctrl_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H07_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H03_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H07_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H01_ctrl_opening_conn__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H06_ctrl_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H08_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H01_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H04_width_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H02_route_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H04_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H11_ctrl_route_far__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H07_area_1hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H02_route_2hop__REL-Query__R1"
+ },
+ {
+  "plan": "data/mr48/plan.json",
+  "episode_id": "H02_area_1hop__REL-Query__R1"
+ }
+]

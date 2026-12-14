@@ -1,0 +1,94 @@
+[
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP01_cw_d1__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP13_sa_d3_ctrl__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP09_sa_d3__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP02_rd_d1__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP03_sa_d3__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP12_cw_d1__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP06_sa_d2__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP02_rd_d1_ctrl__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP08_cw_d1__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP05_rd_d1_ctrl__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP06_sa_d2_ctrl__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP07_sa_d3__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP09_sa_d3_ctrl__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP11_sa_d3__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP04_sa_d3_ctrl__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP11_sa_d3_ctrl__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP14_cw_d1__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP13_sa_d3__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP07_sa_d3_ctrl__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP10_cw_d1__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP04_sa_d3__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP05_rd_d1__REL-Query__R1"
+ },
+ {
+  "plan": "data/twp/plan.json",
+  "episode_id": "TWP03_sa_d3_ctrl__REL-Query__R1"
+ }
+]

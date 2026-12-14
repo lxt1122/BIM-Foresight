@@ -1,0 +1,288 @@
+{
+ "dropped_episodes": [
+  "H03_route_2hop__REL-Query__R1__I2__k1",
+  "H04_route_far__REL-Query__R1__A0__k5",
+  "H06_ctrl_route_2hop__REL-Query__R1__I2__k2",
+  "H06_opening_conn__REL-Query__R1__A0__k2",
+  "H06_route_far__REL-Query__R1__I2__k2",
+  "H06_route_far__REL-Query__R1__P1__k2",
+  "H07_route_far__REL-Query__R1__A0__k2",
+  "H08_ctrl_route_2hop__REL-Query__R1__M2__k1",
+  "H11_ctrl_route_far__REL-Query__R1__A0__k5",
+  "H17_ctrl_route_2hop__REL-Query__R1__I2__k1",
+  "H19_route_2hop__REL-Query__R1__P2__k2",
+  "H23_route_2hop__REL-Query__R1__P4__k1",
+  "H24_route_2hop__REL-Query__R1__P1__k2",
+  "H28_route_2hop__REL-Query__R1__P1__k1"
+ ],
+ "dropped_per_run": {
+  "mr48/qwen/a0": 4,
+  "hx/qwen/a0": 0,
+  "mr48/qwen/i1_i2": 4,
+  "mr48/qwen/p1_p2": 4,
+  "mr48/qwen/p4_m2": 2
+ },
+ "policy": "premature-EOS episodes removed (missing, not misses); ITT stays primary",
+ "contrasts": {
+  "P1 vs A0": {
+   "itt": {
+    "diff": -0.009,
+    "ci95": [
+     -0.178,
+     0.159
+    ],
+    "p_holm": 1.0,
+    "supported": false
+   },
+   "sensitivity": {
+    "diff": -0.017,
+    "ci95": [
+     -0.183,
+     0.144
+    ],
+    "p_holm": 0.8987,
+    "supported": false
+   },
+   "verdict_same": true,
+   "diff_shift": -0.008
+  },
+  "P2 vs A0": {
+   "itt": {
+    "diff": -0.087,
+    "ci95": [
+     -0.234,
+     0.075
+    ],
+    "p_holm": 0.8498,
+    "supported": false
+   },
+   "sensitivity": {
+    "diff": -0.08,
+    "ci95": [
+     -0.227,
+     0.081
+    ],
+    "p_holm": 0.7991,
+    "supported": false
+   },
+   "verdict_same": true,
+   "diff_shift": 0.007
+  },
+  "P4 vs A0": {
+   "itt": {
+    "diff": -0.134,
+    "ci95": [
+     -0.263,
+     -0.006
+    ],
+    "p_holm": 0.23,
+    "supported": false
+   },
+   "sensitivity": {
+    "diff": -0.142,
+    "ci95": [
+     -0.27,
+     -0.009
+    ],
+    "p_holm": 0.1772,
+    "supported": false
+   },
+   "verdict_same": true,
+   "diff_shift": -0.008
+  },
+  "M2 vs A0": {
+   "itt": {
+    "diff": -0.338,
+    "ci95": [
+     -0.428,
+     -0.234
+    ],
+    "p_holm": 0.0007,
+    "supported": true
+   },
+   "sensitivity": {
+    "diff": -0.33,
+    "ci95": [
+     -0.42,
+     -0.23
+    ],
+    "p_holm": 0.0007,
+    "supported": true
+   },
+   "verdict_same": true,
+   "diff_shift": 0.008
+  },
+  "I1 vs A0": {
+   "itt": {
+    "diff": -0.056,
+    "ci95": [
+     -0.194,
+     0.078
+    ],
+    "p_holm": 0.8498,
+    "supported": false
+   },
+   "sensitivity": {
+    "diff": -0.048,
+    "ci95": [
+     -0.18,
+     0.086
+    ],
+    "p_holm": 0.8987,
+    "supported": false
+   },
+   "verdict_same": true,
+   "diff_shift": 0.008
+  },
+  "I2 vs A0": {
+   "itt": {
+    "diff": -0.322,
+    "ci95": [
+     -0.447,
+     -0.2
+    ],
+    "p_holm": 0.0007,
+    "supported": true
+   },
+   "sensitivity": {
+    "diff": -0.345,
+    "ci95": [
+     -0.466,
+     -0.23
+    ],
+    "p_holm": 0.0007,
+    "supported": true
+   },
+   "verdict_same": true,
+   "diff_shift": -0.023
+  },
+  "M2 vs P4": {
+   "itt": {
+    "diff": -0.203,
+    "ci95": [
+     -0.328,
+     -0.062
+    ],
+    "p_holm": 0.05,
+    "supported": true
+   },
+   "sensitivity": {
+    "diff": -0.188,
+    "ci95": [
+     -0.328,
+     -0.047
+    ],
+    "p_holm": 0.0775,
+    "supported": false
+   },
+   "verdict_same": false,
+   "diff_shift": 0.015
+  }
+ },
+ "matched_budget": {
+  "P1": {
+   "itt": {
+    "diff": 0.003,
+    "ci95": [
+     -0.165,
+     0.163
+    ]
+   },
+   "sensitivity": {
+    "diff": -0.009,
+    "ci95": [
+     -0.169,
+     0.151
+    ]
+   },
+   "ci_excludes_0_same": true
+  },
+  "P2": {
+   "itt": {
+    "diff": -0.087,
+    "ci95": [
+     -0.234,
+     0.069
+    ]
+   },
+   "sensitivity": {
+    "diff": -0.08,
+    "ci95": [
+     -0.227,
+     0.075
+    ]
+   },
+   "ci_excludes_0_same": true
+  },
+  "P4": {
+   "itt": {
+    "diff": 0.012,
+    "ci95": [
+     -0.11,
+     0.134
+    ]
+   },
+   "sensitivity": {
+    "diff": -0.0,
+    "ci95": [
+     -0.123,
+     0.131
+    ]
+   },
+   "ci_excludes_0_same": true
+  },
+  "M2": {
+   "itt": {
+    "diff": -0.056,
+    "ci95": [
+     -0.151,
+     0.041
+    ]
+   },
+   "sensitivity": {
+    "diff": -0.053,
+    "ci95": [
+     -0.146,
+     0.045
+    ]
+   },
+   "ci_excludes_0_same": true
+  },
+  "I1": {
+   "itt": {
+    "diff": -0.056,
+    "ci95": [
+     -0.188,
+     0.078
+    ]
+   },
+   "sensitivity": {
+    "diff": -0.048,
+    "ci95": [
+     -0.172,
+     0.084
+    ]
+   },
+   "ci_excludes_0_same": true
+  },
+  "I2": {
+   "itt": {
+    "diff": -0.272,
+    "ci95": [
+     -0.392,
+     -0.154
+    ]
+   },
+   "sensitivity": {
+    "diff": -0.295,
+    "ci95": [
+     -0.416,
+     -0.177
+    ]
+   },
+   "ci_excludes_0_same": true
+  }
+ },
+ "all_holm_verdicts_same": false,
+ "all_matched_budget_conclusions_same": true
+}

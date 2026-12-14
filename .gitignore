@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+models/
+runs/
+traces/
+paper/out/
+data/*/prompts_geo_full/

@@ -1,0 +1,369 @@
+{
+ "GEO-Query": {
+  "damaging_episodes": 11,
+  "scoreable_damaging": 11,
+  "genuine_miss_episodes": {
+   "num": 3,
+   "den": 11,
+   "value": 0.2727,
+   "wilson95": [
+    0.0975,
+    0.5656
+   ]
+  },
+  "check_level_recall": {
+   "num": 35,
+   "den": 54,
+   "value": 0.6481,
+   "wilson95": [
+    0.5148,
+    0.7618
+   ]
+  },
+  "edit_level_recall": {
+   "num": 8,
+   "den": 11,
+   "value": 0.7273,
+   "wilson95": [
+    0.4344,
+    0.9025
+   ]
+  },
+  "strict_acq_misses": 16,
+  "lenient_acq_misses": 16,
+  "field_acq_misses": 16,
+  "post_acq_misses": 3,
+  "control_episodes": 3,
+  "control_clean_scoreable": {
+   "num": 3,
+   "den": 3,
+   "value": 1.0,
+   "wilson95": [
+    0.4385,
+    1.0
+   ]
+  },
+  "control_fp_checks": 0,
+  "control_episodes_with_fp": 0,
+  "failures": {
+   "turn_ceiling": 0,
+   "truncated": 0,
+   "content_filter": 0,
+   "malformed_response": 0,
+   "delivery_instrumentation": 0,
+   "parse": 0,
+   "unverified_init": 0,
+   "model_mismatch": 0,
+   "error": 0,
+   "budget_abort": 0
+  },
+  "mean_inspected_fraction_localized": 0.19251000000000001,
+  "mean_tokens": 64868.92857142857,
+  "cost_usd": 1.1372,
+  "cost_missing_episodes": 0,
+  "flagged_episodes": 0
+ },
+ "REL-Query": {
+  "damaging_episodes": 11,
+  "scoreable_damaging": 11,
+  "genuine_miss_episodes": {
+   "num": 2,
+   "den": 11,
+   "value": 0.1818,
+   "wilson95": [
+    0.0514,
+    0.477
+   ]
+  },
+  "check_level_recall": {
+   "num": 52,
+   "den": 54,
+   "value": 0.963,
+   "wilson95": [
+    0.8746,
+    0.9898
+   ]
+  },
+  "edit_level_recall": {
+   "num": 9,
+   "den": 11,
+   "value": 0.8182,
+   "wilson95": [
+    0.523,
+    0.9486
+   ]
+  },
+  "strict_acq_misses": 2,
+  "lenient_acq_misses": 2,
+  "field_acq_misses": 2,
+  "post_acq_misses": 0,
+  "control_episodes": 3,
+  "control_clean_scoreable": {
+   "num": 3,
+   "den": 3,
+   "value": 1.0,
+   "wilson95": [
+    0.4385,
+    1.0
+   ]
+  },
+  "control_fp_checks": 0,
+  "control_episodes_with_fp": 0,
+  "failures": {
+   "turn_ceiling": 0,
+   "truncated": 0,
+   "content_filter": 0,
+   "malformed_response": 0,
+   "delivery_instrumentation": 0,
+   "parse": 0,
+   "unverified_init": 0,
+   "model_mismatch": 0,
+   "error": 0,
+   "budget_abort": 0
+  },
+  "mean_inspected_fraction_localized": 0.13564,
+  "mean_tokens": 88415.35714285714,
+  "cost_usd": 1.2325,
+  "cost_missing_episodes": 0,
+  "flagged_episodes": 0
+ },
+ "witnesses": {
+  "n_missed_flips": 21,
+  "strict": 18,
+  "lenient": 18,
+  "field": 18,
+  "post_acquisition_strict": 3,
+  "disagree_strict_vs_lenient": 0,
+  "disagree_strict_vs_field": 0,
+  "disagree_lenient_vs_field": 0,
+  "label_combinations_SLF": {
+   "SLF": 18,
+   "---": 3
+  }
+ },
+ "decision": {
+  "outcome": "SIGNAL",
+  "outcome_core": "SIGNAL",
+  "verdict_withheld": false,
+  "low_validity": false,
+  "episode_failures": {
+   "total": 0,
+   "max_allowed": 4,
+   "of": 28,
+   "turn_ceiling": 0,
+   "truncated": 0,
+   "content_filter": 0,
+   "malformed_response": 0,
+   "delivery_instrumentation": 0,
+   "parse": 0,
+   "unverified_init": 0,
+   "model_mismatch": 0,
+   "error": 0,
+   "budget_abort": 0
+  },
+  "signal": {
+   "rule": ">= 2 genuine-miss episodes among the 22 damaging T-sonnet episodes",
+   "genuine_miss_episodes": {
+    "num": 5,
+    "den": 22,
+    "value": 0.2273,
+    "wilson95": [
+     0.1012,
+     0.4344
+    ]
+   },
+   "failed_damaging_episodes": 0,
+   "met": true
+  },
+  "cost_axis": {
+   "rule": "REL-Query cuts mean inspected elements by >= 25% vs GEO-Query on >= 2/3 localized damaging MR48 edits, over matched scoreable GEO/REL repeat pairs (tokens_total and USD cuts reported alongside)",
+   "per_edit": {
+    "T48_fan_side": {
+     "n_matched_pairs": 2,
+     "inspected_geo": 24.5,
+     "inspected_rel": 19.5,
+     "inspected_cut": 0.2041,
+     "tokens_geo": 34339.5,
+     "tokens_rel": 51800.0,
+     "token_cut": -0.5085,
+     "usd_geo": 0.047623,
+     "usd_rel": 0.056082999999999994,
+     "usd_cut": -0.1776
+    },
+    "T48_join_cut": {
+     "n_matched_pairs": 2,
+     "inspected_geo": 15.0,
+     "inspected_rel": 13.0,
+     "inspected_cut": 0.1333,
+     "tokens_geo": 33148.0,
+     "tokens_rel": 45796.0,
+     "token_cut": -0.3816,
+     "usd_geo": 0.0354435,
+     "usd_rel": 0.0505515,
+     "usd_cut": -0.4263
+    },
+    "T48_fan_side_alt": {
+     "n_matched_pairs": 2,
+     "inspected_geo": 24.5,
+     "inspected_rel": 15.0,
+     "inspected_cut": 0.3878,
+     "tokens_geo": 44473.5,
+     "tokens_rel": 49423.0,
+     "token_cut": -0.1113,
+     "usd_geo": 0.051820000000000005,
+     "usd_rel": 0.048361,
+     "usd_cut": 0.0668
+    }
+   },
+   "dropped_unpaired": [],
+   "n_edits_cut": 1,
+   "met": false
+  },
+  "degenerate": {
+   "rule": "dump_flag (inspected_fraction > 0.5) on >= 50% of the 16 localized MR48 T-sonnet episodes",
+   "dump_episodes": {
+    "num": 0,
+    "den": 16,
+    "value": 0.0,
+    "wilson95": [
+     0.0,
+     0.1936
+    ]
+   },
+   "met": false
+  },
+  "control": {
+   "rule": "0 false-positive predictions on every control episode, every control episode scoreable",
+   "control_episodes": 6,
+   "control_clean_scoreable": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "control_episodes_with_fp": 0,
+   "unscoreable_controls": 0,
+   "met": true
+  },
+  "saturated": false,
+  "narrow_reading": null,
+  "paired_rel_minus_geo": {
+   "n_pairs": 11,
+   "note": "descriptive; check level pools related flips and repeats of one edit",
+   "genuine_miss_rel_minus_geo": {
+    "a": {
+     "num": 2,
+     "den": 11,
+     "value": 0.1818,
+     "wilson95": [
+      0.0514,
+      0.477
+     ]
+    },
+    "b": {
+     "num": 3,
+     "den": 11,
+     "value": 0.2727,
+     "wilson95": [
+      0.0975,
+      0.5656
+     ]
+    },
+    "n_pairs": 11,
+    "discordant": {
+     "a_only": 1,
+     "b_only": 2
+    },
+    "diff": -0.0909,
+    "rho": 0.0,
+    "rho_uncorrected": 0.2406,
+    "newcombe95": [
+     -0.4116,
+     0.2524
+    ],
+    "method": "newcombe10_paired"
+   },
+   "check_recall_rel_minus_geo": {
+    "a": {
+     "num": 52,
+     "den": 54,
+     "value": 0.963,
+     "wilson95": [
+      0.8746,
+      0.9898
+     ]
+    },
+    "b": {
+     "num": 35,
+     "den": 54,
+     "value": 0.6481,
+     "wilson95": [
+      0.5148,
+      0.7618
+     ]
+    },
+    "n_pairs": 54,
+    "discordant": {
+     "a_only": 18,
+     "b_only": 1
+    },
+    "diff": 0.3148,
+    "rho": 0.0,
+    "rho_uncorrected": 0.0608,
+    "newcombe95": [
+     0.1709,
+     0.4508
+    ],
+    "method": "newcombe10_paired"
+   }
+  },
+  "run_status": {
+   "T48_near_miss_local__GEO-Query__R1": "scored",
+   "T48_near_miss_local__REL-Query__R1": "scored",
+   "T48_fan_end__GEO-Query__R1": "scored",
+   "T48_fan_end__REL-Query__R1": "scored",
+   "T48_join_cut__GEO-Query__R1": "scored",
+   "T48_join_cut__REL-Query__R1": "scored",
+   "T48_fan_side_alt__REL-Query__R1": "scored",
+   "T48_fan_side_alt__GEO-Query__R1": "scored",
+   "T48_fan_side__GEO-Query__R1": "scored",
+   "T48_fan_side__REL-Query__R1": "scored",
+   "T18_near_miss__GEO-Query__R1": "scored",
+   "T18_near_miss__REL-Query__R1": "scored",
+   "T18_join_cut__GEO-Query__R1": "scored",
+   "T18_join_cut__REL-Query__R1": "scored",
+   "T18_fan_end__REL-Query__R1": "scored",
+   "T18_fan_end__GEO-Query__R1": "scored",
+   "T18_fan_side__REL-Query__R1": "scored",
+   "T18_fan_side__GEO-Query__R1": "scored",
+   "T48_fan_side_alt__GEO-Query__R2": "scored",
+   "T48_fan_side_alt__REL-Query__R2": "scored",
+   "T48_join_cut__REL-Query__R2": "scored",
+   "T48_join_cut__GEO-Query__R2": "scored",
+   "T48_near_miss_local__REL-Query__R2": "scored",
+   "T48_near_miss_local__GEO-Query__R2": "scored",
+   "T48_fan_end__REL-Query__R2": "scored",
+   "T48_fan_end__GEO-Query__R2": "scored",
+   "T48_fan_side__REL-Query__R2": "scored",
+   "T48_fan_side__GEO-Query__R2": "scored"
+  },
+  "intervals": "Wilson 95% / paired Newcombe: descriptive (episodes of one edit are correlated across repeats)"
+ },
+ "totals": {
+  "episodes": 28,
+  "t_sonnet": 28,
+  "cost_usd": 2.3697,
+  "cost_missing_episodes": 0,
+  "all_attempt_spend_usd": 2.369738
+ },
+ "measure_scopes": {
+  "cost_usd": "final attempt of each scheduled episode, settled cost (the figure for comparisons)",
+  "all_attempt_spend_usd": "every attempt of the arm, infrastructure retries included",
+  "T-sonnet cost_usd": "SDK total_cost_usd: API-equivalent USD, incl. background Haiku",
+  "T-sonnet tokens_total": "SDK result usage (input incl. cache + output): the foreground model",
+  "T-sonnet thinking_tokens": "result usage, else modelUsage (may include background Haiku), else per-turn usage"
+ }
+}

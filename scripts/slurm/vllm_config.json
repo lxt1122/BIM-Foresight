@@ -1,0 +1,46 @@
+{
+ "note": "vLLM serving and runner configuration of the Qwen runs (scripts/run_agent.py qwen). Replace the <placeholders> before a run. Every value is recorded in each episode trace.",
+ "output_root": "<RUN_ROOT>",
+ "vllm": {
+  "env": "<VLLM_VENV>",
+  "version": "0.32.0",
+  "max_model_len": 262144,
+  "gpu_memory_utilization": 0.90,
+  "kv_cache_dtype": "fp8",
+  "kv_scale_note": "the FP8 checkpoint has no KV cache scales; vLLM uses the default 1.0",
+  "enable_prefix_caching": true,
+  "enable_prompt_tokens_details": true,
+  "tool_call_parser": "qwen3_coder",
+  "reasoning_parser": "qwen3",
+  "limit_mm_per_prompt": {"image": 0, "video": 0},
+  "reasoning_config": null,
+  "extra_args": []
+ },
+ "models": {
+  "Qwen3.8-27B-FP8": {
+   "path": "<MODEL_DIR>/Qwen3.8-27B-FP8",
+   "served_name": "Qwen3.8-27B-FP8",
+   "revision": "c3a462cc3d38cf351f3b26cbd763469eeb74ef81",
+   "speculative_config": {"method": "mtp", "num_speculative_tokens": 3},
+   "sampling": {"temperature": 0.6, "top_p": 0.95, "top_k": 20}
+  }
+ },
+ "runner": {
+  "concurrency": 16,
+  "max_tokens": 65536,
+  "request_timeout_s": 3600,
+  "admit_margin_s": 2400,
+  "time_limit_s": 14400,
+  "startup_s": 300,
+  "episodes_per_gpu_hour": 58
+ },
+ "real_models": {
+  "tuwien": {
+   "path": "<MODEL_DIR>/tuwien/tuwien_prepared.ifc",
+   "local_path": "models/tuwien/prepared/tuwien_prepared.ifc",
+   "sha256": "ac3ba702ced52f789c1aa4115e91a82c8a0dd27af774cdc68810c68c477bb1d4",
+   "required": false,
+   "note": "the prepared TU Wien IFC written by scripts/download_models.py; set required to true for a TWP run"
+  }
+ }
+}

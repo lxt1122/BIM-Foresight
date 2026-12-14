@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ifc binary
+*.png binary
+*.pdf binary
+data/twp/aliases/TUW.json -text

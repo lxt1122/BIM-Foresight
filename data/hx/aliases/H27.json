@@ -1,0 +1,1092 @@
+{
+ "D01": {
+  "guid": "1JVUEkKib8ExGTgI4MwcNm",
+  "name": "Door-Room-26",
+  "ifc_class": "IfcDoor"
+ },
+ "D02": {
+  "guid": "1oRKE2HrX15hPMkGyjZFL2",
+  "name": "Door-Room-13",
+  "ifc_class": "IfcDoor"
+ },
+ "D03": {
+  "guid": "3fJxvFtOP9uQ8CjW38dJIV",
+  "name": "Door-Room-44",
+  "ifc_class": "IfcDoor"
+ },
+ "D04": {
+  "guid": "2nog_fVSD8Qvh6ttNQlXNX",
+  "name": "Door-Room-12",
+  "ifc_class": "IfcDoor"
+ },
+ "D05": {
+  "guid": "2zu59Wvqb9ngSrOvFiUVFQ",
+  "name": "Door-Room-36",
+  "ifc_class": "IfcDoor"
+ },
+ "D06": {
+  "guid": "3EmcfHTLP9YfBZ2ADqe4KN",
+  "name": "Door-Room-4",
+  "ifc_class": "IfcDoor"
+ },
+ "D07": {
+  "guid": "2C0kEqW91EFhTOjCpvTUHy",
+  "name": "Door-Room-19",
+  "ifc_class": "IfcDoor"
+ },
+ "D08": {
+  "guid": "0I7_wwwzbCM97hhQP8owsC",
+  "name": "Door-Room-37",
+  "ifc_class": "IfcDoor"
+ },
+ "D09": {
+  "guid": "0K11sYe8PF$wLYuiNE91rQ",
+  "name": "Door-Room-43",
+  "ifc_class": "IfcDoor"
+ },
+ "D10": {
+  "guid": "25SB4vwk981QkPTIoug3EE",
+  "name": "Door-Room-20",
+  "ifc_class": "IfcDoor"
+ },
+ "D11": {
+  "guid": "3ZMlNHBOf1NgzA$ZrJqgN2",
+  "name": "Door-Room-24",
+  "ifc_class": "IfcDoor"
+ },
+ "D12": {
+  "guid": "2JMPio$jH49QJk2gI2t_5_",
+  "name": "Door-Room-16",
+  "ifc_class": "IfcDoor"
+ },
+ "D13": {
+  "guid": "2CF0XkqKr7mB5MJeTPqAaE",
+  "name": "Door-Room-10",
+  "ifc_class": "IfcDoor"
+ },
+ "D14": {
+  "guid": "1RuxpoSnz5nBpobv7DojBW",
+  "name": "Door-Room-46",
+  "ifc_class": "IfcDoor"
+ },
+ "D15": {
+  "guid": "1rw90w9kr0GOLPvA$pr34r",
+  "name": "Door-Room-47",
+  "ifc_class": "IfcDoor"
+ },
+ "D16": {
+  "guid": "3Cv8BbTQL9khgFsU3_sub2",
+  "name": "Door-Room-11",
+  "ifc_class": "IfcDoor"
+ },
+ "D17": {
+  "guid": "0BAYqjrVTEw9lVmEB2nOMn",
+  "name": "Door-Room-2",
+  "ifc_class": "IfcDoor"
+ },
+ "D18": {
+  "guid": "2UV2MQ4NL0VPeiw9Eky$SJ",
+  "name": "Door-Room-42",
+  "ifc_class": "IfcDoor"
+ },
+ "D19": {
+  "guid": "05LgQLLzDAmeoH4oo8wPgX",
+  "name": "Door-Room-30",
+  "ifc_class": "IfcDoor"
+ },
+ "D20": {
+  "guid": "2pvgxl5nf1z8xapojy6F2Q",
+  "name": "Door-Room-21",
+  "ifc_class": "IfcDoor"
+ },
+ "D21": {
+  "guid": "2JuCwdEDr56uw4e3cEAJch",
+  "name": "Door-Room-1",
+  "ifc_class": "IfcDoor"
+ },
+ "D22": {
+  "guid": "3hoP4_V4bAVgBMFuMTnd62",
+  "name": "Door-Room-22",
+  "ifc_class": "IfcDoor"
+ },
+ "D23": {
+  "guid": "2e9V7tSsD3qARBE7goemqa",
+  "name": "Door-Room-45",
+  "ifc_class": "IfcDoor"
+ },
+ "D24": {
+  "guid": "2xmVw8u5L1TRjLgOsCzzBW",
+  "name": "Door-Room-32",
+  "ifc_class": "IfcDoor"
+ },
+ "D25": {
+  "guid": "13mYREIMH19esMTyJ_nWDx",
+  "name": "Door-Room-34",
+  "ifc_class": "IfcDoor"
+ },
+ "D26": {
+  "guid": "3o5HITkJj7G90rOoJ39rQb",
+  "name": "Door-Room-48",
+  "ifc_class": "IfcDoor"
+ },
+ "D27": {
+  "guid": "3pd9_O95bC_B4czbDfhq_l",
+  "name": "Door-Room-33",
+  "ifc_class": "IfcDoor"
+ },
+ "D28": {
+  "guid": "3DMZFbmtf45RKTgLfPEdzm",
+  "name": "Door-Room-35",
+  "ifc_class": "IfcDoor"
+ },
+ "D29": {
+  "guid": "3CBZlKNfvEbP3M_c5MUvHq",
+  "name": "Door-Room-39",
+  "ifc_class": "IfcDoor"
+ },
+ "D30": {
+  "guid": "1ek6wfXo9EMQpD2oc0EdXB",
+  "name": "Door-Room-31",
+  "ifc_class": "IfcDoor"
+ },
+ "D31": {
+  "guid": "07oEc$z7HA2e3yK6czq8Fl",
+  "name": "Door-Room-5",
+  "ifc_class": "IfcDoor"
+ },
+ "D32": {
+  "guid": "0eL24$jM16EAUUKW1NeBIw",
+  "name": "Door-Room-14",
+  "ifc_class": "IfcDoor"
+ },
+ "D33": {
+  "guid": "100eIVL456_hRyNz9C2wvJ",
+  "name": "Door-Room-7",
+  "ifc_class": "IfcDoor"
+ },
+ "D34": {
+  "guid": "3GXmS$3rr1EgGR9OMfLR71",
+  "name": "Door-Room-28",
+  "ifc_class": "IfcDoor"
+ },
+ "D35": {
+  "guid": "13Va9X3tz3ivlcoOWmzir4",
+  "name": "Door-Room-38",
+  "ifc_class": "IfcDoor"
+ },
+ "D36": {
+  "guid": "03t2Mk3U99GBMzQsYc$wH9",
+  "name": "Door-Room-25",
+  "ifc_class": "IfcDoor"
+ },
+ "D37": {
+  "guid": "2Fr302__58P9DbgR2pS0Ph",
+  "name": "Door-Room-40",
+  "ifc_class": "IfcDoor"
+ },
+ "D38": {
+  "guid": "0WhzTGLN51egb2xo7K6d0Q",
+  "name": "Door-Room-29",
+  "ifc_class": "IfcDoor"
+ },
+ "D39": {
+  "guid": "0hh_DacTD2WRPK3T4Ei1OZ",
+  "name": "Door-Room-15",
+  "ifc_class": "IfcDoor"
+ },
+ "D40": {
+  "guid": "213VUW7tvBVRxakEWBKPWM",
+  "name": "Door-Room-9",
+  "ifc_class": "IfcDoor"
+ },
+ "D41": {
+  "guid": "1_vV6$a6n5M8P5lTVyCd7G",
+  "name": "Door-Room-27",
+  "ifc_class": "IfcDoor"
+ },
+ "D42": {
+  "guid": "0EqTe1r5j6QOIV684ksyxH",
+  "name": "Door-Room-23",
+  "ifc_class": "IfcDoor"
+ },
+ "D43": {
+  "guid": "0vZub$fGfFGxCSGB9D493f",
+  "name": "Door-Room-8",
+  "ifc_class": "IfcDoor"
+ },
+ "D44": {
+  "guid": "3CDU1cNwL17AwHpbN86R1G",
+  "name": "Door-Room-6",
+  "ifc_class": "IfcDoor"
+ },
+ "D45": {
+  "guid": "1HsrTVyqrFuQeVEwzQEW1z",
+  "name": "Door-Room-3",
+  "ifc_class": "IfcDoor"
+ },
+ "D46": {
+  "guid": "1BqjYkvW15Cxq3AhdHxduz",
+  "name": "Door-Room-17",
+  "ifc_class": "IfcDoor"
+ },
+ "D47": {
+  "guid": "3trjtAPTH4iweWYSPzZ0Nv",
+  "name": "Door-Room-41",
+  "ifc_class": "IfcDoor"
+ },
+ "D48": {
+  "guid": "3qblmzQzL5oREljGQ_Zlb8",
+  "name": "Door-Room-18",
+  "ifc_class": "IfcDoor"
+ },
+ "G01": {
+  "guid": "1VkZT4N0H42gB4tGSTf7Vb",
+  "name": "Window-Room-26",
+  "ifc_class": "IfcWindow"
+ },
+ "G02": {
+  "guid": "0rfBxNu39BwBIkginTG7ub",
+  "name": "Window-Room-24",
+  "ifc_class": "IfcWindow"
+ },
+ "G03": {
+  "guid": "2yCipT$Q5CFxmuhVN28zlR",
+  "name": "Window-Room-40",
+  "ifc_class": "IfcWindow"
+ },
+ "G04": {
+  "guid": "37lEbYKmPCvQ0Ezm6fbMbn",
+  "name": "Window-Room-48",
+  "ifc_class": "IfcWindow"
+ },
+ "G05": {
+  "guid": "2pAhPwcYT48hWkqtEQchQo",
+  "name": "Window-Room-8",
+  "ifc_class": "IfcWindow"
+ },
+ "G06": {
+  "guid": "3b8WQMf0HAGOlpB4lskpu9",
+  "name": "Window-Room-38",
+  "ifc_class": "IfcWindow"
+ },
+ "G07": {
+  "guid": "2qZyz3Gx92WBqarXd4_jEY",
+  "name": "Window-Room-44",
+  "ifc_class": "IfcWindow"
+ },
+ "G08": {
+  "guid": "0USrdzk2X3b886uR3g5yNc",
+  "name": "Window-Room-21",
+  "ifc_class": "IfcWindow"
+ },
+ "G09": {
+  "guid": "1mVtF5ulf6hRva6e0fZZIN",
+  "name": "Window-Room-12",
+  "ifc_class": "IfcWindow"
+ },
+ "G10": {
+  "guid": "0oazDQ93T17g5uN3dUyd0J",
+  "name": "Window-Room-7",
+  "ifc_class": "IfcWindow"
+ },
+ "G11": {
+  "guid": "2kcUBc1cv39fhaT6vpiQl9",
+  "name": "Window-Room-13",
+  "ifc_class": "IfcWindow"
+ },
+ "G12": {
+  "guid": "2mjAJzCL90eAZG3AZbBd2O",
+  "name": "Window-Room-10",
+  "ifc_class": "IfcWindow"
+ },
+ "G13": {
+  "guid": "1uc9jPoPfEqx5m_cH4OOJ6",
+  "name": "Window-Room-37",
+  "ifc_class": "IfcWindow"
+ },
+ "G14": {
+  "guid": "0Eprp_8Kz0vvPUgQI04HWe",
+  "name": "Window-Room-35",
+  "ifc_class": "IfcWindow"
+ },
+ "G15": {
+  "guid": "2LhYEGj2D4EvGeqc7MInFQ",
+  "name": "Window-Room-29",
+  "ifc_class": "IfcWindow"
+ },
+ "G16": {
+  "guid": "0V_d_umxf4_elQzEBLVEkg",
+  "name": "Window-Room-19",
+  "ifc_class": "IfcWindow"
+ },
+ "G17": {
+  "guid": "2s8LIMul15nPWvjCHuDB2j",
+  "name": "Window-Room-4",
+  "ifc_class": "IfcWindow"
+ },
+ "G18": {
+  "guid": "36$eX7XE97UgLhdPuT1CxL",
+  "name": "Window-Room-16",
+  "ifc_class": "IfcWindow"
+ },
+ "G19": {
+  "guid": "0p8GrMzS92ghJLpxhCk5Bq",
+  "name": "Window-Room-18",
+  "ifc_class": "IfcWindow"
+ },
+ "G20": {
+  "guid": "2PHKRXEur8tAyW3gjcHxV9",
+  "name": "Window-Room-43",
+  "ifc_class": "IfcWindow"
+ },
+ "G21": {
+  "guid": "1978rCO_D59QaIsA8zX_ow",
+  "name": "Window-Room-34",
+  "ifc_class": "IfcWindow"
+ },
+ "G22": {
+  "guid": "3RJVGH4zHC9AIsZzpTRnDF",
+  "name": "Window-Room-27",
+  "ifc_class": "IfcWindow"
+ },
+ "G23": {
+  "guid": "1cM14hMhXCXQH918$m_3_b",
+  "name": "Window-Room-20",
+  "ifc_class": "IfcWindow"
+ },
+ "G24": {
+  "guid": "00DWJcFHL0fAg76hYtVu1f",
+  "name": "Window-Room-2",
+  "ifc_class": "IfcWindow"
+ },
+ "G25": {
+  "guid": "3hqIIt38b0AAORFN5VjFea",
+  "name": "Window-Room-5",
+  "ifc_class": "IfcWindow"
+ },
+ "G26": {
+  "guid": "1xRAa929L9IB2H7Tt1H5wG",
+  "name": "Window-Room-28",
+  "ifc_class": "IfcWindow"
+ },
+ "G27": {
+  "guid": "342MjCs8b01vshew3RndoE",
+  "name": "Window-Room-3",
+  "ifc_class": "IfcWindow"
+ },
+ "G28": {
+  "guid": "1moBraW3XDIvAAUTDv4cDX",
+  "name": "Window-Room-42",
+  "ifc_class": "IfcWindow"
+ },
+ "G29": {
+  "guid": "1EPAgocYv7SQTo_Kj$339y",
+  "name": "Window-Room-36",
+  "ifc_class": "IfcWindow"
+ },
+ "G30": {
+  "guid": "08vjBtUUL4ORsZsv2$o$$X",
+  "name": "Window-Room-23",
+  "ifc_class": "IfcWindow"
+ },
+ "G31": {
+  "guid": "0evoq3FTn8FxNBVUShOpmX",
+  "name": "Window-Room-15",
+  "ifc_class": "IfcWindow"
+ },
+ "G32": {
+  "guid": "2rEYWWmaD6JxIW7PgMNomA",
+  "name": "Window-Room-46",
+  "ifc_class": "IfcWindow"
+ },
+ "G33": {
+  "guid": "1W868zzsX2sBQi74DRWdCm",
+  "name": "Window-Room-30",
+  "ifc_class": "IfcWindow"
+ },
+ "G34": {
+  "guid": "2gE9sIBCrFHALI9eTuDMV5",
+  "name": "Window-Room-45",
+  "ifc_class": "IfcWindow"
+ },
+ "G35": {
+  "guid": "3jtWeb7gLFoBoelQpoU9N$",
+  "name": "Window-Room-17",
+  "ifc_class": "IfcWindow"
+ },
+ "G36": {
+  "guid": "2wz3uV$8nDtfn3JJM0WRop",
+  "name": "Window-Room-1",
+  "ifc_class": "IfcWindow"
+ },
+ "G37": {
+  "guid": "0zju95fQ9B4hkaLXVGSnip",
+  "name": "Window-Room-32",
+  "ifc_class": "IfcWindow"
+ },
+ "G38": {
+  "guid": "36AJgQ1X9FL826qGgB0FOI",
+  "name": "Window-Room-9",
+  "ifc_class": "IfcWindow"
+ },
+ "G39": {
+  "guid": "23GH7g0SvDRfT4V66KCxS1",
+  "name": "Window-Room-14",
+  "ifc_class": "IfcWindow"
+ },
+ "G40": {
+  "guid": "3LF1lBXPr2hO0UWmocLrvK",
+  "name": "Window-Room-6",
+  "ifc_class": "IfcWindow"
+ },
+ "G41": {
+  "guid": "3sFZ9NU312MQarRrcbYs0R",
+  "name": "Window-Room-33",
+  "ifc_class": "IfcWindow"
+ },
+ "G42": {
+  "guid": "2O5vlv_Rv12vDKCg3NTMY_",
+  "name": "Window-Room-22",
+  "ifc_class": "IfcWindow"
+ },
+ "G43": {
+  "guid": "2Ov_EXbsr948qzrA4dw3Z6",
+  "name": "Window-Room-25",
+  "ifc_class": "IfcWindow"
+ },
+ "G44": {
+  "guid": "0APAyfmfzDa9nRwyVkEcK9",
+  "name": "Window-Room-39",
+  "ifc_class": "IfcWindow"
+ },
+ "G45": {
+  "guid": "129zqPSeH5lRFpi7G_GlbT",
+  "name": "Window-Room-11",
+  "ifc_class": "IfcWindow"
+ },
+ "G46": {
+  "guid": "18R2XEIYz9K9L4qYFfsrXH",
+  "name": "Window-Room-31",
+  "ifc_class": "IfcWindow"
+ },
+ "G47": {
+  "guid": "1O9WohKfPA4wihzEOwg3mL",
+  "name": "Window-Room-41",
+  "ifc_class": "IfcWindow"
+ },
+ "G48": {
+  "guid": "1805Ok6s16XxIzbUfEDjVt",
+  "name": "Window-Room-47",
+  "ifc_class": "IfcWindow"
+ },
+ "S01": {
+  "guid": "2nQM3JDWT6pR6GdsxIR86n",
+  "name": "Room-1",
+  "ifc_class": "IfcSpace"
+ },
+ "S02": {
+  "guid": "294XMMQbD6rBfu1ni1jRvX",
+  "name": "Room-39",
+  "ifc_class": "IfcSpace"
+ },
+ "S03": {
+  "guid": "0jBmHkHnH3NhI8tqJPTKL0",
+  "name": "Room-8",
+  "ifc_class": "IfcSpace"
+ },
+ "S04": {
+  "guid": "0LyqDMKZz3SRRlZmvKFf2M",
+  "name": "Room-21",
+  "ifc_class": "IfcSpace"
+ },
+ "S05": {
+  "guid": "2VwhV4vvPEqPklM_hJl7ZX",
+  "name": "Corridor-6",
+  "ifc_class": "IfcSpace"
+ },
+ "S06": {
+  "guid": "0YhIOeJHH1$vHLN5Daj0dz",
+  "name": "Room-42",
+  "ifc_class": "IfcSpace"
+ },
+ "S07": {
+  "guid": "3EIrJt7azBn9irFFQzEVmH",
+  "name": "Room-25",
+  "ifc_class": "IfcSpace"
+ },
+ "S08": {
+  "guid": "2k60dF4sT84fF4HVF0HIQU",
+  "name": "Room-18",
+  "ifc_class": "IfcSpace"
+ },
+ "S09": {
+  "guid": "2YR6KEH$zA1fVp3dWO1YLy",
+  "name": "Room-40",
+  "ifc_class": "IfcSpace"
+ },
+ "S10": {
+  "guid": "1ab7aBmhDF0QxEHfe6Nn1V",
+  "name": "Room-20",
+  "ifc_class": "IfcSpace"
+ },
+ "S11": {
+  "guid": "0OFWodOZH43RTLcpK8b6wz",
+  "name": "Room-23",
+  "ifc_class": "IfcSpace"
+ },
+ "S12": {
+  "guid": "0hoiJmuPb0mBfw1$Elxx9T",
+  "name": "Room-47",
+  "ifc_class": "IfcSpace"
+ },
+ "S13": {
+  "guid": "3TDUqszIL4gx0Hl1F6uhP8",
+  "name": "Room-28",
+  "ifc_class": "IfcSpace"
+ },
+ "S14": {
+  "guid": "3$pqSakTr8eev29tO2oGAx",
+  "name": "Room-5",
+  "ifc_class": "IfcSpace"
+ },
+ "S15": {
+  "guid": "3EfbZzRjvBxABmDIRkzEYS",
+  "name": "Room-26",
+  "ifc_class": "IfcSpace"
+ },
+ "S16": {
+  "guid": "0LqXmr9uj2MfBvxucJuS29",
+  "name": "Room-46",
+  "ifc_class": "IfcSpace"
+ },
+ "S17": {
+  "guid": "3jPieCHdnCTvg7VEzCGWRq",
+  "name": "Room-24",
+  "ifc_class": "IfcSpace"
+ },
+ "S18": {
+  "guid": "0Z0aY5FbfEZxITnrjdaeCH",
+  "name": "Room-13",
+  "ifc_class": "IfcSpace"
+ },
+ "S19": {
+  "guid": "1Z4b3jHu9ENRORTsfF9_qG",
+  "name": "Room-3",
+  "ifc_class": "IfcSpace"
+ },
+ "S20": {
+  "guid": "22rDwl_N99CPFlknsleo7r",
+  "name": "Room-32",
+  "ifc_class": "IfcSpace"
+ },
+ "S21": {
+  "guid": "0I6ZUiqcz5P90_D_1p4R51",
+  "name": "Room-29",
+  "ifc_class": "IfcSpace"
+ },
+ "S22": {
+  "guid": "01FwS83u5AbuyQYvAFgnQl",
+  "name": "Room-30",
+  "ifc_class": "IfcSpace"
+ },
+ "S23": {
+  "guid": "1gds4cSov1cPLwgQgqkQmQ",
+  "name": "Room-41",
+  "ifc_class": "IfcSpace"
+ },
+ "S24": {
+  "guid": "2CfvpJUu14weoMKJe5HJyc",
+  "name": "Room-45",
+  "ifc_class": "IfcSpace"
+ },
+ "S25": {
+  "guid": "1oTd$DX417aP9ii3Xtt_RX",
+  "name": "Corridor-3",
+  "ifc_class": "IfcSpace"
+ },
+ "S26": {
+  "guid": "3pXfbHhvf7LfeinJNaA_vk",
+  "name": "Room-10",
+  "ifc_class": "IfcSpace"
+ },
+ "S27": {
+  "guid": "33N4LdBdX0nOqHmtjCP4d1",
+  "name": "Corridor-7",
+  "ifc_class": "IfcSpace"
+ },
+ "S28": {
+  "guid": "1GgKyI3DXEB9PkwxpPgFgX",
+  "name": "Room-35",
+  "ifc_class": "IfcSpace"
+ },
+ "S29": {
+  "guid": "04$AxOLtv3pgPz1GzGVYHT",
+  "name": "Room-33",
+  "ifc_class": "IfcSpace"
+ },
+ "S30": {
+  "guid": "0B31qaEzvEY8u6Y9X$BNra",
+  "name": "Corridor-5",
+  "ifc_class": "IfcSpace"
+ },
+ "S31": {
+  "guid": "1nBa5JV1v6OfhBo$7Y7IQt",
+  "name": "Corridor-4",
+  "ifc_class": "IfcSpace"
+ },
+ "S32": {
+  "guid": "1golNDa59AgfUMYVneMBnX",
+  "name": "Room-17",
+  "ifc_class": "IfcSpace"
+ },
+ "S33": {
+  "guid": "1PJBfIn_bB8uMHaEsKGwPA",
+  "name": "Room-7",
+  "ifc_class": "IfcSpace"
+ },
+ "S34": {
+  "guid": "1A7K92Y85BuuiwyOGbOJs4",
+  "name": "Room-31",
+  "ifc_class": "IfcSpace"
+ },
+ "S35": {
+  "guid": "3LjYXu6Mz6HAaFy3$LbUWk",
+  "name": "Room-44",
+  "ifc_class": "IfcSpace"
+ },
+ "S36": {
+  "guid": "0X0TszN1P8u8$AwFxMUarp",
+  "name": "Corridor-1",
+  "ifc_class": "IfcSpace"
+ },
+ "S37": {
+  "guid": "05PD5N_$b08vIKM5jfG9JB",
+  "name": "Room-15",
+  "ifc_class": "IfcSpace"
+ },
+ "S38": {
+  "guid": "1NRcX8DojDD9e6JVWdhlzP",
+  "name": "Room-14",
+  "ifc_class": "IfcSpace"
+ },
+ "S39": {
+  "guid": "0f07KuCm991uVPe0bvPAjG",
+  "name": "Room-38",
+  "ifc_class": "IfcSpace"
+ },
+ "S40": {
+  "guid": "3zMCj1dI515u5lPN8_sTxX",
+  "name": "Room-22",
+  "ifc_class": "IfcSpace"
+ },
+ "S41": {
+  "guid": "2UVQLASYz9yByhflWu50Ub",
+  "name": "Room-9",
+  "ifc_class": "IfcSpace"
+ },
+ "S42": {
+  "guid": "2GrxGogqrBLQEb5Kc6418R",
+  "name": "Room-19",
+  "ifc_class": "IfcSpace"
+ },
+ "S43": {
+  "guid": "2dAHDaJ1977fhBPjVmQDy9",
+  "name": "Room-16",
+  "ifc_class": "IfcSpace"
+ },
+ "S44": {
+  "guid": "0PcRSotTLFPBdOcxBRyMeu",
+  "name": "Room-43",
+  "ifc_class": "IfcSpace"
+ },
+ "S45": {
+  "guid": "2NrpLK1hn8peWBr0MEmPvn",
+  "name": "Room-2",
+  "ifc_class": "IfcSpace"
+ },
+ "S46": {
+  "guid": "1a8V1u1Yb9ZgkJSDrsUDjO",
+  "name": "Room-37",
+  "ifc_class": "IfcSpace"
+ },
+ "S47": {
+  "guid": "3ZwiNNaQT7MBDqPkLu15C$",
+  "name": "Corridor-2",
+  "ifc_class": "IfcSpace"
+ },
+ "S48": {
+  "guid": "1pkfb_uyXCwBgcgWM6P5Em",
+  "name": "Room-11",
+  "ifc_class": "IfcSpace"
+ },
+ "S49": {
+  "guid": "1Ah2rNFtT40uwQ76sK7aob",
+  "name": "Room-27",
+  "ifc_class": "IfcSpace"
+ },
+ "S50": {
+  "guid": "2FtqluwUjFvvZSu7Se2wNl",
+  "name": "Room-36",
+  "ifc_class": "IfcSpace"
+ },
+ "S51": {
+  "guid": "3yr0Ppox184BFPyW4k7zAP",
+  "name": "Room-4",
+  "ifc_class": "IfcSpace"
+ },
+ "S52": {
+  "guid": "2UK_FCtZP1rusx1T4Rxvg4",
+  "name": "Room-34",
+  "ifc_class": "IfcSpace"
+ },
+ "S53": {
+  "guid": "1e0VyXyFnCXA1Mz2aO8pAP",
+  "name": "Room-6",
+  "ifc_class": "IfcSpace"
+ },
+ "S54": {
+  "guid": "28GrTwLT52hPkv3wUnid7m",
+  "name": "Corridor-8",
+  "ifc_class": "IfcSpace"
+ },
+ "S55": {
+  "guid": "06n2kLSdjFfhpGNx1mCsk2",
+  "name": "Room-12",
+  "ifc_class": "IfcSpace"
+ },
+ "S56": {
+  "guid": "1ZjVYF1D11vfMcl_eRTNIR",
+  "name": "Room-48",
+  "ifc_class": "IfcSpace"
+ },
+ "W01": {
+  "guid": "22rk7fC0v9FvxcFEk7NbzB",
+  "name": "Wall-Court-H16",
+  "ifc_class": "IfcWall"
+ },
+ "W02": {
+  "guid": "3aHeAV_pTCKRPKIzA3bW22",
+  "name": "Wall-Part-10",
+  "ifc_class": "IfcWall"
+ },
+ "W03": {
+  "guid": "10VRdP7xnBqAWflrfYlRpo",
+  "name": "Wall-Int-H2",
+  "ifc_class": "IfcWall"
+ },
+ "W04": {
+  "guid": "3dBrdqnWr2J9koawG9YaPE",
+  "name": "Wall-Court-H24",
+  "ifc_class": "IfcWall"
+ },
+ "W05": {
+  "guid": "2TONvFG1bFgQXL_q4pHLrT",
+  "name": "Wall-Int-H25",
+  "ifc_class": "IfcWall"
+ },
+ "W06": {
+  "guid": "1a0$9Gmbb5$OBRnpc$tjLq",
+  "name": "Wall-Int-H5",
+  "ifc_class": "IfcWall"
+ },
+ "W07": {
+  "guid": "0rMw9GVKX9ZhJdT4YjIGm3",
+  "name": "Wall-Part-17",
+  "ifc_class": "IfcWall"
+ },
+ "W08": {
+  "guid": "0J_NVD3XbF48jp_sIWwogF",
+  "name": "Wall-Int-H17",
+  "ifc_class": "IfcWall"
+ },
+ "W09": {
+  "guid": "1vB2ysyqT5t9D_4biCz3ZW",
+  "name": "Wall-Court-H3",
+  "ifc_class": "IfcWall"
+ },
+ "W10": {
+  "guid": "3sz_mRtS1B1xHe2A5yBmFn",
+  "name": "Wall-Int-H9",
+  "ifc_class": "IfcWall"
+ },
+ "W11": {
+  "guid": "14IBvKFoL6aftKhvcceZ9u",
+  "name": "Wall-Part-28",
+  "ifc_class": "IfcWall"
+ },
+ "W12": {
+  "guid": "05TcDWOXTAyuJDBXxtGBZN",
+  "name": "Wall-Int-H10",
+  "ifc_class": "IfcWall"
+ },
+ "W13": {
+  "guid": "1MoGeOEUz5iv6CtioBt1k2",
+  "name": "Wall-Ext-S",
+  "ifc_class": "IfcWall"
+ },
+ "W14": {
+  "guid": "0uco8jPxf889eVwOADlrIk",
+  "name": "Wall-Int-H29",
+  "ifc_class": "IfcWall"
+ },
+ "W15": {
+  "guid": "3Kfv6QogHESvzWgkREQzk9",
+  "name": "Wall-Part-5",
+  "ifc_class": "IfcWall"
+ },
+ "W16": {
+  "guid": "33DY2r5hr7v8bit3Rkw0VG",
+  "name": "Wall-Part-29",
+  "ifc_class": "IfcWall"
+ },
+ "W17": {
+  "guid": "0I2QeXgJv1MB4t2Y9kWswa",
+  "name": "Wall-Court-H7",
+  "ifc_class": "IfcWall"
+ },
+ "W18": {
+  "guid": "33cWT1mXf1RRBtRozNK$gJ",
+  "name": "Wall-Part-21",
+  "ifc_class": "IfcWall"
+ },
+ "W19": {
+  "guid": "17M23XQmD1ovWqDt1gYPV6",
+  "name": "Wall-Part-22",
+  "ifc_class": "IfcWall"
+ },
+ "W20": {
+  "guid": "1Rn6A7Thf4WBv5ifVmwzSZ",
+  "name": "Wall-Court-H23",
+  "ifc_class": "IfcWall"
+ },
+ "W21": {
+  "guid": "1QOumUKJr40Qqoq7Ine2ES",
+  "name": "Wall-Part-1",
+  "ifc_class": "IfcWall"
+ },
+ "W22": {
+  "guid": "2QN9SKRIv4UBqBfs_iPH8w",
+  "name": "Wall-Ext-N",
+  "ifc_class": "IfcWall"
+ },
+ "W23": {
+  "guid": "1ZylOy9hfEpffACdW_P0ph",
+  "name": "Wall-Court-H4",
+  "ifc_class": "IfcWall"
+ },
+ "W24": {
+  "guid": "2G9mGzYe52uv$jNWle9G$m",
+  "name": "Wall-Int-H22",
+  "ifc_class": "IfcWall"
+ },
+ "W25": {
+  "guid": "0elk1yowT7iOnOAJR6Kjbv",
+  "name": "Wall-Part-18",
+  "ifc_class": "IfcWall"
+ },
+ "W26": {
+  "guid": "3NABlGHMD6QAE1ktk048Ig",
+  "name": "Wall-Ext-W",
+  "ifc_class": "IfcWall"
+ },
+ "W27": {
+  "guid": "06Qrw6m2v1FQTFCzkan6rB",
+  "name": "Wall-Part-25",
+  "ifc_class": "IfcWall"
+ },
+ "W28": {
+  "guid": "1q7McSU1LB4eLMTm5Y47m0",
+  "name": "Wall-Part-9",
+  "ifc_class": "IfcWall"
+ },
+ "W29": {
+  "guid": "3EQHocWDb9$A4IsnP6TJmd",
+  "name": "Wall-Court-H19",
+  "ifc_class": "IfcWall"
+ },
+ "W30": {
+  "guid": "00vqvJEwj4cAh3a6flhqW3",
+  "name": "Wall-Part-6",
+  "ifc_class": "IfcWall"
+ },
+ "W31": {
+  "guid": "1QMEFTdKn1VOl_A6fUplC2",
+  "name": "Wall-Part-19",
+  "ifc_class": "IfcWall"
+ },
+ "W32": {
+  "guid": "2r3$rZvAXF9A8BQlb75DHe",
+  "name": "Wall-Part-20",
+  "ifc_class": "IfcWall"
+ },
+ "W33": {
+  "guid": "1eXDkxbSj2SQixTDTfuiI0",
+  "name": "Wall-Int-H30",
+  "ifc_class": "IfcWall"
+ },
+ "W34": {
+  "guid": "2tdQ1MwTvD3g2Dpppz334N",
+  "name": "Wall-Int-H14",
+  "ifc_class": "IfcWall"
+ },
+ "W35": {
+  "guid": "36dL28ha576BTonktZy0kD",
+  "name": "Wall-Part-24",
+  "ifc_class": "IfcWall"
+ },
+ "W36": {
+  "guid": "2KGcIixNP0BftjxKyqx$$P",
+  "name": "Wall-Part-32",
+  "ifc_class": "IfcWall"
+ },
+ "W37": {
+  "guid": "2k98Js8ZjDTvh8_AH_VbwU",
+  "name": "Wall-Int-H6",
+  "ifc_class": "IfcWall"
+ },
+ "W38": {
+  "guid": "3FRfnMKQD9Q9fJrqxRZuzC",
+  "name": "Wall-Part-15",
+  "ifc_class": "IfcWall"
+ },
+ "W39": {
+  "guid": "0uy8uSlVnCzA8Sr8JDCABz",
+  "name": "Wall-Part-8",
+  "ifc_class": "IfcWall"
+ },
+ "W40": {
+  "guid": "1zVpK_SprD8xWYjAF2ornu",
+  "name": "Wall-Part-13",
+  "ifc_class": "IfcWall"
+ },
+ "W41": {
+  "guid": "0XXJsHlwL9HPxeBIZA$P9b",
+  "name": "Wall-Court-H28",
+  "ifc_class": "IfcWall"
+ },
+ "W42": {
+  "guid": "0b8fjwnHDDrR_8W9ls4J$D",
+  "name": "Wall-Int-H26",
+  "ifc_class": "IfcWall"
+ },
+ "W43": {
+  "guid": "00ETkQirn1KAAET9lzaSiq",
+  "name": "Wall-Court-H12",
+  "ifc_class": "IfcWall"
+ },
+ "W44": {
+  "guid": "1DX1MPwiL42Pc5kgYF6zuu",
+  "name": "Wall-Part-27",
+  "ifc_class": "IfcWall"
+ },
+ "W45": {
+  "guid": "1uV9dMNG98buy24mNWynJc",
+  "name": "Wall-Part-3",
+  "ifc_class": "IfcWall"
+ },
+ "W46": {
+  "guid": "1qsY_G_pfDvuS8kM1PEsMl",
+  "name": "Wall-Ext-E",
+  "ifc_class": "IfcWall"
+ },
+ "W47": {
+  "guid": "2Hul1laBv3WPjCvG3MwFcV",
+  "name": "Wall-Part-30",
+  "ifc_class": "IfcWall"
+ },
+ "W48": {
+  "guid": "3KCAMiYsL3UhAJUwtcemOK",
+  "name": "Wall-Part-12",
+  "ifc_class": "IfcWall"
+ },
+ "W49": {
+  "guid": "3T5tAHomr5oh1FNyxopS_R",
+  "name": "Wall-Int-H18",
+  "ifc_class": "IfcWall"
+ },
+ "W50": {
+  "guid": "0mBixx$arBdQcqHtBZIVyw",
+  "name": "Wall-Court-H8",
+  "ifc_class": "IfcWall"
+ },
+ "W51": {
+  "guid": "21XjvcNpHE4voE9FM1$7k_",
+  "name": "Wall-Part-2",
+  "ifc_class": "IfcWall"
+ },
+ "W52": {
+  "guid": "1ICUEwtdnDjhBuzxV33Zkh",
+  "name": "Wall-Int-H21",
+  "ifc_class": "IfcWall"
+ },
+ "W53": {
+  "guid": "0Xh84pr0f2hvaQjex_gDyA",
+  "name": "Wall-Part-26",
+  "ifc_class": "IfcWall"
+ },
+ "W54": {
+  "guid": "1zeAjoonXCGOxmsGuqayZe",
+  "name": "Wall-Int-H13",
+  "ifc_class": "IfcWall"
+ },
+ "W55": {
+  "guid": "0Aa5Q_6gL3xQGkhTt0S8Bs",
+  "name": "Wall-Part-7",
+  "ifc_class": "IfcWall"
+ },
+ "W56": {
+  "guid": "0s3AuSpI528OsJVkxQC42Q",
+  "name": "Wall-Court-H11",
+  "ifc_class": "IfcWall"
+ },
+ "W57": {
+  "guid": "0DBUpmU811mQ18qfm9Dbrr",
+  "name": "Wall-Part-23",
+  "ifc_class": "IfcWall"
+ },
+ "W58": {
+  "guid": "3ywfVyjXn8HA_zuCZdP9k8",
+  "name": "Wall-Part-16",
+  "ifc_class": "IfcWall"
+ },
+ "W59": {
+  "guid": "0bUDJFT4v90OYZbEwlBUnK",
+  "name": "Wall-Part-4",
+  "ifc_class": "IfcWall"
+ },
+ "W60": {
+  "guid": "2NQcTBgzD8Nw43epzMrbD$",
+  "name": "Wall-Part-14",
+  "ifc_class": "IfcWall"
+ },
+ "W61": {
+  "guid": "3p7KAU6hP739P42nBYPDye",
+  "name": "Wall-Court-H15",
+  "ifc_class": "IfcWall"
+ },
+ "W62": {
+  "guid": "2fEQ5Gzi5EAv_j7Qg9bRTi",
+  "name": "Wall-Part-31",
+  "ifc_class": "IfcWall"
+ },
+ "W63": {
+  "guid": "2sGWq9zkHCPB3Rq56JG3u_",
+  "name": "Wall-Part-11",
+  "ifc_class": "IfcWall"
+ },
+ "W64": {
+  "guid": "2gf1543iPDkef3znVzIjye",
+  "name": "Wall-Court-H20",
+  "ifc_class": "IfcWall"
+ },
+ "W65": {
+  "guid": "1Crh4xk9z0cQ0ccJIA1ck9",
+  "name": "Wall-Int-H1",
+  "ifc_class": "IfcWall"
+ },
+ "W66": {
+  "guid": "0H0nfI6bL9PB6Th2SKmamR",
+  "name": "Wall-Court-H27",
+  "ifc_class": "IfcWall"
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "model": "qwen",
+ "family": [
+  "P1 vs A0",
+  "P2 vs A0",
+  "P4 vs A0",
+  "M2 vs A0",
+  "I1 vs A0",
+  "I2 vs A0",
+  "M2 vs P4"
+ ],
+ "missing": [],
+ "holm_interim": false,
+ "holm_over": 7,
+ "contrasts": {
+  "P1 vs A0": {
+   "n_items": 32,
+   "arm": 0.516,
+   "ref": 0.525,
+   "diff": -0.009,
+   "p": 1.0,
+   "ci95": [
+    -0.178,
+    0.159
+   ],
+   "p_holm": 1.0,
+   "supported": false
+  },
+  "P2 vs A0": {
+   "n_items": 32,
+   "arm": 0.438,
+   "ref": 0.525,
+   "diff": -0.087,
+   "p": 0.2832716728327167,
+   "ci95": [
+    -0.234,
+    0.075
+   ],
+   "p_holm": 0.8498150184981501,
+   "supported": false
+  },
+  "P4 vs A0": {
+   "n_items": 32,
+   "arm": 0.391,
+   "ref": 0.525,
+   "diff": -0.134,
+   "p": 0.05749425057494251,
+   "ci95": [
+    -0.263,
+    -0.006
+   ],
+   "p_holm": 0.22997700229977003,
+   "supported": false
+  },
+  "M2 vs A0": {
+   "n_items": 32,
+   "arm": 0.188,
+   "ref": 0.525,
+   "diff": -0.338,
+   "p": 9.999000099990002e-05,
+   "ci95": [
+    -0.428,
+    -0.234
+   ],
+   "p_holm": 0.0006999300069993001,
+   "supported": true
+  },
+  "I1 vs A0": {
+   "n_items": 32,
+   "arm": 0.469,
+   "ref": 0.525,
+   "diff": -0.056,
+   "p": 0.42195780421957807,
+   "ci95": [
+    -0.194,
+    0.078
+   ],
+   "p_holm": 0.8498150184981501,
+   "supported": false
+  },
+  "I2 vs A0": {
+   "n_items": 32,
+   "arm": 0.203,
+   "ref": 0.525,
+   "diff": -0.322,
+   "p": 9.999000099990002e-05,
+   "ci95": [
+    -0.447,
+    -0.2
+   ],
+   "p_holm": 0.0006999300069993001,
+   "supported": true
+  },
+  "M2 vs P4": {
+   "n_items": 32,
+   "arm": 0.188,
+   "ref": 0.391,
+   "diff": -0.203,
+   "p": 0.009999000099990002,
+   "ci95": [
+    -0.328,
+    -0.062
+   ],
+   "p_holm": 0.04999500049995001,
+   "supported": true
+  }
+ },
+ "matched_budget": {
+  "P1": {
+   "arm_tokens": 235129,
+   "a0_tokens": 222527,
+   "ratio": 1.057,
+   "k": 1,
+   "a": 0.057,
+   "note": null,
+   "arm_miss": 0.516,
+   "a1_miss": 0.512,
+   "diff": 0.003,
+   "ci95": [
+    -0.165,
+    0.163
+   ],
+   "a1_control_fp_by_k": {
+    "1": 0,
+    "2": 0
+   }
+  },
+  "P2": {
+   "arm_tokens": 223138,
+   "a0_tokens": 222527,
+   "ratio": 1.003,
+   "k": 1,
+   "a": 0.003,
+   "note": null,
+   "arm_miss": 0.438,
+   "a1_miss": 0.524,
+   "diff": -0.087,
+   "ci95": [
+    -0.234,
+    0.069
+   ],
+   "a1_control_fp_by_k": {
+    "1": 0,
+    "2": 0
+   }
+  },
+  "P4": {
+   "arm_tokens": 367140,
+   "a0_tokens": 222527,
+   "ratio": 1.65,
+   "k": 1,
+   "a": 0.65,
+   "note": null,
+   "arm_miss": 0.391,
+   "a1_miss": 0.379,
+   "diff": 0.012,
+   "ci95": [
+    -0.11,
+    0.134
+   ],
+   "a1_control_fp_by_k": {
+    "1": 0,
+    "2": 0
+   }
+  },
+  "M2": {
+   "arm_tokens": 540632,
+   "a0_tokens": 222527,
+   "ratio": 2.43,
+   "k": 2,
+   "a": 0.43,
+   "note": null,
+   "arm_miss": 0.188,
+   "a1_miss": 0.244,
+   "diff": -0.056,
+   "ci95": [
+    -0.151,
+    0.041
+   ],
+   "a1_control_fp_by_k": {
+    "2": 0,
+    "3": 0
+   }
+  },
+  "I1": {
+   "arm_tokens": 218348,
+   "a0_tokens": 222527,
+   "ratio": 0.981,
+   "k": 1,
+   "a": 0.0,
+   "note": "T < T_1: compared with k = 1",
+   "arm_miss": 0.469,
+   "a1_miss": 0.525,
+   "diff": -0.056,
+   "ci95": [
+    -0.188,
+    0.078
+   ],
+   "a1_control_fp_by_k": {
+    "1": 0,
+    "2": 0
+   }
+  },
+  "I2": {
+   "arm_tokens": 271509,
+   "a0_tokens": 222527,
+   "ratio": 1.22,
+   "k": 1,
+   "a": 0.22,
+   "note": null,
+   "arm_miss": 0.203,
+   "a1_miss": 0.475,
+   "diff": -0.272,
+   "ci95": [
+    -0.392,
+    -0.154
+   ],
+   "a1_control_fp_by_k": {
+    "1": 0,
+    "2": 0
+   }
+  }
+ },
+ "descriptive": {
+  "I2 vs I1": {
+   "n_items": 32,
+   "arm": 0.203,
+   "ref": 0.469,
+   "diff": -0.266,
+   "p": 0.0028997100289971,
+   "ci95": [
+    -0.453,
+    -0.094
+   ]
+  }
+ },
+ "matched_budget_spread": {
+  "I2": {
+   "spread_tokens": 167161,
+   "n_episodes": 128,
+   "per_episode": 1306,
+   "arm_tokens": 272815,
+   "a0_tokens": 222527,
+   "ratio": 1.226,
+   "k": 1,
+   "a": 0.226,
+   "note": null,
+   "arm_miss": 0.203,
+   "a1_miss": 0.474,
+   "diff": -0.271,
+   "ci95": [
+    -0.39,
+    -0.152
+   ],
+   "a1_control_fp_by_k": {
+    "1": 0,
+    "2": 0
+   }
+  }
+ }
+}

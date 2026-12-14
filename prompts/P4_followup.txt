@@ -1,0 +1,3 @@
+Before your answer is final, check it again. Do not assume your first answer is right. Use the query tools to look
+for check instances whose status changes but that you did not list, and for listed instances whose status does not
+change. Then give your final answer in the OUTPUT format above.

@@ -1,0 +1,772 @@
+{
+ "rulesets": {
+  "A": {
+   "target": "route_distance",
+   "relaxed_limits": {
+    "corridor_width": "own limit 1.12 (baseline passes)",
+    "door_width": "own limit 0.85 (baseline passes)",
+    "egress": "own limit 1 (baseline passes)",
+    "opening_fit": "relaxed -0.6600 (baseline worst -0.3600 - 0.30 m; 41 instances fail the own limit [0.1])",
+    "room_area": "own limit 6.5 (baseline passes)",
+    "window_ratio": "own limit 0.08 (baseline passes)"
+   },
+   "route": {
+    "storey/0.02": {
+     "admissible_edits": 1041,
+     "items_by_hop": {
+      "d<=1": 69,
+      "d=2": 7,
+      "d>=3": 18
+     },
+     "distinct_by_hop": {
+      "d<=1": 11,
+      "d=2": 1,
+      "d>=3": 2
+     },
+     "distinct": 14,
+     "distinct_d2plus": 3,
+     "rooms": 8,
+     "storeys": 5,
+     "units": 5,
+     "distinct_with_control": 11,
+     "distinct_with_control_same_magnitude": 8,
+     "zone_limits": {
+      "DG1": 14.695,
+      "DG2": 8.8182,
+      "EG": 16.7997,
+      "OG1": 15.2737,
+      "UG1": 8.1737
+     }
+    },
+    "storey/0.05": {
+     "admissible_edits": 1041,
+     "items_by_hop": {
+      "d<=1": 48,
+      "d=2": 5,
+      "d>=3": 14
+     },
+     "distinct_by_hop": {
+      "d<=1": 10,
+      "d=2": 1,
+      "d>=3": 2
+     },
+     "distinct": 13,
+     "distinct_d2plus": 3,
+     "rooms": 7,
+     "storeys": 5,
+     "units": 5,
+     "distinct_with_control": 10,
+     "distinct_with_control_same_magnitude": 7,
+     "zone_limits": {
+      "DG1": 14.725,
+      "DG2": 8.8482,
+      "EG": 16.8297,
+      "OG1": 15.3037,
+      "UG1": 8.2037
+     }
+    },
+    "storey/0.1": {
+     "admissible_edits": 1041,
+     "items_by_hop": {
+      "d<=1": 24,
+      "d=2": 2,
+      "d>=3": 10
+     },
+     "distinct_by_hop": {
+      "d<=1": 9,
+      "d=2": 1,
+      "d>=3": 2
+     },
+     "distinct": 12,
+     "distinct_d2plus": 3,
+     "rooms": 7,
+     "storeys": 5,
+     "units": 5,
+     "distinct_with_control": 9,
+     "distinct_with_control_same_magnitude": 9,
+     "zone_limits": {
+      "DG1": 14.775,
+      "DG2": 8.8982,
+      "EG": 16.8797,
+      "OG1": 15.3537,
+      "UG1": 8.2537
+     }
+    },
+    "storey/0.2": {
+     "admissible_edits": 1041,
+     "items_by_hop": {
+      "d<=1": 6,
+      "d=2": 0,
+      "d>=3": 6
+     },
+     "distinct_by_hop": {
+      "d<=1": 2,
+      "d=2": 0,
+      "d>=3": 2
+     },
+     "distinct": 4,
+     "distinct_d2plus": 2,
+     "rooms": 6,
+     "storeys": 4,
+     "units": 4,
+     "distinct_with_control": 2,
+     "distinct_with_control_same_magnitude": 2,
+     "zone_limits": {
+      "DG1": 14.875,
+      "DG2": 8.9982,
+      "EG": 16.9797,
+      "OG1": 15.4537,
+      "UG1": 8.3537
+     }
+    },
+    "storey/0.3": {
+     "admissible_edits": 1041,
+     "items_by_hop": {
+      "d<=1": 3,
+      "d=2": 0,
+      "d>=3": 2
+     },
+     "distinct_by_hop": {
+      "d<=1": 2,
+      "d=2": 0,
+      "d>=3": 1
+     },
+     "distinct": 3,
+     "distinct_d2plus": 1,
+     "rooms": 4,
+     "storeys": 4,
+     "units": 4,
+     "distinct_with_control": 2,
+     "distinct_with_control_same_magnitude": 1,
+     "zone_limits": {
+      "DG1": 14.975,
+      "DG2": 9.0982,
+      "EG": 17.0797,
+      "OG1": 15.5537,
+      "UG1": 8.4537
+     }
+    },
+    "unit/0.02": {
+     "admissible_edits": 1041,
+     "items_by_hop": {
+      "d<=1": 99,
+      "d=2": 13,
+      "d>=3": 18
+     },
+     "distinct_by_hop": {
+      "d<=1": 14,
+      "d=2": 2,
+      "d>=3": 2
+     },
+     "distinct": 18,
+     "distinct_d2plus": 4,
+     "rooms": 10,
+     "storeys": 5,
+     "units": 7,
+     "distinct_with_control": 14,
+     "distinct_with_control_same_magnitude": 11,
+     "zone_limits": {
+      "001": 11.0905,
+      "002": 16.7997,
+      "003": 9.8173,
+      "004": 15.2737,
+      "005": 7.23,
+      "006": 14.695,
+      "007": 8.8182,
+      "A01": 8.1737
+     }
+    },
+    "unit/0.05": {
+     "admissible_edits": 1041,
+     "items_by_hop": {
+      "d<=1": 68,
+      "d=2": 11,
+      "d>=3": 14
+     },
+     "distinct_by_hop": {
+      "d<=1": 12,
+      "d=2": 2,
+      "d>=3": 2
+     },
+     "distinct": 16,
+     "distinct_d2plus": 4,
+     "rooms": 9,
+     "storeys": 5,
+     "units": 7,
+     "distinct_with_control": 13,
+     "distinct_with_control_same_magnitude": 13,
+     "zone_limits": {
+      "001": 11.1205,
+      "002": 16.8297,
+      "003": 9.8473,
+      "004": 15.3037,
+      "005": 7.26,
+      "006": 14.725,
+      "007": 8.8482,
+      "A01": 8.2037
+     }
+    },
+    "unit/0.1": {
+     "admissible_edits": 1041,
+     "items_by_hop": {
+      "d<=1": 38,
+      "d=2": 6,
+      "d>=3": 10
+     },
+     "distinct_by_hop": {
+      "d<=1": 11,
+      "d=2": 2,
+      "d>=3": 2
+     },
+     "distinct": 15,
+     "distinct_d2plus": 4,
+     "rooms": 9,
+     "storeys": 5,
+     "units": 7,
+     "distinct_with_control": 13,
+     "distinct_with_control_same_magnitude": 12,
+     "zone_limits": {
+      "001": 11.1705,
+      "002": 16.8797,
+      "003": 9.8973,
+      "004": 15.3537,
+      "005": 7.31,
+      "006": 14.775,
+      "007": 8.8982,
+      "A01": 8.2537
+     }
+    },
+    "unit/0.2": {
+     "admissible_edits": 1041,
+     "items_by_hop": {
+      "d<=1": 11,
+      "d=2": 2,
+      "d>=3": 6
+     },
+     "distinct_by_hop": {
+      "d<=1": 4,
+      "d=2": 1,
+      "d>=3": 2
+     },
+     "distinct": 7,
+     "distinct_d2plus": 3,
+     "rooms": 8,
+     "storeys": 4,
+     "units": 6,
+     "distinct_with_control": 5,
+     "distinct_with_control_same_magnitude": 4,
+     "zone_limits": {
+      "001": 11.2705,
+      "002": 16.9797,
+      "003": 9.9973,
+      "004": 15.4537,
+      "005": 7.41,
+      "006": 14.875,
+      "007": 8.9982,
+      "A01": 8.3537
+     }
+    },
+    "unit/0.3": {
+     "admissible_edits": 1041,
+     "items_by_hop": {
+      "d<=1": 5,
+      "d=2": 0,
+      "d>=3": 2
+     },
+     "distinct_by_hop": {
+      "d<=1": 3,
+      "d=2": 0,
+      "d>=3": 1
+     },
+     "distinct": 4,
+     "distinct_d2plus": 1,
+     "rooms": 5,
+     "storeys": 4,
+     "units": 5,
+     "distinct_with_control": 3,
+     "distinct_with_control_same_magnitude": 3,
+     "zone_limits": {
+      "001": 11.3705,
+      "002": 17.0797,
+      "003": 10.0973,
+      "004": 15.5537,
+      "005": 7.51,
+      "006": 14.975,
+      "007": 9.0982,
+      "A01": 8.4537
+     }
+    }
+   },
+   "opening_fit_slice": {
+    "admissible_edits": 1041,
+    "items_by_hop": {
+     "d<=1": 0,
+     "d=2": 59,
+     "d>=3": 0
+    },
+    "distinct_by_hop": {
+     "d<=1": 0,
+     "d=2": 16,
+     "d>=3": 0
+    },
+    "distinct": 16,
+    "distinct_d2plus": 16,
+    "rooms": 17,
+    "storeys": 5,
+    "units": 1,
+    "distinct_with_control": 16,
+    "distinct_with_control_same_magnitude": 7,
+    "relaxed_limits": {
+     "corridor_width": "own limit 1.12 (baseline passes)",
+     "door_width": "own limit 0.85 (baseline passes)",
+     "egress": "own limit 1 (baseline passes)",
+     "room_area": "own limit 6.5 (baseline passes)",
+     "route_distance": "relaxed 17.0797 (baseline worst 16.7797 + 0.30 m; 29 instances fail the own limit [8.0])",
+     "window_ratio": "own limit 0.08 (baseline passes)"
+    }
+   }
+  },
+  "B": {
+   "target": "travel_adb",
+   "relaxed_limits": {
+    "corridor_width": "own limit 1.0/1.2 (baseline passes)",
+    "door_width": "own limit 0.8 (baseline passes)",
+    "egress": "own limit 1 (baseline passes)",
+    "opening_fit": "relaxed -0.6600 (baseline worst -0.3600 - 0.30 m; 41 instances fail the own limit [0.1])",
+    "route_oib": "own limit 40.0 (baseline passes)",
+    "window_ratio": "own limit 0.12 (baseline passes)"
+   },
+   "route": {
+    "storey/0.02": {
+     "admissible_edits": 1043,
+     "items_by_hop": {
+      "d<=1": 42,
+      "d=2": 6,
+      "d>=3": 21
+     },
+     "distinct_by_hop": {
+      "d<=1": 5,
+      "d=2": 1,
+      "d>=3": 2
+     },
+     "distinct": 8,
+     "distinct_d2plus": 3,
+     "rooms": 4,
+     "storeys": 4,
+     "units": 4,
+     "distinct_with_control": 0,
+     "distinct_with_control_same_magnitude": 0,
+     "zone_limits": {
+      "DG1": 14.5147,
+      "DG2": 11.0804,
+      "EG": 14.5145,
+      "OG1": 15.6069
+     }
+    },
+    "storey/0.05": {
+     "admissible_edits": 1043,
+     "items_by_hop": {
+      "d<=1": 40,
+      "d=2": 4,
+      "d>=3": 17
+     },
+     "distinct_by_hop": {
+      "d<=1": 3,
+      "d=2": 1,
+      "d>=3": 2
+     },
+     "distinct": 6,
+     "distinct_d2plus": 3,
+     "rooms": 4,
+     "storeys": 4,
+     "units": 4,
+     "distinct_with_control": 4,
+     "distinct_with_control_same_magnitude": 4,
+     "zone_limits": {
+      "DG1": 14.5447,
+      "DG2": 11.1104,
+      "EG": 14.5445,
+      "OG1": 15.6369
+     }
+    },
+    "storey/0.1": {
+     "admissible_edits": 1043,
+     "items_by_hop": {
+      "d<=1": 34,
+      "d=2": 2,
+      "d>=3": 11
+     },
+     "distinct_by_hop": {
+      "d<=1": 3,
+      "d=2": 1,
+      "d>=3": 2
+     },
+     "distinct": 6,
+     "distinct_d2plus": 3,
+     "rooms": 4,
+     "storeys": 4,
+     "units": 4,
+     "distinct_with_control": 5,
+     "distinct_with_control_same_magnitude": 1,
+     "zone_limits": {
+      "DG1": 14.5947,
+      "DG2": 11.1604,
+      "EG": 14.5945,
+      "OG1": 15.6869
+     }
+    },
+    "storey/0.2": {
+     "admissible_edits": 1043,
+     "items_by_hop": {
+      "d<=1": 24,
+      "d=2": 0,
+      "d>=3": 6
+     },
+     "distinct_by_hop": {
+      "d<=1": 3,
+      "d=2": 0,
+      "d>=3": 1
+     },
+     "distinct": 4,
+     "distinct_d2plus": 1,
+     "rooms": 4,
+     "storeys": 4,
+     "units": 4,
+     "distinct_with_control": 4,
+     "distinct_with_control_same_magnitude": 2,
+     "zone_limits": {
+      "DG1": 14.6947,
+      "DG2": 11.2604,
+      "EG": 14.6945,
+      "OG1": 15.7869
+     }
+    },
+    "storey/0.3": {
+     "admissible_edits": 1043,
+     "items_by_hop": {
+      "d<=1": 18,
+      "d=2": 0,
+      "d>=3": 2
+     },
+     "distinct_by_hop": {
+      "d<=1": 3,
+      "d=2": 0,
+      "d>=3": 1
+     },
+     "distinct": 4,
+     "distinct_d2plus": 1,
+     "rooms": 4,
+     "storeys": 4,
+     "units": 4,
+     "distinct_with_control": 3,
+     "distinct_with_control_same_magnitude": 2,
+     "zone_limits": {
+      "DG1": 14.7947,
+      "DG2": 11.3604,
+      "EG": 14.7945,
+      "OG1": 15.8869
+     }
+    },
+    "unit/0.02": {
+     "admissible_edits": 1043,
+     "items_by_hop": {
+      "d<=1": 71,
+      "d=2": 14,
+      "d>=3": 21
+     },
+     "distinct_by_hop": {
+      "d<=1": 7,
+      "d=2": 3,
+      "d>=3": 2
+     },
+     "distinct": 12,
+     "distinct_d2plus": 5,
+     "rooms": 6,
+     "storeys": 4,
+     "units": 6,
+     "distinct_with_control": 0,
+     "distinct_with_control_same_magnitude": 0,
+     "zone_limits": {
+      "001": 11.5357,
+      "002": 14.5145,
+      "003": 11.5357,
+      "004": 15.6069,
+      "006": 14.5147,
+      "007": 11.0804
+     }
+    },
+    "unit/0.05": {
+     "admissible_edits": 1043,
+     "items_by_hop": {
+      "d<=1": 69,
+      "d=2": 12,
+      "d>=3": 17
+     },
+     "distinct_by_hop": {
+      "d<=1": 5,
+      "d=2": 3,
+      "d>=3": 2
+     },
+     "distinct": 10,
+     "distinct_d2plus": 5,
+     "rooms": 6,
+     "storeys": 4,
+     "units": 6,
+     "distinct_with_control": 8,
+     "distinct_with_control_same_magnitude": 8,
+     "zone_limits": {
+      "001": 11.5657,
+      "002": 14.5445,
+      "003": 11.5657,
+      "004": 15.6369,
+      "006": 14.5447,
+      "007": 11.1104
+     }
+    },
+    "unit/0.1": {
+     "admissible_edits": 1043,
+     "items_by_hop": {
+      "d<=1": 58,
+      "d=2": 7,
+      "d>=3": 11
+     },
+     "distinct_by_hop": {
+      "d<=1": 5,
+      "d=2": 3,
+      "d>=3": 2
+     },
+     "distinct": 10,
+     "distinct_d2plus": 5,
+     "rooms": 6,
+     "storeys": 4,
+     "units": 6,
+     "distinct_with_control": 10,
+     "distinct_with_control_same_magnitude": 3,
+     "zone_limits": {
+      "001": 11.6157,
+      "002": 14.5945,
+      "003": 11.6157,
+      "004": 15.6869,
+      "006": 14.5947,
+      "007": 11.1604
+     }
+    },
+    "unit/0.2": {
+     "admissible_edits": 1043,
+     "items_by_hop": {
+      "d<=1": 39,
+      "d=2": 2,
+      "d>=3": 6
+     },
+     "distinct_by_hop": {
+      "d<=1": 5,
+      "d=2": 1,
+      "d>=3": 1
+     },
+     "distinct": 7,
+     "distinct_d2plus": 2,
+     "rooms": 6,
+     "storeys": 4,
+     "units": 6,
+     "distinct_with_control": 7,
+     "distinct_with_control_same_magnitude": 3,
+     "zone_limits": {
+      "001": 11.7157,
+      "002": 14.6945,
+      "003": 11.7157,
+      "004": 15.7869,
+      "006": 14.6947,
+      "007": 11.2604
+     }
+    },
+    "unit/0.3": {
+     "admissible_edits": 1043,
+     "items_by_hop": {
+      "d<=1": 30,
+      "d=2": 0,
+      "d>=3": 2
+     },
+     "distinct_by_hop": {
+      "d<=1": 5,
+      "d=2": 0,
+      "d>=3": 1
+     },
+     "distinct": 6,
+     "distinct_d2plus": 1,
+     "rooms": 6,
+     "storeys": 4,
+     "units": 6,
+     "distinct_with_control": 5,
+     "distinct_with_control_same_magnitude": 3,
+     "zone_limits": {
+      "001": 11.8157,
+      "002": 14.7945,
+      "003": 11.8157,
+      "004": 15.8869,
+      "006": 14.7947,
+      "007": 11.3604
+     }
+    }
+   },
+   "opening_fit_slice": {
+    "admissible_edits": 1043,
+    "items_by_hop": {
+     "d<=1": 0,
+     "d=2": 60,
+     "d>=3": 0
+    },
+    "distinct_by_hop": {
+     "d<=1": 0,
+     "d=2": 16,
+     "d>=3": 0
+    },
+    "distinct": 16,
+    "distinct_d2plus": 16,
+    "rooms": 17,
+    "storeys": 5,
+    "units": 1,
+    "distinct_with_control": 16,
+    "distinct_with_control_same_magnitude": 7,
+    "relaxed_limits": {
+     "corridor_width": "own limit 1.0/1.2 (baseline passes)",
+     "door_width": "own limit 0.8 (baseline passes)",
+     "egress": "own limit 1 (baseline passes)",
+     "route_oib": "own limit 40.0 (baseline passes)",
+     "travel_adb": "relaxed 15.8869 (baseline worst 15.5869 + 0.30 m; 12 instances fail the own limit [9.0])",
+     "window_ratio": "own limit 0.12 (baseline passes)"
+    }
+   }
+  }
+ },
+ "best": {
+  "ruleset": "B",
+  "family": "travel_adb",
+  "zoning": "unit",
+  "m": 0.1,
+  "distinct_d2plus": 5,
+  "distinct_by_hop": {
+   "d<=1": 5,
+   "d=2": 3,
+   "d>=3": 2
+  },
+  "examples": [
+   {
+    "wall": "0Cxa1GFKPEzBwrkrYKLa0X",
+    "wall_storey": "EG",
+    "edit": "-0.20 m along the normal",
+    "dxdy": [
+     0.1282,
+     -0.1535
+    ],
+    "hop": "d>=3",
+    "controls": 3,
+    "flips": [
+     {
+      "check": "travel_adb:0lyf6J9eDDahUwhHtE_sg4",
+      "room": "Zimmer EG",
+      "before": 14.4945,
+      "after": 14.6219,
+      "zone": "002",
+      "zone_limit": 14.5945,
+      "margin": 0.0274,
+      "hop": "d>=3",
+      "route": [
+       "Zimmer",
+       "Gang",
+       "Wohnk\u00fcche",
+       "Vorr."
+      ]
+     }
+    ]
+   },
+   {
+    "wall": "1WSy6ubZDCFhl1EMLW1JhZ",
+    "wall_storey": "DG1",
+    "edit": "+0.30 m along the normal",
+    "dxdy": [
+     -0.2302,
+     -0.1924
+    ],
+    "hop": "d>=3",
+    "controls": 1,
+    "flips": [
+     {
+      "check": "travel_adb:2XCu2s_hfAMgQrv1sfHNc4",
+      "room": "Zimmer DG1",
+      "before": 14.4947,
+      "after": 14.6242,
+      "zone": "006",
+      "zone_limit": 14.5947,
+      "margin": 0.0295,
+      "hop": "d>=3",
+      "route": [
+       "Zimmer",
+       "Gang",
+       "Wohnk\u00fcche",
+       "Vorr."
+      ]
+     }
+    ]
+   },
+   {
+    "wall": "1dDxlQoPT2_OoXM1I9fuQ$",
+    "wall_storey": "EG",
+    "edit": "+0.15 m along the normal",
+    "dxdy": [
+     0.1151,
+     0.0962
+    ],
+    "hop": "d=2",
+    "controls": 5,
+    "flips": [
+     {
+      "check": "travel_adb:3jZsk5m7j9iQ00vVSop8cy",
+      "room": "Wohnk\u00fcche EG",
+      "before": 11.5157,
+      "after": 11.6399,
+      "zone": "001",
+      "zone_limit": 11.6157,
+      "margin": 0.0243,
+      "hop": "d=2",
+      "route": [
+       "Wohnk\u00fcche",
+       "Vorr."
+      ]
+     }
+    ]
+   }
+  ],
+  "zone_limit_table": [
+   {
+    "zone": "001",
+    "family": "travel_adb",
+    "limit_m": 11.6157
+   },
+   {
+    "zone": "002",
+    "family": "travel_adb",
+    "limit_m": 14.5945
+   },
+   {
+    "zone": "003",
+    "family": "travel_adb",
+    "limit_m": 11.6157
+   },
+   {
+    "zone": "004",
+    "family": "travel_adb",
+    "limit_m": 15.6869
+   },
+   {
+    "zone": "006",
+    "family": "travel_adb",
+    "limit_m": 14.5947
+   },
+   {
+    "zone": "007",
+    "family": "travel_adb",
+    "limit_m": 11.1604
+   }
+  ]
+ }
+}

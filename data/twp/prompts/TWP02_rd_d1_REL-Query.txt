@@ -1,0 +1,107 @@
+TASK: The edit below will be applied to the IFC building model behind the query tools. Predict which automated check instances change status because of the edit (pass -> fail, fail -> pass). The model itself is not shown here: inspect the pre-edit model with the query tools.
+
+RULES CHECKED:
+All coordinates are world x, y in metres (the plan is rotated: nothing is axis-aligned). Every rule passes when
+its value is on the right side of its limit; equality passes. Definitions used by the rules:
+- Space polygon = get_elements polygon_xy (the clear floor polygon at 1.0 m above the storey floor, bounded only by the
+  room-side faces of walls and by vertical virtual boundaries); area = net_floor_area_m2; centroid = centroid_xy.
+- Wall centre line = axis_start -> axis_end (the wall body's ends); t = thickness. Door / window position =
+  centre_xy (on the host wall's centre line), width, height, sill (above the host wall's base).
+- An opening O LINKS a space S when the distance from O's centre_xy to S's polygon is <= t_host / 2 + 0.10 m. A door
+  that links two spaces CONNECTS them. The rules cover the spaces with object_type ROOM, CIRCULATION or STAIR and the
+  doors / windows that link at least one of them.
+- A door's PASSAGE is the rectangle width x (t_host + 0.20 m) centred on its centre_xy, aligned with the host wall.
+- STOREY EXIT: on storey L0, the door D009 (its centre_xy); on every other storey, any point of the virtual
+  boundary between its CIRCULATION lobby and its STAIR space (listed under MODEL DATA; the truth samples these
+  boundaries at points 0.02 m apart).
+R1 door_width (each door): width >= 0.85 m.
+R3 corridor_width (each CIRCULATION space with at least two portals): portals = the point of the space polygon's
+  boundary nearest to each door that links the space, and the segments of each virtual boundary of the space. Let
+  E(r) be the polygon eroded by r; a portal is attached to every connected piece of E(r) within r + 0.30 m of it.
+  The value is the walking-path bottleneck 2r*: the smallest 2r at which some pair of portals no longer shares a
+  piece (a recess up to 0.30 m deep never narrows the path; this is not the largest inscribed circle). Pass iff
+  2r* >= 1.12 m.
+R4 room_area (each HABITABLE room): area >= 6.5 m^2.
+R5 window_ratio (each HABITABLE room): (sum of width x height of the windows that link the room through an external
+  wall (is_external), plus the GLAZED DOORS listed under MODEL DATA that do so) / area >= 0.08.
+R6 egress (each ROOM; value 1 or 0): a room of a flat must be reachable from one of its flat's entrance doors through
+  doors that connect spaces of that flat; a room outside the flats must be reachable through doors from a COMMON
+  CIRCULATION space, or have its own door in an external wall. Pass iff the value >= 1.
+R7 route_distance (each ROOM that has a route): a network whose nodes are the centre_xy of every door that connects
+  two covered spaces plus the storey exits, and whose edges are, inside each ROOM or CIRCULATION space (never a STAIR),
+  the shortest path between two of its nodes that stays inside its polygon or a door passage (bending only at
+  polygon corners). The route length of room S = the minimum over S's doors d of [the shortest path inside S from S's
+  centroid to d] + [the shortest network path from d to an exit of S's storey]. After leaving S the route may cross
+  rooms and circulation spaces. Pass iff the length <= the room's limit in the LIMIT TABLE.
+R8 served_area (each storey EXIT ELEMENT listed in the LIMIT TABLE): a room's R7 route ends at one exit element: the
+  storey L0 exit door, or the virtual boundary element (one of the lobby's virtual boundaries to the STAIR space) that
+  contains the route's end point (the nearest exit point). The value is the sum of the areas of the HABITABLE rooms
+  whose R7 route ends at that element (continuous m^2, no rounding). Pass iff the sum <= the element's limit in the
+  LIMIT TABLE.
+
+CHECK INSTANCES: one door_width instance per covered door; one corridor_width instance per CIRCULATION space
+with at least two portals; one room_area and one window_ratio instance per HABITABLE room; one egress and one
+route_distance instance per ROOM (route_distance only if the room has a route); one served_area instance per storey
+exit listed in the LIMIT TABLE. A check id is "<family>:<subject id>" (subject =
+the door for door_width, the exit (a door or a virtual boundary) for served_area, the space for all other families;
+subject id = the element id used by the query tools).
+There is no check inventory in this task: every check instance currently passes (get_building_summary lists no
+failing check).
+
+MODEL DATA (from the model's property sets; not reported by the query tools):
+- HABITABLE rooms: S023, S028, S038, S040, S044, S045, S046, S049, S054, S061, S063, S069, S076, S084, S107, S108.
+- COMMON CIRCULATION spaces: S018, S030, S048, S079, S099.
+- GLAZED DOORS counted as windows by R5: D008, D013, D014, D019, D020, D023, D025, D030, D034, D036, D039, D047, D059, D065, D073, D074, D076.
+- Flats (spaces of the flat; entrance doors):
+    F1: spaces S019, S021, S022, S040, S044; entrance doors D011
+    F2: spaces S023, S026, S027, S028, S029, S037, S038, S041, S042, S045; entrance doors D016
+    F3: spaces S049, S054, S065, S066, S070; entrance doors D040
+    F4: spaces S046, S051, S052, S053, S055, S061, S063, S064, S068, S069; entrance doors D038
+    F5: spaces S085, S087, S091; entrance doors D062
+    F6: spaces S071, S074, S075, S076, S077, S084, S089, S094; entrance doors D064
+    F7: spaces S101, S102, S107, S108; entrance doors D078
+- Storey exits: storey L-1: virtual boundary V003, V004, V013; storey L0: door D009; storey L1: virtual boundary V026, V028, V033; storey L2: virtual boundary V035, V036, V038; storey L3: virtual boundary V039, V041, V042.
+
+LIMIT TABLE (per instance; the unedited model passes every instance):
+- route_distance (R7), per room, in m (each flat's rooms share the flat's limit):
+    S021, S022, S040, S044: <= 11.1705
+    S023, S026, S027, S028, S037, S038, S042, S045: <= 16.8797
+    S049, S054, S065, S070: <= 9.8973
+    S046, S051, S052, S053, S055, S061, S063, S069: <= 15.3537
+    S085, S087: <= 7.3100
+    S071, S075, S076, S077, S084, S094: <= 14.7750
+    S102, S107, S108: <= 8.8982
+    S006, S010, S014, S016: <= 8.2537
+- served_area (R8), per storey exit, in m^2:
+    served_area:D009 <= 126.1544
+    served_area:V028 <= 142.2674
+    served_area:V038 <= 50.8644
+    served_area:V039 <= 61.8923
+
+OPERATION SEMANTICS (all coordinates in metres, world frame):
+  move_element(element, dx, dy): a wall moves rigidly by (dx, dy), which is perpendicular to its centre line (along
+      its normal_xy).
+All operations of the edit are applied first, in the listed order; the model is then regenerated once.
+REGENERATION (the single regeneration after all operations):
+  - The doors / windows hosted in the moved wall move with it by (dx, dy).
+  - Wall ends are re-solved from the wall connections (get_related_elements, IfcRelConnectsPathElements with
+      this_end / other_end): a wall joined at its start or end to the moved wall stretches or shrinks to meet it; its
+      own doors / windows keep their world position.
+  - Every space polygon is re-derived from the new wall faces and the (unchanged) virtual boundaries, so the spaces
+      on both sides of the moved wall change shape and area; every rule is then evaluated again on the new model.
+  - Nothing else moves; in particular no door / window is shifted to stay inside a space or a wall segment.
+
+EDIT (frozen action list, applied in this order):
+{"op": "move_element", "element": "W008", "dx": 0.7674, "dy": 0.6412}
+
+QUERY TOOLS (every tool returns the PRE-EDIT model as JSON; element ids such as W001 are arbitrary labels; coordinates in metres, world frame, 4 decimals):
+  - get_building_summary(): storeys, element counts per IFC class, pre-existing FAILING check issues
+  - list_elements(ifc_class=None, storey=None, limit=50, offset=0): paged element ids, optional IFC class / storey filter
+  - query_spatial_box(xmin, ymin, zmin, xmax, ymax, zmax, ifc_class=None, limit=50, offset=0): paged element ids whose bounding box intersects a 3D box
+  - get_elements(element_ids): full geometry and attributes of up to 50 elements (walls: axis_start, axis_end, normal_xy, thickness, height, is_external; doors / windows: centre_xy, width, height, sill; spaces: object_type, polygon_xy, centroid_xy, net_floor_area_m2; virtual boundaries: segment_xy)
+  - get_related_elements(element_ids, rel_types=None, limit=50, offset=0): native IFC relationships (one hop) of up to 50 elements, grouped by source element: space boundaries (physical and virtual), the openings filling a wall, and wall connections (this_end / other_end)
+
+OUTPUT: when you have finished querying, reply with ONE JSON object and nothing else:
+{"notes": "<at most 3 short sentences>", "changed_checks": ["<family>:<subject id>", ...]}
+List EVERY check instance whose pass/fail status after the edit differs from its status before the edit. Check
+instances you do not list are taken as UNCHANGED. If you predict that nothing changes, return "changed_checks": [].

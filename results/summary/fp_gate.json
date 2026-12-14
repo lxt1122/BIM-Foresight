@@ -1,0 +1,556 @@
+{
+ "gate": 0.05,
+ "rule": "pass if control FP (ITT), control FP (worst case) and damaging over-reporting are each <= 0.05 (point estimates; CIs reported, not compared)",
+ "models": {
+  "qwen": {
+   "A0": {
+    "control_fp_itt": {
+     "x": 0,
+     "n": 160,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "control_fp_worst": {
+     "x": 2,
+     "n": 160,
+     "rate": 0.0125,
+     "ci95": [
+      0.0,
+      0.031
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 160,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 138,
+     "extra": 0,
+     "listed": 138,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "P1": {
+    "control_fp_itt": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "control_fp_worst": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 59,
+     "extra": 0,
+     "listed": 59,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "P2": {
+    "control_fp_itt": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "control_fp_worst": {
+     "x": 2,
+     "n": 64,
+     "rate": 0.0312,
+     "ci95": [
+      0.0,
+      0.078
+     ]
+    },
+    "damaging_over": {
+     "x": 2,
+     "n": 64,
+     "rate": 0.0312,
+     "ci95": [
+      0.0,
+      0.078
+     ]
+    },
+    "precision": {
+     "hits": 64,
+     "extra": 2,
+     "listed": 66,
+     "value": 0.9697,
+     "ci95": [
+      0.931,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "P4": {
+    "control_fp_itt": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "control_fp_worst": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 67,
+     "extra": 0,
+     "listed": 67,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "M2": {
+    "control_fp_itt": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "control_fp_worst": {
+     "x": 1,
+     "n": 64,
+     "rate": 0.0156,
+     "ci95": [
+      0.0,
+      0.047
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 84,
+     "extra": 0,
+     "listed": 84,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "I1": {
+    "control_fp_itt": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "control_fp_worst": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 64,
+     "extra": 0,
+     "listed": 64,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "I2": {
+    "control_fp_itt": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "control_fp_worst": {
+     "x": 2,
+     "n": 64,
+     "rate": 0.0312,
+     "ci95": [
+      0.0,
+      0.078
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 75,
+     "extra": 0,
+     "listed": 75,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   }
+  },
+  "sonnet": {
+   "A0": {
+    "control_fp_itt": {
+     "x": 2,
+     "n": 160,
+     "rate": 0.0125,
+     "ci95": [
+      0.0,
+      0.031
+     ]
+    },
+    "control_fp_worst": {
+     "x": 2,
+     "n": 160,
+     "rate": 0.0125,
+     "ci95": [
+      0.0,
+      0.031
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 160,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 93,
+     "extra": 0,
+     "listed": 93,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "P2": {
+    "control_fp_itt": {
+     "x": 2,
+     "n": 64,
+     "rate": 0.0312,
+     "ci95": [
+      0.0,
+      0.078
+     ]
+    },
+    "control_fp_worst": {
+     "x": 2,
+     "n": 64,
+     "rate": 0.0312,
+     "ci95": [
+      0.0,
+      0.078
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 48,
+     "extra": 0,
+     "listed": 48,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "P4": {
+    "control_fp_itt": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "control_fp_worst": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 69,
+     "extra": 0,
+     "listed": 69,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "M2": {
+    "control_fp_itt": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "control_fp_worst": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 68,
+     "extra": 0,
+     "listed": 68,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "I1": {
+    "control_fp_itt": {
+     "x": 1,
+     "n": 64,
+     "rate": 0.0156,
+     "ci95": [
+      0.0,
+      0.047
+     ]
+    },
+    "control_fp_worst": {
+     "x": 1,
+     "n": 64,
+     "rate": 0.0156,
+     "ci95": [
+      0.0,
+      0.047
+     ]
+    },
+    "damaging_over": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "precision": {
+     "hits": 59,
+     "extra": 0,
+     "listed": 59,
+     "value": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   },
+   "I2": {
+    "control_fp_itt": {
+     "x": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "control_fp_worst": {
+     "x": 1,
+     "n": 64,
+     "rate": 0.0156,
+     "ci95": [
+      0.0,
+      0.047
+     ]
+    },
+    "damaging_over": {
+     "x": 1,
+     "n": 64,
+     "rate": 0.0156,
+     "ci95": [
+      0.0,
+      0.047
+     ]
+    },
+    "precision": {
+     "hits": 88,
+     "extra": 1,
+     "listed": 89,
+     "value": 0.9888,
+     "ci95": [
+      0.966,
+      1.0
+     ]
+    },
+    "n_control_items": 32,
+    "n_primary_items": 32,
+    "pass": true
+   }
+  }
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "3/GEO": {
+  "calls": 4,
+  "unscoreable": 0,
+  "n_checks": 22,
+  "check_level_recall": {
+   "num": 6,
+   "den": 6,
+   "value": 1.0,
+   "wilson95": [
+    0.6097,
+    1.0
+   ]
+  },
+  "edit_level_recall": {
+   "num": 3,
+   "den": 3,
+   "value": 1.0,
+   "wilson95": [
+    0.4385,
+    1.0
+   ]
+  },
+  "fp_on_damaging": 0,
+  "near_miss_fp_checks": 0,
+  "near_miss_calls_with_fp": 0,
+  "input_tokens_total_mean": 6390.0,
+  "output_tokens_sum": 4643,
+  "thinking_tokens_mean": 936.0,
+  "latency_s_mean": 11.72,
+  "cost_usd": 0.1518
+ },
+ "3/REL": {
+  "calls": 4,
+  "unscoreable": 0,
+  "n_checks": 22,
+  "check_level_recall": {
+   "num": 6,
+   "den": 6,
+   "value": 1.0,
+   "wilson95": [
+    0.6097,
+    1.0
+   ]
+  },
+  "edit_level_recall": {
+   "num": 3,
+   "den": 3,
+   "value": 1.0,
+   "wilson95": [
+    0.4385,
+    1.0
+   ]
+  },
+  "fp_on_damaging": 0,
+  "near_miss_fp_checks": 0,
+  "near_miss_calls_with_fp": 0,
+  "input_tokens_total_mean": 7852.2,
+  "output_tokens_sum": 4182,
+  "thinking_tokens_mean": 837.8,
+  "latency_s_mean": 10.75,
+  "cost_usd": 0.1712
+ },
+ "6/GEO": {
+  "calls": 4,
+  "unscoreable": 0,
+  "n_checks": 43,
+  "check_level_recall": {
+   "num": 5,
+   "den": 6,
+   "value": 0.8333,
+   "wilson95": [
+    0.4365,
+    0.9699
+   ]
+  },
+  "edit_level_recall": {
+   "num": 2,
+   "den": 3,
+   "value": 0.6667,
+   "wilson95": [
+    0.2077,
+    0.9385
+   ]
+  },
+  "fp_on_damaging": 0,
+  "near_miss_fp_checks": 0,
+  "near_miss_calls_with_fp": 0,
+  "input_tokens_total_mean": 9051.8,
+  "output_tokens_sum": 5043,
+  "thinking_tokens_mean": 1047.5,
+  "latency_s_mean": 12.11,
+  "cost_usd": 0.1995
+ },
+ "6/REL": {
+  "calls": 4,
+  "unscoreable": 0,
+  "n_checks": 43,
+  "check_level_recall": {
+   "num": 5,
+   "den": 6,
+   "value": 0.8333,
+   "wilson95": [
+    0.4365,
+    0.9699
+   ]
+  },
+  "edit_level_recall": {
+   "num": 2,
+   "den": 3,
+   "value": 0.6667,
+   "wilson95": [
+    0.2077,
+    0.9385
+   ]
+  },
+  "fp_on_damaging": 0,
+  "near_miss_fp_checks": 0,
+  "near_miss_calls_with_fp": 0,
+  "input_tokens_total_mean": 11432.2,
+  "output_tokens_sum": 5123,
+  "thinking_tokens_mean": 1060.0,
+  "latency_s_mean": 12.72,
+  "cost_usd": 0.2392
+ },
+ "12/GEO": {
+  "calls": 4,
+  "unscoreable": 0,
+  "n_checks": 86,
+  "check_level_recall": {
+   "num": 8,
+   "den": 8,
+   "value": 1.0,
+   "wilson95": [
+    0.6756,
+    1.0
+   ]
+  },
+  "edit_level_recall": {
+   "num": 3,
+   "den": 3,
+   "value": 1.0,
+   "wilson95": [
+    0.4385,
+    1.0
+   ]
+  },
+  "fp_on_damaging": 0,
+  "near_miss_fp_checks": 0,
+  "near_miss_calls_with_fp": 0,
+  "input_tokens_total_mean": 14914.5,
+  "output_tokens_sum": 5790,
+  "thinking_tokens_mean": 1208.0,
+  "latency_s_mean": 13.22,
+  "cost_usd": 0.2999
+ },
+ "12/REL": {
+  "calls": 4,
+  "unscoreable": 0,
+  "n_checks": 86,
+  "check_level_recall": {
+   "num": 8,
+   "den": 8,
+   "value": 1.0,
+   "wilson95": [
+    0.6756,
+    1.0
+   ]
+  },
+  "edit_level_recall": {
+   "num": 3,
+   "den": 3,
+   "value": 1.0,
+   "wilson95": [
+    0.4385,
+    1.0
+   ]
+  },
+  "fp_on_damaging": 0,
+  "near_miss_fp_checks": 0,
+  "near_miss_calls_with_fp": 0,
+  "input_tokens_total_mean": 19583.5,
+  "output_tokens_sum": 6484,
+  "thinking_tokens_mean": 1367.5,
+  "latency_s_mean": 15.09,
+  "cost_usd": 0.3866
+ },
+ "18/GEO": {
+  "calls": 4,
+  "unscoreable": 0,
+  "n_checks": 129,
+  "check_level_recall": {
+   "num": 10,
+   "den": 10,
+   "value": 1.0,
+   "wilson95": [
+    0.7225,
+    1.0
+   ]
+  },
+  "edit_level_recall": {
+   "num": 3,
+   "den": 3,
+   "value": 1.0,
+   "wilson95": [
+    0.4385,
+    1.0
+   ]
+  },
+  "fp_on_damaging": 0,
+  "near_miss_fp_checks": 0,
+  "near_miss_calls_with_fp": 0,
+  "input_tokens_total_mean": 20775.2,
+  "output_tokens_sum": 8388,
+  "thinking_tokens_mean": 1809.0,
+  "latency_s_mean": 17.93,
+  "cost_usd": 0.4252,
+  "by_kind": {
+   "fan_side": "3/3 fp=0",
+   "fan_end": "6/6 fp=0",
+   "near_miss": "0/0 fp=0",
+   "join_cut": "1/1 fp=0"
+  }
+ },
+ "18/REL": {
+  "calls": 4,
+  "unscoreable": 0,
+  "n_checks": 129,
+  "check_level_recall": {
+   "num": 10,
+   "den": 10,
+   "value": 1.0,
+   "wilson95": [
+    0.7225,
+    1.0
+   ]
+  },
+  "edit_level_recall": {
+   "num": 3,
+   "den": 3,
+   "value": 1.0,
+   "wilson95": [
+    0.4385,
+    1.0
+   ]
+  },
+  "fp_on_damaging": 0,
+  "near_miss_fp_checks": 0,
+  "near_miss_calls_with_fp": 0,
+  "input_tokens_total_mean": 27734.5,
+  "output_tokens_sum": 7198,
+  "thinking_tokens_mean": 1528.2,
+  "latency_s_mean": 15.73,
+  "cost_usd": 0.5215,
+  "by_kind": {
+   "join_cut": "1/1 fp=0",
+   "fan_side": "3/3 fp=0",
+   "fan_end": "6/6 fp=0",
+   "near_miss": "0/0 fp=0"
+  }
+ },
+ "3/REL-GEO": {
+  "check": 0.0,
+  "edit": 0.0
+ },
+ "6/REL-GEO": {
+  "check": 0.0,
+  "edit": 0.0
+ },
+ "12/REL-GEO": {
+  "check": 0.0,
+  "edit": 0.0
+ },
+ "18/REL-GEO": {
+  "check": 0.0,
+  "edit": 0.0
+ },
+ "mechanism_recall": {
+  "GEO/JOIN/JOIN-Cut": {
+   "num": 4,
+   "den": 4,
+   "value": 1.0,
+   "wilson95": [
+    0.5101,
+    1.0
+   ]
+  },
+  "GEO/LOCAL/c": {
+   "num": 9,
+   "den": 9,
+   "value": 1.0,
+   "wilson95": [
+    0.7009,
+    1.0
+   ]
+  },
+  "GEO/REMOTE-anchor/corridor_exit_moved": {
+   "num": 13,
+   "den": 13,
+   "value": 1.0,
+   "wilson95": [
+    0.7719,
+    1.0
+   ]
+  },
+  "GEO/REMOTE/corridor_centreline": {
+   "num": 3,
+   "den": 4,
+   "value": 0.75,
+   "wilson95": [
+    0.3006,
+    0.9544
+   ]
+  },
+  "REL/JOIN/JOIN-Cut": {
+   "num": 4,
+   "den": 4,
+   "value": 1.0,
+   "wilson95": [
+    0.5101,
+    1.0
+   ]
+  },
+  "REL/LOCAL/c": {
+   "num": 9,
+   "den": 9,
+   "value": 1.0,
+   "wilson95": [
+    0.7009,
+    1.0
+   ]
+  },
+  "REL/REMOTE-anchor/corridor_exit_moved": {
+   "num": 13,
+   "den": 13,
+   "value": 1.0,
+   "wilson95": [
+    0.7719,
+    1.0
+   ]
+  },
+  "REL/REMOTE/corridor_centreline": {
+   "num": 3,
+   "den": 4,
+   "value": 0.75,
+   "wilson95": [
+    0.3006,
+    0.9544
+   ]
+  }
+ },
+ "totals": {
+  "calls": 32,
+  "cost_usd": 2.3949,
+  "latency_s": 437.1
+ }
+}

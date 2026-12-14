@@ -1,0 +1,2553 @@
+{
+ "engine": {
+  "model": "rwth/FM_ARC_DigitalHub_with_SB_v1.ifc",
+  "sha256": "2e2da24f35b0a68ef74cf781d3671915691bcc1160bd22c78c78044adf310ffe",
+  "axis_repointed": 178,
+  "joins_declared": 292,
+  "joins_inferred_total": 261,
+  "joins_added": [
+   {
+    "relating": "1f8xgw5JXATObUegeSYZe0",
+    "relating_name": "Basiswand:GK VS - Sanitär:2723848",
+    "relating_type": "ATEND",
+    "related": "279opIq2rEtREtELGBVxM6",
+    "related_name": "Basiswand:Metall-Einfachständerwand 2-lagig beplankt - Sanitär:2699455",
+    "related_type": "ATPATH",
+    "distance_m": 0.0,
+    "note": ""
+   },
+   {
+    "relating": "3LJODRGPbDdfXHXShFL8Z_",
+    "relating_name": "Basiswand:STB 200:2435715",
+    "relating_type": "ATEND",
+    "related": "3LJODRGPbDdfXHXShFLBq$",
+    "related_name": "Basiswand:STB 200:2432834",
+    "related_type": "ATPATH",
+    "distance_m": 0.0,
+    "note": ""
+   }
+  ],
+  "joins_not_added": {
+   "declared": 251,
+   "end of A already joined (declared join kept)": 8
+  },
+  "walls_total": 178,
+  "clipping_walls": 9,
+  "candidate_rule_rejections": {
+   "cut section on 0 storeys": 23,
+   "bounds no universe space": 47,
+   "external (geometric)": 13,
+   "cut section on 2 storeys": 4
+  },
+  "candidate_walls": 91,
+  "walls_that_regenerate": 61,
+  "rest_failures": [
+   {
+    "wall": "03fYK2KZb9bQXMSPptFY7U",
+    "name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2551123",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.01125,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "03fYK2KZb9bQXMSPptFYxY",
+    "name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2548335",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.01125,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "Clipping",
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "03fYK2KZb9bQXMSPptFZwz",
+    "name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2552368",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.01125,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "Clipping",
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0N58olkxr7Mww1RX8p2c50",
+    "name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2560558",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0N58olkxr7Mww1RX8p2c8Q",
+    "name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2560372",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0N58olkxr7Mww1RX8p2cA8",
+    "name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2560486",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.0625,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0N58olkxr7Mww1RX8p2cFX",
+    "name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2560143",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0N58olkxr7Mww1RX8p2d$g",
+    "name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2559108",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 2,
+    "value_mismatch": [
+     "room_area:3w99RjhSjCdPXLQ6ivP1ai",
+     "route_distance:3w99RjhSjCdPXLQ6ivP1ai"
+    ],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0N58olkxr7Mww1RX8p2dmh",
+    "name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2559813",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 2,
+    "value_mismatch": [
+     "room_area:1TZm4dNtv6gOPBIqMn0vlc",
+     "route_distance:1TZm4dNtv6gOPBIqMn0vlc"
+    ],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0N58olkxr7Mww1RX8p2dsI",
+    "name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2559740",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.01125,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0YVU7tDBX86u6UVVsSmdwC",
+    "name": "Wall Basiswand:STB 200:2421058",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.025,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0YVU7tDBX86u6UVVsSmdwF",
+    "name": "Wall Basiswand:STB 200:2421057",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.045,
+    "n_value_mismatch": 2,
+    "value_mismatch": [
+     "room_area:3w99RjhSjCdPXLQ6ivP1ai",
+     "route_distance:3w99RjhSjCdPXLQ6ivP1ai"
+    ],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0YVU7tDBX86u6UVVsSmdwO",
+    "name": "Wall Basiswand:STB 200:2421078",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0YVU7tDBX86u6UVVsSmdwK",
+    "name": "Wall Basiswand:STB 200:2421082",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 2,
+    "value_mismatch": [
+     "room_area:3w99RjhSjCdPXLQ6ivP1ai",
+     "route_distance:3w99RjhSjCdPXLQ6ivP1ai"
+    ],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0YVU7tDBX86u6UVVsSmdwP",
+    "name": "Wall Basiswand:STB 200:2421079",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0YVU7tDBX86u6UVVsSmdxY",
+    "name": "Wall Basiswand:STB 250:2421036",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.0425,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0YVU7tDBX86u6UVVsSmdxZ",
+    "name": "Wall Basiswand:STB 250:2421037",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.085,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0YVU7tDBX86u6UVVsSmdxa",
+    "name": "Wall Basiswand:STB 250:2421034",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.01125,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "Clipping",
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0YVU7tDBX86u6UVVsSmdxd",
+    "name": "Wall Basiswand:STB 250:2421033",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 2,
+    "value_mismatch": [
+     "room_area:3w99RjhSjCdPXLQ6ivP1ai",
+     "route_distance:3w99RjhSjCdPXLQ6ivP1ai"
+    ],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "0YVU7tDBX86u6UVVsSmdxc",
+    "name": "Wall Basiswand:STB 250:2421032",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "3LF03GdXv2GhSTK1xTZzX$",
+    "name": "Wall Basiswand:STB 250:2423883",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "3LF03GdXv2GhSTK1xTZzX0",
+    "name": "Wall Basiswand:STB 200:2423924",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 2,
+    "value_mismatch": [
+     "room_area:1TZm4dNtv6gOPBIqMn0vlc",
+     "route_distance:1TZm4dNtv6gOPBIqMn0vlc"
+    ],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "3LF03GdXv2GhSTK1xTZzX4",
+    "name": "Wall Basiswand:STB 200:2423920",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.0625,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "3LF03GdXv2GhSTK1xTZzX5",
+    "name": "Wall Basiswand:STB 200:2423921",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.01875,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "3LF03GdXv2GhSTK1xTZzXf",
+    "name": "Wall Basiswand:STB 200:2423901",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.045,
+    "n_value_mismatch": 2,
+    "value_mismatch": [
+     "room_area:1TZm4dNtv6gOPBIqMn0vlc",
+     "route_distance:1TZm4dNtv6gOPBIqMn0vlc"
+    ],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "3LF03GdXv2GhSTK1xTZzXg",
+    "name": "Wall Basiswand:STB 200:2423902",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.025,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "3LF03GdXv2GhSTK1xTZzXu",
+    "name": "Wall Basiswand:STB 250:2423884",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.02,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "3LF03GdXv2GhSTK1xTZzXv",
+    "name": "Wall Basiswand:STB 250:2423885",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.07375,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "3LF03GdXv2GhSTK1xTZzXy",
+    "name": "Wall Basiswand:STB 250:2423880",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.02,
+    "n_value_mismatch": 0,
+    "value_mismatch": [],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   },
+   {
+    "wall": "3LF03GdXv2GhSTK1xTZzXz",
+    "name": "Wall Basiswand:STB 250:2423881",
+    "error": null,
+    "regen_errors": [],
+    "poly_dev": 0.03125,
+    "n_value_mismatch": 2,
+    "value_mismatch": [
+     "room_area:1TZm4dNtv6gOPBIqMn0vlc",
+     "route_distance:1TZm4dNtv6gOPBIqMn0vlc"
+    ],
+    "body": "SweptSolid",
+    "partner_bodies": [
+     "SweptSolid"
+    ]
+   }
+  ],
+  "clipping_candidates": {
+   "candidates": 1,
+   "regenerate": 1
+  },
+  "walls_with_hysteresis": [],
+  "edits": 1820,
+  "admissible_edits": 982,
+  "rejected": {
+   "openings_clear": 49,
+   "rest regeneration differs from the baseline": 600,
+   "geometry": 189
+  },
+  "geometry_failure_reasons": {
+   "joins do not land": 160,
+   "bounded room off expected area": 100,
+   "other space changed": 40
+  },
+  "exterior_walls": {
+   "touches the outline": 18,
+   "hosts a one-sided opening": 8
+  },
+  "exits": {
+   "E00_OKRD": [
+    {
+     "door": "0YVU7tDBX86u6UVVsSmdwk",
+     "kind": "stair door"
+    },
+    {
+     "door": "0YVU7tDBX86u6UVVsSmdwl",
+     "kind": "stair door"
+    },
+    {
+     "door": "0YVU7tDBX86u6UVVsSmdsz",
+     "kind": "exterior door"
+    },
+    {
+     "door": "3LF03GdXv2GhSTK1xTZzXE",
+     "kind": "stair door"
+    },
+    {
+     "door": "3LF03GdXv2GhSTK1xTZzXF",
+     "kind": "stair door"
+    },
+    {
+     "door": "3LF03GdXv2GhSTK1xTZzYt",
+     "kind": "exterior door"
+    },
+    {
+     "door": "0ehNcYPbH3JQicvZQLHOvk",
+     "kind": "exterior door"
+    },
+    {
+     "door": "0ehNcYPbH3JQicvZQLHO$q",
+     "kind": "exterior door"
+    }
+   ],
+   "E01_OKRD": [
+    {
+     "door": "3LJODRGPbDdfXHXShFLAS$",
+     "kind": "stair door"
+    },
+    {
+     "door": "3LJODRGPbDdfXHXShFLASv",
+     "kind": "stair door"
+    }
+   ],
+   "B01_OKRD": [
+    {
+     "door": "3LJODRGPbDdfXHXShFLBtR",
+     "kind": "stair door"
+    },
+    {
+     "door": "3LJODRGPbDdfXHXShFLBtN",
+     "kind": "stair door"
+    }
+   ]
+  },
+  "route_through": "circulation",
+  "run_seconds": 462,
+  "wall_seconds_sum": 4708
+ },
+ "baseline": {
+  "door_width": {
+   "instances": 64,
+   "in_scope": 64,
+   "out_of_scope": {},
+   "min": 0.87,
+   "max": 2.27,
+   "unit": "m",
+   "per_margin": {
+    "0.02": {
+     "limit": 0.85,
+     "at_binding": 8,
+     "within_2m": 8,
+     "within_binding_plus_wide": 58
+    },
+    "0.05": {
+     "limit": 0.82,
+     "at_binding": 8,
+     "within_2m": 8,
+     "within_binding_plus_wide": 58
+    },
+    "0.1": {
+     "limit": 0.77,
+     "at_binding": 8,
+     "within_2m": 12,
+     "within_binding_plus_wide": 58
+    },
+    "0.2": {
+     "limit": 0.67,
+     "at_binding": 8,
+     "within_2m": 14,
+     "within_binding_plus_wide": 58
+    },
+    "0.3": {
+     "limit": 0.57,
+     "at_binding": 8,
+     "within_2m": 58,
+     "within_binding_plus_wide": 58
+    }
+   }
+  },
+  "opening_fit": {
+   "instances": 109,
+   "in_scope": 105,
+   "out_of_scope": {
+    "Door TU DF 1 - Fluchttüre Endausgang:EN 179 - ML - 1010 x 2250:2421088": "edge clearance -0.505 < 0 at rest",
+    "Door TU DF 1 - Fluchttüre Endausgang:EN 179 - ML - 1010 x 2250:2423930": "edge clearance -0.505 < 0 at rest",
+    "Door TU DF 1 - Fluchttüre Endausgang:EN 179 - ML - 1010 x 2250:2426178": "edge clearance -0.505 < 0 at rest",
+    "Door TU DF 1 - Fluchttüre Endausgang:EN 179 - ML - 1010 x 2250:2426180": "edge clearance -0.505 < 0 at rest"
+   },
+   "min": -0.0,
+   "max": 12.91,
+   "unit": "m",
+   "per_margin": {
+    "0.02": {
+     "limit": [
+      -0.02,
+      0.1494
+     ],
+     "at_binding": 4,
+     "within_2m": 49,
+     "within_binding_plus_wide": 78
+    },
+    "0.05": {
+     "limit": [
+      -0.05,
+      0.1194
+     ],
+     "at_binding": 4,
+     "within_2m": 49,
+     "within_binding_plus_wide": 78
+    },
+    "0.1": {
+     "limit": [
+      -0.1,
+      0.0694
+     ],
+     "at_binding": 4,
+     "within_2m": 78,
+     "within_binding_plus_wide": 78
+    },
+    "0.2": {
+     "limit": [
+      -0.2,
+      -0.0306
+     ],
+     "at_binding": 4,
+     "within_2m": 78,
+     "within_binding_plus_wide": 78
+    },
+    "0.3": {
+     "limit": [
+      -0.3,
+      -0.1306
+     ],
+     "at_binding": 4,
+     "within_2m": 78,
+     "within_binding_plus_wide": 78
+    }
+   },
+   "lintel_headroom_min": 0.1694
+  },
+  "corridor_width": {
+   "instances": 5,
+   "in_scope": 5,
+   "out_of_scope": {},
+   "min": 1.0975,
+   "max": 2.6,
+   "unit": "m",
+   "per_margin": {
+    "0.02": {
+     "limit": 1.0775,
+     "at_binding": 2,
+     "within_2m": 2,
+     "within_binding_plus_wide": 4
+    },
+    "0.05": {
+     "limit": 1.0475,
+     "at_binding": 2,
+     "within_2m": 2,
+     "within_binding_plus_wide": 4
+    },
+    "0.1": {
+     "limit": 0.9975,
+     "at_binding": 2,
+     "within_2m": 4,
+     "within_binding_plus_wide": 4
+    },
+    "0.2": {
+     "limit": 0.8975,
+     "at_binding": 2,
+     "within_2m": 4,
+     "within_binding_plus_wide": 4
+    },
+    "0.3": {
+     "limit": 0.7975,
+     "at_binding": 2,
+     "within_2m": 4,
+     "within_binding_plus_wide": 4
+    }
+   }
+  },
+  "room_area": {
+   "instances": 36,
+   "in_scope": 36,
+   "out_of_scope": {},
+   "min": 10.335,
+   "max": 114.452,
+   "unit": "m2",
+   "per_margin": {
+    "0.02": {
+     "limit": {
+      "office": 36.7,
+      "open_workspace": 112.57,
+      "cafeteria": 114.432,
+      "event": 76.465,
+      "lab": 74.061,
+      "kitchen": 35.907,
+      "conference": 21.297,
+      "seminar": 37.672,
+      "storage": 10.315,
+      "technical": 10.315
+     },
+     "at_binding": 12,
+     "within_2m": 12,
+     "within_binding_plus_wide": 21
+    },
+    "0.05": {
+     "limit": {
+      "office": 36.67,
+      "open_workspace": 112.54,
+      "cafeteria": 114.402,
+      "event": 76.435,
+      "lab": 74.031,
+      "kitchen": 35.877,
+      "conference": 21.267,
+      "seminar": 37.642,
+      "storage": 10.285,
+      "technical": 10.285
+     },
+     "at_binding": 12,
+     "within_2m": 12,
+     "within_binding_plus_wide": 21
+    },
+    "0.1": {
+     "limit": {
+      "office": 36.62,
+      "open_workspace": 112.49,
+      "cafeteria": 114.352,
+      "event": 76.385,
+      "lab": 73.981,
+      "kitchen": 35.827,
+      "conference": 21.217,
+      "seminar": 37.592,
+      "storage": 10.235,
+      "technical": 10.235
+     },
+     "at_binding": 12,
+     "within_2m": 12,
+     "within_binding_plus_wide": 21
+    },
+    "0.2": {
+     "limit": {
+      "office": 36.52,
+      "open_workspace": 112.39,
+      "cafeteria": 114.252,
+      "event": 76.285,
+      "lab": 73.881,
+      "kitchen": 35.727,
+      "conference": 21.117,
+      "seminar": 37.492,
+      "storage": 10.135,
+      "technical": 10.135
+     },
+     "at_binding": 12,
+     "within_2m": 14,
+     "within_binding_plus_wide": 21
+    },
+    "0.3": {
+     "limit": {
+      "office": 36.42,
+      "open_workspace": 112.29,
+      "cafeteria": 114.152,
+      "event": 76.185,
+      "lab": 73.781,
+      "kitchen": 35.627,
+      "conference": 21.017,
+      "seminar": 37.392,
+      "storage": 10.035,
+      "technical": 10.035
+     },
+     "at_binding": 12,
+     "within_2m": 17,
+     "within_binding_plus_wide": 21
+    }
+   },
+   "by_type": {
+    "office": {
+     "n": 16,
+     "min": 36.72,
+     "max": 37.692
+    },
+    "open_workspace": {
+     "n": 2,
+     "min": 112.59,
+     "max": 113.163
+    },
+    "cafeteria": {
+     "n": 1,
+     "min": 114.452,
+     "max": 114.452
+    },
+    "event": {
+     "n": 1,
+     "min": 76.485,
+     "max": 76.485
+    },
+    "lab": {
+     "n": 1,
+     "min": 74.081,
+     "max": 74.081
+    },
+    "kitchen": {
+     "n": 1,
+     "min": 35.927,
+     "max": 35.927
+    },
+    "conference": {
+     "n": 4,
+     "min": 21.317,
+     "max": 21.87
+    },
+    "seminar": {
+     "n": 2,
+     "min": 37.692,
+     "max": 76.21
+    },
+    "storage": {
+     "n": 3,
+     "min": 10.335,
+     "max": 26.494
+    },
+    "technical": {
+     "n": 5,
+     "min": 10.335,
+     "max": 53.969
+    }
+   }
+  },
+  "window_ratio": {
+   "instances": 28,
+   "in_scope": 27,
+   "out_of_scope": {
+    "Küche": "no exterior window (ratio 0)"
+   },
+   "min": 0.2149,
+   "max": 0.64,
+   "unit": "ratio (proportional margin)",
+   "per_margin": {
+    "0.02": {
+     "limit": 0.2106,
+     "at_binding": 2,
+     "within_2m": 2,
+     "within_binding_plus_wide": 4
+    },
+    "0.05": {
+     "limit": 0.2042,
+     "at_binding": 2,
+     "within_2m": 4,
+     "within_binding_plus_wide": 4
+    },
+    "0.1": {
+     "limit": 0.1934,
+     "at_binding": 2,
+     "within_2m": 4,
+     "within_binding_plus_wide": 4
+    },
+    "0.2": {
+     "limit": 0.1719,
+     "at_binding": 2,
+     "within_2m": 4,
+     "within_binding_plus_wide": 4
+    },
+    "0.3": {
+     "limit": 0.1504,
+     "at_binding": 2,
+     "within_2m": 4,
+     "within_binding_plus_wide": 4
+    }
+   }
+  },
+  "egress": {
+   "instances": 36,
+   "in_scope": 36,
+   "out_of_scope": {},
+   "min": 1.0,
+   "max": 1.0,
+   "unit": "count",
+   "per_margin": {
+    "0.02": {
+     "limit": 1
+    },
+    "0.05": {
+     "limit": 1
+    },
+    "0.1": {
+     "limit": 1
+    },
+    "0.2": {
+     "limit": 1
+    },
+    "0.3": {
+     "limit": 1
+    }
+   }
+  },
+  "route_distance": {
+   "instances": 36,
+   "in_scope": 36,
+   "out_of_scope": {},
+   "min": 4.3642,
+   "max": 28.5462,
+   "unit": "m",
+   "per_margin": {
+    "0.02": {
+     "limit": 28.5662,
+     "at_binding": 1,
+     "within_2m": 1,
+     "within_binding_plus_wide": 1
+    },
+    "0.05": {
+     "limit": 28.5962,
+     "at_binding": 1,
+     "within_2m": 1,
+     "within_binding_plus_wide": 1
+    },
+    "0.1": {
+     "limit": 28.6462,
+     "at_binding": 1,
+     "within_2m": 1,
+     "within_binding_plus_wide": 1
+    },
+    "0.2": {
+     "limit": 28.7462,
+     "at_binding": 1,
+     "within_2m": 1,
+     "within_binding_plus_wide": 1
+    },
+    "0.3": {
+     "limit": 28.8462,
+     "at_binding": 1,
+     "within_2m": 1,
+     "within_binding_plus_wide": 1
+    }
+   },
+   "max_by_storey": {
+    "E00_OKRD": 28.546,
+    "E01_OKRD": 20.753,
+    "B01_OKRD": 15.561
+   },
+   "spaces_per_route": {
+    "2": 36
+   },
+   "routes_with_3plus_spaces": {}
+  }
+ },
+ "yield_per_margin": {
+  "0.02": {
+   "admissible_edits": 982,
+   "edits_with_flip": 643,
+   "flips_per_edit": {
+    "1": 320,
+    "2": 159,
+    "3": 102,
+    "4": 24,
+    "5": 26,
+    "7": 12
+   },
+   "items_exactly_one_flip": 320,
+   "items_by_hop": {
+    "d<=1": 256,
+    "d=2": 64,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_hop_min_flip_margin": {
+    "d<=1": 255,
+    "d=2": 64,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_family_x_hop": {
+    "corridor_width | d<=1": 28,
+    "opening_fit | d=2": 54,
+    "room_area | d<=1": 228,
+    "route_distance | d=2": 10
+   },
+   "distinct_flipping_subjects_items": 33,
+   "distinct_flipping_subjects_any": 91,
+   "distinct_item_subjects_by_hop": {
+    "d<=1": 26,
+    "d=2": 8,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "item_walls_by_hop": {
+    "d<=1": 33,
+    "d=2": 10,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "controls_value_change_no_flip": 309,
+   "all_flips_by_family_x_hop": {
+    "corridor_width | d<=1": 85,
+    "egress | d<=1": 8,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 372,
+    "room_area | d<=1": 674,
+    "route_distance | d<=1": 8,
+    "route_distance | d=2": 10,
+    "window_ratio | d<=1": 87
+   },
+   "directions": {
+    "pass->fail": 1254
+   }
+  },
+  "0.05": {
+   "admissible_edits": 982,
+   "edits_with_flip": 637,
+   "flips_per_edit": {
+    "1": 331,
+    "2": 159,
+    "3": 88,
+    "4": 29,
+    "5": 18,
+    "7": 12
+   },
+   "items_exactly_one_flip": 331,
+   "items_by_hop": {
+    "d<=1": 269,
+    "d=2": 62,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_hop_min_flip_margin": {
+    "d<=1": 261,
+    "d=2": 62,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_family_x_hop": {
+    "corridor_width | d<=1": 25,
+    "opening_fit | d=2": 52,
+    "room_area | d<=1": 244,
+    "route_distance | d=2": 10
+   },
+   "distinct_flipping_subjects_items": 37,
+   "distinct_flipping_subjects_any": 91,
+   "distinct_item_subjects_by_hop": {
+    "d<=1": 30,
+    "d=2": 8,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "item_walls_by_hop": {
+    "d<=1": 37,
+    "d=2": 10,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "controls_value_change_no_flip": 315,
+   "all_flips_by_family_x_hop": {
+    "corridor_width | d<=1": 79,
+    "egress | d<=1": 8,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 360,
+    "room_area | d<=1": 674,
+    "route_distance | d<=1": 4,
+    "route_distance | d=2": 10,
+    "window_ratio | d<=1": 58
+   },
+   "directions": {
+    "pass->fail": 1203
+   }
+  },
+  "0.1": {
+   "admissible_edits": 982,
+   "edits_with_flip": 613,
+   "flips_per_edit": {
+    "1": 352,
+    "2": 147,
+    "3": 66,
+    "4": 25,
+    "5": 11,
+    "7": 12
+   },
+   "items_exactly_one_flip": 352,
+   "items_by_hop": {
+    "d<=1": 299,
+    "d=2": 53,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_hop_min_flip_margin": {
+    "d<=1": 294,
+    "d=2": 53,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_family_x_hop": {
+    "corridor_width | d<=1": 22,
+    "opening_fit | d=2": 43,
+    "room_area | d<=1": 277,
+    "route_distance | d=2": 10
+   },
+   "distinct_flipping_subjects_items": 37,
+   "distinct_flipping_subjects_any": 91,
+   "distinct_item_subjects_by_hop": {
+    "d<=1": 30,
+    "d=2": 8,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "item_walls_by_hop": {
+    "d<=1": 38,
+    "d=2": 10,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "controls_value_change_no_flip": 339,
+   "all_flips_by_family_x_hop": {
+    "corridor_width | d<=1": 70,
+    "egress | d<=1": 8,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 288,
+    "room_area | d<=1": 663,
+    "route_distance | d<=1": 2,
+    "route_distance | d=2": 10,
+    "window_ratio | d<=1": 32
+   },
+   "directions": {
+    "pass->fail": 1083
+   }
+  },
+  "0.2": {
+   "admissible_edits": 982,
+   "edits_with_flip": 581,
+   "flips_per_edit": {
+    "1": 379,
+    "2": 119,
+    "3": 45,
+    "4": 26,
+    "5": 2,
+    "7": 10
+   },
+   "items_exactly_one_flip": 379,
+   "items_by_hop": {
+    "d<=1": 340,
+    "d=2": 39,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_hop_min_flip_margin": {
+    "d<=1": 338,
+    "d=2": 39,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_family_x_hop": {
+    "corridor_width | d<=1": 16,
+    "opening_fit | d=2": 30,
+    "room_area | d<=1": 324,
+    "route_distance | d=2": 9
+   },
+   "distinct_flipping_subjects_items": 38,
+   "distinct_flipping_subjects_any": 91,
+   "distinct_item_subjects_by_hop": {
+    "d<=1": 31,
+    "d=2": 8,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "item_walls_by_hop": {
+    "d<=1": 38,
+    "d=2": 10,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "controls_value_change_no_flip": 371,
+   "all_flips_by_family_x_hop": {
+    "corridor_width | d<=1": 52,
+    "egress | d<=1": 8,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 201,
+    "room_area | d<=1": 656,
+    "route_distance | d=2": 9
+   },
+   "directions": {
+    "pass->fail": 936
+   }
+  },
+  "0.3": {
+   "admissible_edits": 982,
+   "edits_with_flip": 553,
+   "flips_per_edit": {
+    "1": 369,
+    "2": 107,
+    "3": 41,
+    "4": 26,
+    "5": 1,
+    "7": 9
+   },
+   "items_exactly_one_flip": 369,
+   "items_by_hop": {
+    "d<=1": 335,
+    "d=2": 34,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_hop_min_flip_margin": {
+    "d<=1": 335,
+    "d=2": 34,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_family_x_hop": {
+    "corridor_width | d<=1": 13,
+    "opening_fit | d=2": 26,
+    "room_area | d<=1": 322,
+    "route_distance | d=2": 8
+   },
+   "distinct_flipping_subjects_items": 37,
+   "distinct_flipping_subjects_any": 91,
+   "distinct_item_subjects_by_hop": {
+    "d<=1": 30,
+    "d=2": 8,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "item_walls_by_hop": {
+    "d<=1": 38,
+    "d=2": 10,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "controls_value_change_no_flip": 399,
+   "all_flips_by_family_x_hop": {
+    "corridor_width | d<=1": 40,
+    "egress | d<=1": 8,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 178,
+    "room_area | d<=1": 634,
+    "route_distance | d=2": 8
+   },
+   "directions": {
+    "pass->fail": 878
+   }
+  }
+ },
+ "yield_per_margin_route_limit_per_storey": {
+  "0.02": {
+   "admissible_edits": 982,
+   "edits_with_flip": 700,
+   "flips_per_edit": {
+    "1": 371,
+    "2": 160,
+    "3": 104,
+    "4": 26,
+    "5": 19,
+    "6": 8,
+    "7": 12
+   },
+   "items_exactly_one_flip": 371,
+   "items_by_hop": {
+    "d<=1": 291,
+    "d=2": 80,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_hop_min_flip_margin": {
+    "d<=1": 287,
+    "d=2": 78,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_family_x_hop": {
+    "corridor_width | d<=1": 28,
+    "opening_fit | d=2": 50,
+    "room_area | d<=1": 226,
+    "route_distance | d<=1": 37,
+    "route_distance | d=2": 30
+   },
+   "distinct_flipping_subjects_items": 34,
+   "distinct_flipping_subjects_any": 92,
+   "distinct_item_subjects_by_hop": {
+    "d<=1": 27,
+    "d=2": 10,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "item_walls_by_hop": {
+    "d<=1": 35,
+    "d=2": 11,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "controls_value_change_no_flip": 252,
+   "all_flips_by_family_x_hop": {
+    "corridor_width | d<=1": 85,
+    "egress | d<=1": 8,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 372,
+    "room_area | d<=1": 674,
+    "route_distance | d<=1": 68,
+    "route_distance | d=2": 30,
+    "window_ratio | d<=1": 87
+   },
+   "directions": {
+    "pass->fail": 1334
+   }
+  },
+  "0.05": {
+   "admissible_edits": 982,
+   "edits_with_flip": 681,
+   "flips_per_edit": {
+    "1": 370,
+    "2": 160,
+    "3": 89,
+    "4": 29,
+    "5": 16,
+    "6": 5,
+    "7": 12
+   },
+   "items_exactly_one_flip": 370,
+   "items_by_hop": {
+    "d<=1": 296,
+    "d=2": 74,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_hop_min_flip_margin": {
+    "d<=1": 285,
+    "d=2": 72,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_family_x_hop": {
+    "corridor_width | d<=1": 25,
+    "opening_fit | d=2": 48,
+    "room_area | d<=1": 243,
+    "route_distance | d<=1": 28,
+    "route_distance | d=2": 26
+   },
+   "distinct_flipping_subjects_items": 38,
+   "distinct_flipping_subjects_any": 92,
+   "distinct_item_subjects_by_hop": {
+    "d<=1": 31,
+    "d=2": 10,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "item_walls_by_hop": {
+    "d<=1": 41,
+    "d=2": 11,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "controls_value_change_no_flip": 271,
+   "all_flips_by_family_x_hop": {
+    "corridor_width | d<=1": 79,
+    "egress | d<=1": 8,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 360,
+    "room_area | d<=1": 674,
+    "route_distance | d<=1": 52,
+    "route_distance | d=2": 26,
+    "window_ratio | d<=1": 58
+   },
+   "directions": {
+    "pass->fail": 1267
+   }
+  },
+  "0.1": {
+   "admissible_edits": 982,
+   "edits_with_flip": 642,
+   "flips_per_edit": {
+    "1": 378,
+    "2": 147,
+    "3": 67,
+    "4": 24,
+    "5": 11,
+    "6": 3,
+    "7": 12
+   },
+   "items_exactly_one_flip": 378,
+   "items_by_hop": {
+    "d<=1": 318,
+    "d=2": 60,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_hop_min_flip_margin": {
+    "d<=1": 311,
+    "d=2": 59,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_family_x_hop": {
+    "corridor_width | d<=1": 22,
+    "opening_fit | d=2": 40,
+    "room_area | d<=1": 277,
+    "route_distance | d<=1": 19,
+    "route_distance | d=2": 20
+   },
+   "distinct_flipping_subjects_items": 38,
+   "distinct_flipping_subjects_any": 92,
+   "distinct_item_subjects_by_hop": {
+    "d<=1": 31,
+    "d=2": 10,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "item_walls_by_hop": {
+    "d<=1": 41,
+    "d=2": 11,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "controls_value_change_no_flip": 310,
+   "all_flips_by_family_x_hop": {
+    "corridor_width | d<=1": 70,
+    "egress | d<=1": 8,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 288,
+    "room_area | d<=1": 663,
+    "route_distance | d<=1": 35,
+    "route_distance | d=2": 20,
+    "window_ratio | d<=1": 32
+   },
+   "directions": {
+    "pass->fail": 1126
+   }
+  },
+  "0.2": {
+   "admissible_edits": 982,
+   "edits_with_flip": 594,
+   "flips_per_edit": {
+    "1": 390,
+    "2": 120,
+    "3": 45,
+    "4": 24,
+    "5": 5,
+    "7": 10
+   },
+   "items_exactly_one_flip": 390,
+   "items_by_hop": {
+    "d<=1": 349,
+    "d=2": 41,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_hop_min_flip_margin": {
+    "d<=1": 347,
+    "d=2": 41,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_family_x_hop": {
+    "corridor_width | d<=1": 16,
+    "opening_fit | d=2": 28,
+    "room_area | d<=1": 324,
+    "route_distance | d<=1": 9,
+    "route_distance | d=2": 13
+   },
+   "distinct_flipping_subjects_items": 39,
+   "distinct_flipping_subjects_any": 92,
+   "distinct_item_subjects_by_hop": {
+    "d<=1": 32,
+    "d=2": 10,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "item_walls_by_hop": {
+    "d<=1": 40,
+    "d=2": 11,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "controls_value_change_no_flip": 358,
+   "all_flips_by_family_x_hop": {
+    "corridor_width | d<=1": 52,
+    "egress | d<=1": 8,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 201,
+    "room_area | d<=1": 656,
+    "route_distance | d<=1": 16,
+    "route_distance | d=2": 13
+   },
+   "directions": {
+    "pass->fail": 956
+   }
+  },
+  "0.3": {
+   "admissible_edits": 982,
+   "edits_with_flip": 558,
+   "flips_per_edit": {
+    "1": 373,
+    "2": 108,
+    "3": 41,
+    "4": 25,
+    "5": 2,
+    "7": 9
+   },
+   "items_exactly_one_flip": 373,
+   "items_by_hop": {
+    "d<=1": 339,
+    "d=2": 34,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_hop_min_flip_margin": {
+    "d<=1": 339,
+    "d=2": 34,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "items_by_family_x_hop": {
+    "corridor_width | d<=1": 13,
+    "opening_fit | d=2": 25,
+    "room_area | d<=1": 322,
+    "route_distance | d<=1": 4,
+    "route_distance | d=2": 9
+   },
+   "distinct_flipping_subjects_items": 38,
+   "distinct_flipping_subjects_any": 92,
+   "distinct_item_subjects_by_hop": {
+    "d<=1": 31,
+    "d=2": 9,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "item_walls_by_hop": {
+    "d<=1": 40,
+    "d=2": 11,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 0
+   },
+   "controls_value_change_no_flip": 394,
+   "all_flips_by_family_x_hop": {
+    "corridor_width | d<=1": 40,
+    "egress | d<=1": 8,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 178,
+    "room_area | d<=1": 634,
+    "route_distance | d<=1": 6,
+    "route_distance | d=2": 9
+   },
+   "directions": {
+    "pass->fail": 885
+   }
+  }
+ },
+ "impact_summary": {
+  "ruleset": "rwth_office (values; margin-free)",
+  "candidates": 1820,
+  "trials": 1820,
+  "admitted_edits": 982,
+  "rejected": {
+   "openings_clear": 49,
+   "rest regeneration differs from the baseline": 600,
+   "geometry": 189
+  },
+  "changed_checks_per_family": {
+   "route_distance": 2293,
+   "room_area": 1897,
+   "opening_fit": 1359,
+   "window_ratio": 1252,
+   "corridor_width": 145,
+   "egress": 18
+  },
+  "changed_checks_per_hop": {
+   "d<=1": 5155,
+   "d=2": 1799,
+   "d>=3": 0,
+   "d>=3 (native<3)": 0,
+   "unreached": 10
+  },
+  "changed_checks_family_x_hop": {
+   "corridor_width | d<=1": 145,
+   "egress | d<=1": 8,
+   "egress | unreached": 10,
+   "opening_fit | d=2": 1359,
+   "room_area | d<=1": 1897,
+   "route_distance | d<=1": 1853,
+   "route_distance | d=2": 440,
+   "window_ratio | d<=1": 1252
+  },
+  "impact_size": {
+   "min": 0,
+   "median": 7.0,
+   "mean": 7.09,
+   "max": 23,
+   "histogram": {
+    "0": 30,
+    "1": 20,
+    "2": 80,
+    "3": 36,
+    "4": 157,
+    "5": 96,
+    "6": 58,
+    "7": 83,
+    "8": 69,
+    "9": 137,
+    "10": 104,
+    "11": 5,
+    "12": 15,
+    "13": 12,
+    "14": 5,
+    "15": 12,
+    "16": 13,
+    "17": 10,
+    "18": 8,
+    "19": 12,
+    "20": 5,
+    "21": 9,
+    "22": 4,
+    "23": 2
+   }
+  },
+  "edits_with_a_change_at": {
+   "d<=1": 830,
+   "d=2": 739,
+   "d>=3": 0,
+   "d>=3 (native<3)": 0,
+   "unreached": 8
+  },
+  "tolerances": {
+   "length_m": 0.01,
+   "area_m2": 0.05,
+   "ratio": 0.005
+  }
+ },
+ "examples": [
+  {
+   "hop": "d=2",
+   "margin": 0.02,
+   "wall": "0N58olkxr7Mww1RX8p2dt_",
+   "wall_name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2559632",
+   "storey": "E00_OKRD",
+   "edit": "-0.10 m along the wall normal (dx, dy = [-0.1, -0.0])",
+   "check": "route_distance:1TZm4dNtv6gOPBIqMn0vlc",
+   "subject": "VR/AR LAB",
+   "family": "route_distance",
+   "before": 28.5462,
+   "after": 28.7461,
+   "limit": 28.5662,
+   "direction": "pass->fail",
+   "flip_margin": 0.179907,
+   "circulation_hops": 2,
+   "native_hops": 3,
+   "route_at_rest": "VR/AR LAB -> Door TU DF 1 - Rahmenstock flächenbündig:DL - 1000 x 2000:2550281 -> Eingangsbereich / Flur_Flur - OG_Offene Lounge 1_Offene Lounge 2 -> Door TU DF 1 - Fluchttüre Endausgang:EN 179 - ML - 1010 x 2250:2423930",
+   "route_after": "VR/AR LAB -> Door TU DF 1 - Rahmenstock flächenbündig:DL - 1000 x 2000:2550281 -> Eingangsbereich / Flur_Flur - OG_Offene Lounge 1_Offene Lounge 2 -> Door TU DF 1 - Fluchttüre Endausgang:EN 179 - ML - 1010 x 2250:2423930",
+   "other_value_changes": [
+    "route_distance Veranstaltungsraum: 20.3948 -> 20.4870"
+   ]
+  },
+  {
+   "hop": "d<=1",
+   "margin": 0.02,
+   "wall": "03fYK2KZb9bQXMSPptFXCr",
+   "wall_name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2547640",
+   "storey": "E00_OKRD",
+   "edit": "+0.10 m along the wall normal (dx, dy = [0.1, 0.0])",
+   "check": "room_area:3RVOHuji5CwfgoOiNz$pXQ",
+   "subject": "Gruppenbüro 3",
+   "family": "room_area",
+   "before": 37.1784,
+   "after": 36.6356,
+   "limit": 36.7,
+   "direction": "pass->fail",
+   "flip_margin": 0.064375,
+   "circulation_hops": 1,
+   "native_hops": 1,
+   "route_at_rest": null,
+   "route_after": null,
+   "other_value_changes": [
+    "opening_fit Window FE 3 tlg - DK-Fix im Rahmen-DK-2:6000 x 1500:2543679: 0.4250 -> 0.3250",
+    "room_area Gruppenbüro 2: 37.1784 -> 37.7211",
+    "route_distance Gruppenbüro 3: 10.6054 -> 10.5723",
+    "route_distance Gruppenbüro 2: 9.1342 -> 9.1676",
+    "window_ratio Gruppenbüro 3: 0.3793 -> 0.3849",
+    "window_ratio Gruppenbüro 2: 0.3793 -> 0.3738"
+   ]
+  },
+  {
+   "hop": "d=2",
+   "margin": 0.02,
+   "wall": "3LJODRGPbDdfXHXShFL8Z_",
+   "wall_name": "Wall Basiswand:STB 200:2435715",
+   "storey": "B01_OKRD",
+   "edit": "-0.10 m along the wall normal (dx, dy = [0.1, -0.0])",
+   "check": "opening_fit:3LJODRGPbDdfXHXShFL8U8",
+   "subject": "Door TU DF 1 - Rahmenstock flächenbündig:DL - 1000 x 2000:2434549",
+   "family": "opening_fit",
+   "before": 0.055,
+   "after": -0.045,
+   "limit": [
+    -0.02,
+    0.1494
+   ],
+   "direction": "pass->fail",
+   "flip_margin": 0.025,
+   "circulation_hops": 2,
+   "native_hops": 2,
+   "route_at_rest": null,
+   "route_after": null,
+   "other_value_changes": [
+    "room_area Putzmittel: 10.3350 -> 10.5950",
+    "route_distance Putzmittel: 4.3642 -> 4.3182"
+   ]
+  }
+ ],
+ "analysis_seconds": 7,
+ "relaxed_rest_gate": {
+  "walls_that_regenerate": 83,
+  "admissible_edits": 1134,
+  "rejected": {
+   "openings_clear": 75,
+   "geometry": 451,
+   "rest regeneration differs from the baseline": 160
+  },
+  "yield_per_margin": {
+   "0.02": {
+    "admissible_edits": 1134,
+    "edits_with_flip": 679,
+    "flips_per_edit": {
+     "1": 343,
+     "2": 164,
+     "3": 109,
+     "4": 25,
+     "5": 26,
+     "7": 12
+    },
+    "items_exactly_one_flip": 343,
+    "items_by_hop": {
+     "d<=1": 279,
+     "d=2": 64,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_hop_min_flip_margin": {
+     "d<=1": 278,
+     "d=2": 64,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_family_x_hop": {
+     "corridor_width | d<=1": 47,
+     "opening_fit | d=2": 54,
+     "room_area | d<=1": 232,
+     "route_distance | d=2": 10
+    },
+    "distinct_flipping_subjects_items": 33,
+    "distinct_flipping_subjects_any": 94,
+    "distinct_item_subjects_by_hop": {
+     "d<=1": 26,
+     "d=2": 8,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "item_walls_by_hop": {
+     "d<=1": 36,
+     "d=2": 10,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "controls_value_change_no_flip": 353,
+    "all_flips_by_family_x_hop": {
+     "corridor_width | d<=1": 104,
+     "egress | d<=1": 9,
+     "egress | unreached": 10,
+     "opening_fit | d=2": 393,
+     "room_area | d<=1": 691,
+     "route_distance | d<=1": 8,
+     "route_distance | d=2": 10,
+     "window_ratio | d<=1": 87
+    },
+    "directions": {
+     "pass->fail": 1312
+    }
+   },
+   "0.05": {
+    "admissible_edits": 1134,
+    "edits_with_flip": 672,
+    "flips_per_edit": {
+     "1": 354,
+     "2": 163,
+     "3": 95,
+     "4": 30,
+     "5": 18,
+     "7": 12
+    },
+    "items_exactly_one_flip": 354,
+    "items_by_hop": {
+     "d<=1": 292,
+     "d=2": 62,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_hop_min_flip_margin": {
+     "d<=1": 283,
+     "d=2": 62,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_family_x_hop": {
+     "corridor_width | d<=1": 43,
+     "opening_fit | d=2": 52,
+     "room_area | d<=1": 249,
+     "route_distance | d=2": 10
+    },
+    "distinct_flipping_subjects_items": 38,
+    "distinct_flipping_subjects_any": 94,
+    "distinct_item_subjects_by_hop": {
+     "d<=1": 31,
+     "d=2": 8,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "item_walls_by_hop": {
+     "d<=1": 40,
+     "d=2": 10,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "controls_value_change_no_flip": 360,
+    "all_flips_by_family_x_hop": {
+     "corridor_width | d<=1": 97,
+     "egress | d<=1": 9,
+     "egress | unreached": 10,
+     "opening_fit | d=2": 380,
+     "room_area | d<=1": 691,
+     "route_distance | d<=1": 4,
+     "route_distance | d=2": 10,
+     "window_ratio | d<=1": 58
+    },
+    "directions": {
+     "pass->fail": 1259
+    }
+   },
+   "0.1": {
+    "admissible_edits": 1134,
+    "edits_with_flip": 645,
+    "flips_per_edit": {
+     "1": 374,
+     "2": 151,
+     "3": 71,
+     "4": 26,
+     "5": 11,
+     "7": 12
+    },
+    "items_exactly_one_flip": 374,
+    "items_by_hop": {
+     "d<=1": 321,
+     "d=2": 53,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_hop_min_flip_margin": {
+     "d<=1": 316,
+     "d=2": 53,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_family_x_hop": {
+     "corridor_width | d<=1": 38,
+     "opening_fit | d=2": 43,
+     "room_area | d<=1": 283,
+     "route_distance | d=2": 10
+    },
+    "distinct_flipping_subjects_items": 38,
+    "distinct_flipping_subjects_any": 94,
+    "distinct_item_subjects_by_hop": {
+     "d<=1": 31,
+     "d=2": 8,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "item_walls_by_hop": {
+     "d<=1": 41,
+     "d=2": 10,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "controls_value_change_no_flip": 387,
+    "all_flips_by_family_x_hop": {
+     "corridor_width | d<=1": 86,
+     "egress | d<=1": 9,
+     "egress | unreached": 10,
+     "opening_fit | d=2": 304,
+     "room_area | d<=1": 679,
+     "route_distance | d<=1": 2,
+     "route_distance | d=2": 10,
+     "window_ratio | d<=1": 32
+    },
+    "directions": {
+     "pass->fail": 1132
+    }
+   },
+   "0.2": {
+    "admissible_edits": 1134,
+    "edits_with_flip": 608,
+    "flips_per_edit": {
+     "1": 399,
+     "2": 122,
+     "3": 48,
+     "4": 27,
+     "5": 2,
+     "7": 10
+    },
+    "items_exactly_one_flip": 399,
+    "items_by_hop": {
+     "d<=1": 360,
+     "d=2": 39,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_hop_min_flip_margin": {
+     "d<=1": 358,
+     "d=2": 39,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_family_x_hop": {
+     "corridor_width | d<=1": 28,
+     "opening_fit | d=2": 30,
+     "room_area | d<=1": 332,
+     "route_distance | d=2": 9
+    },
+    "distinct_flipping_subjects_items": 38,
+    "distinct_flipping_subjects_any": 94,
+    "distinct_item_subjects_by_hop": {
+     "d<=1": 31,
+     "d=2": 8,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "item_walls_by_hop": {
+     "d<=1": 41,
+     "d=2": 10,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "controls_value_change_no_flip": 424,
+    "all_flips_by_family_x_hop": {
+     "corridor_width | d<=1": 64,
+     "egress | d<=1": 9,
+     "egress | unreached": 10,
+     "opening_fit | d=2": 212,
+     "room_area | d<=1": 671,
+     "route_distance | d=2": 9
+    },
+    "directions": {
+     "pass->fail": 975
+    }
+   },
+   "0.3": {
+    "admissible_edits": 1134,
+    "edits_with_flip": 577,
+    "flips_per_edit": {
+     "1": 387,
+     "2": 109,
+     "3": 43,
+     "4": 28,
+     "5": 1,
+     "7": 9
+    },
+    "items_exactly_one_flip": 387,
+    "items_by_hop": {
+     "d<=1": 353,
+     "d=2": 34,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_hop_min_flip_margin": {
+     "d<=1": 352,
+     "d=2": 34,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_family_x_hop": {
+     "corridor_width | d<=1": 22,
+     "opening_fit | d=2": 26,
+     "room_area | d<=1": 331,
+     "route_distance | d=2": 8
+    },
+    "distinct_flipping_subjects_items": 38,
+    "distinct_flipping_subjects_any": 94,
+    "distinct_item_subjects_by_hop": {
+     "d<=1": 31,
+     "d=2": 8,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "item_walls_by_hop": {
+     "d<=1": 41,
+     "d=2": 10,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "controls_value_change_no_flip": 455,
+    "all_flips_by_family_x_hop": {
+     "corridor_width | d<=1": 49,
+     "egress | d<=1": 9,
+     "egress | unreached": 10,
+     "opening_fit | d=2": 189,
+     "room_area | d<=1": 649,
+     "route_distance | d=2": 8
+    },
+    "directions": {
+     "pass->fail": 914
+    }
+   }
+  },
+  "yield_per_margin_route_limit_per_storey": {
+   "0.02": {
+    "admissible_edits": 1134,
+    "edits_with_flip": 736,
+    "flips_per_edit": {
+     "1": 394,
+     "2": 165,
+     "3": 111,
+     "4": 27,
+     "5": 19,
+     "6": 8,
+     "7": 12
+    },
+    "items_exactly_one_flip": 394,
+    "items_by_hop": {
+     "d<=1": 314,
+     "d=2": 80,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_hop_min_flip_margin": {
+     "d<=1": 310,
+     "d=2": 78,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_family_x_hop": {
+     "corridor_width | d<=1": 47,
+     "opening_fit | d=2": 50,
+     "room_area | d<=1": 230,
+     "route_distance | d<=1": 37,
+     "route_distance | d=2": 30
+    },
+    "distinct_flipping_subjects_items": 34,
+    "distinct_flipping_subjects_any": 95,
+    "distinct_item_subjects_by_hop": {
+     "d<=1": 27,
+     "d=2": 10,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "item_walls_by_hop": {
+     "d<=1": 38,
+     "d=2": 11,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "controls_value_change_no_flip": 296,
+    "all_flips_by_family_x_hop": {
+     "corridor_width | d<=1": 104,
+     "egress | d<=1": 9,
+     "egress | unreached": 10,
+     "opening_fit | d=2": 393,
+     "room_area | d<=1": 691,
+     "route_distance | d<=1": 68,
+     "route_distance | d=2": 30,
+     "window_ratio | d<=1": 87
+    },
+    "directions": {
+     "pass->fail": 1392
+    }
+   },
+   "0.05": {
+    "admissible_edits": 1134,
+    "edits_with_flip": 716,
+    "flips_per_edit": {
+     "1": 393,
+     "2": 164,
+     "3": 96,
+     "4": 30,
+     "5": 16,
+     "6": 5,
+     "7": 12
+    },
+    "items_exactly_one_flip": 393,
+    "items_by_hop": {
+     "d<=1": 319,
+     "d=2": 74,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_hop_min_flip_margin": {
+     "d<=1": 307,
+     "d=2": 72,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_family_x_hop": {
+     "corridor_width | d<=1": 43,
+     "opening_fit | d=2": 48,
+     "room_area | d<=1": 248,
+     "route_distance | d<=1": 28,
+     "route_distance | d=2": 26
+    },
+    "distinct_flipping_subjects_items": 39,
+    "distinct_flipping_subjects_any": 95,
+    "distinct_item_subjects_by_hop": {
+     "d<=1": 32,
+     "d=2": 10,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "item_walls_by_hop": {
+     "d<=1": 44,
+     "d=2": 11,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "controls_value_change_no_flip": 316,
+    "all_flips_by_family_x_hop": {
+     "corridor_width | d<=1": 97,
+     "egress | d<=1": 9,
+     "egress | unreached": 10,
+     "opening_fit | d=2": 380,
+     "room_area | d<=1": 691,
+     "route_distance | d<=1": 52,
+     "route_distance | d=2": 26,
+     "window_ratio | d<=1": 58
+    },
+    "directions": {
+     "pass->fail": 1323
+    }
+   },
+   "0.1": {
+    "admissible_edits": 1134,
+    "edits_with_flip": 674,
+    "flips_per_edit": {
+     "1": 400,
+     "2": 151,
+     "3": 72,
+     "4": 25,
+     "5": 11,
+     "6": 3,
+     "7": 12
+    },
+    "items_exactly_one_flip": 400,
+    "items_by_hop": {
+     "d<=1": 340,
+     "d=2": 60,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_hop_min_flip_margin": {
+     "d<=1": 333,
+     "d=2": 59,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_family_x_hop": {
+     "corridor_width | d<=1": 38,
+     "opening_fit | d=2": 40,
+     "room_area | d<=1": 283,
+     "route_distance | d<=1": 19,
+     "route_distance | d=2": 20
+    },
+    "distinct_flipping_subjects_items": 39,
+    "distinct_flipping_subjects_any": 95,
+    "distinct_item_subjects_by_hop": {
+     "d<=1": 32,
+     "d=2": 10,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "item_walls_by_hop": {
+     "d<=1": 44,
+     "d=2": 11,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "controls_value_change_no_flip": 358,
+    "all_flips_by_family_x_hop": {
+     "corridor_width | d<=1": 86,
+     "egress | d<=1": 9,
+     "egress | unreached": 10,
+     "opening_fit | d=2": 304,
+     "room_area | d<=1": 679,
+     "route_distance | d<=1": 35,
+     "route_distance | d=2": 20,
+     "window_ratio | d<=1": 32
+    },
+    "directions": {
+     "pass->fail": 1175
+    }
+   },
+   "0.2": {
+    "admissible_edits": 1134,
+    "edits_with_flip": 621,
+    "flips_per_edit": {
+     "1": 410,
+     "2": 123,
+     "3": 48,
+     "4": 25,
+     "5": 5,
+     "7": 10
+    },
+    "items_exactly_one_flip": 410,
+    "items_by_hop": {
+     "d<=1": 369,
+     "d=2": 41,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_hop_min_flip_margin": {
+     "d<=1": 367,
+     "d=2": 41,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_family_x_hop": {
+     "corridor_width | d<=1": 28,
+     "opening_fit | d=2": 28,
+     "room_area | d<=1": 332,
+     "route_distance | d<=1": 9,
+     "route_distance | d=2": 13
+    },
+    "distinct_flipping_subjects_items": 39,
+    "distinct_flipping_subjects_any": 95,
+    "distinct_item_subjects_by_hop": {
+     "d<=1": 32,
+     "d=2": 10,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "item_walls_by_hop": {
+     "d<=1": 43,
+     "d=2": 11,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "controls_value_change_no_flip": 411,
+    "all_flips_by_family_x_hop": {
+     "corridor_width | d<=1": 64,
+     "egress | d<=1": 9,
+     "egress | unreached": 10,
+     "opening_fit | d=2": 212,
+     "room_area | d<=1": 671,
+     "route_distance | d<=1": 16,
+     "route_distance | d=2": 13
+    },
+    "directions": {
+     "pass->fail": 995
+    }
+   },
+   "0.3": {
+    "admissible_edits": 1134,
+    "edits_with_flip": 582,
+    "flips_per_edit": {
+     "1": 391,
+     "2": 110,
+     "3": 43,
+     "4": 27,
+     "5": 2,
+     "7": 9
+    },
+    "items_exactly_one_flip": 391,
+    "items_by_hop": {
+     "d<=1": 357,
+     "d=2": 34,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_hop_min_flip_margin": {
+     "d<=1": 356,
+     "d=2": 34,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "items_by_family_x_hop": {
+     "corridor_width | d<=1": 22,
+     "opening_fit | d=2": 25,
+     "room_area | d<=1": 331,
+     "route_distance | d<=1": 4,
+     "route_distance | d=2": 9
+    },
+    "distinct_flipping_subjects_items": 39,
+    "distinct_flipping_subjects_any": 95,
+    "distinct_item_subjects_by_hop": {
+     "d<=1": 32,
+     "d=2": 9,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "item_walls_by_hop": {
+     "d<=1": 43,
+     "d=2": 11,
+     "d>=3": 0,
+     "d>=3 (native<3)": 0,
+     "unreached": 0
+    },
+    "controls_value_change_no_flip": 450,
+    "all_flips_by_family_x_hop": {
+     "corridor_width | d<=1": 49,
+     "egress | d<=1": 9,
+     "egress | unreached": 10,
+     "opening_fit | d=2": 189,
+     "room_area | d<=1": 649,
+     "route_distance | d<=1": 6,
+     "route_distance | d=2": 9
+    },
+    "directions": {
+     "pass->fail": 921
+    }
+   }
+  },
+  "impact_summary": {
+   "ruleset": "rwth_office (values; margin-free)",
+   "candidates": 1820,
+   "trials": 1820,
+   "admitted_edits": 1134,
+   "rejected": {
+    "openings_clear": 75,
+    "geometry": 451,
+    "rest regeneration differs from the baseline": 160
+   },
+   "changed_checks_per_family": {
+    "route_distance": 2453,
+    "room_area": 1937,
+    "opening_fit": 1439,
+    "window_ratio": 1292,
+    "corridor_width": 164,
+    "egress": 19
+   },
+   "changed_checks_per_hop": {
+    "d<=1": 5295,
+    "d=2": 1999,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 10
+   },
+   "changed_checks_family_x_hop": {
+    "corridor_width | d<=1": 164,
+    "egress | d<=1": 9,
+    "egress | unreached": 10,
+    "opening_fit | d=2": 1439,
+    "room_area | d<=1": 1937,
+    "route_distance | d<=1": 1893,
+    "route_distance | d=2": 560,
+    "window_ratio | d<=1": 1292
+   },
+   "impact_size": {
+    "min": 0,
+    "median": 6.0,
+    "mean": 6.44,
+    "max": 23,
+    "histogram": {
+     "0": 102,
+     "1": 40,
+     "2": 90,
+     "3": 46,
+     "4": 168,
+     "5": 105,
+     "6": 58,
+     "7": 83,
+     "8": 79,
+     "9": 137,
+     "10": 113,
+     "11": 6,
+     "12": 15,
+     "13": 12,
+     "14": 5,
+     "15": 12,
+     "16": 13,
+     "17": 10,
+     "18": 8,
+     "19": 12,
+     "20": 5,
+     "21": 9,
+     "22": 4,
+     "23": 2
+    }
+   },
+   "edits_with_a_change_at": {
+    "d<=1": 869,
+    "d=2": 819,
+    "d>=3": 0,
+    "d>=3 (native<3)": 0,
+    "unreached": 8
+   },
+   "tolerances": {
+    "length_m": 0.01,
+    "area_m2": 0.05,
+    "ratio": 0.005
+   }
+  },
+  "examples": [
+   {
+    "hop": "d=2",
+    "margin": 0.02,
+    "wall": "0N58olkxr7Mww1RX8p2dt_",
+    "wall_name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2559632",
+    "storey": "E00_OKRD",
+    "edit": "-0.10 m along the wall normal (dx, dy = [-0.1, -0.0])",
+    "check": "route_distance:1TZm4dNtv6gOPBIqMn0vlc",
+    "subject": "VR/AR LAB",
+    "family": "route_distance",
+    "before": 28.5462,
+    "after": 28.7461,
+    "limit": 28.5662,
+    "direction": "pass->fail",
+    "flip_margin": 0.179907,
+    "circulation_hops": 2,
+    "native_hops": 3,
+    "route_at_rest": "VR/AR LAB -> Door TU DF 1 - Rahmenstock flächenbündig:DL - 1000 x 2000:2550281 -> Eingangsbereich / Flur_Flur - OG_Offene Lounge 1_Offene Lounge 2 -> Door TU DF 1 - Fluchttüre Endausgang:EN 179 - ML - 1010 x 2250:2423930",
+    "route_after": "VR/AR LAB -> Door TU DF 1 - Rahmenstock flächenbündig:DL - 1000 x 2000:2550281 -> Eingangsbereich / Flur_Flur - OG_Offene Lounge 1_Offene Lounge 2 -> Door TU DF 1 - Fluchttüre Endausgang:EN 179 - ML - 1010 x 2250:2423930",
+    "other_value_changes": [
+     "route_distance Veranstaltungsraum: 20.3948 -> 20.4870"
+    ]
+   },
+   {
+    "hop": "d<=1",
+    "margin": 0.02,
+    "wall": "03fYK2KZb9bQXMSPptFXCr",
+    "wall_name": "Wall Basiswand:Metall-Einfachständerwand 2-lagig beplankt  (MW12BF):2547640",
+    "storey": "E00_OKRD",
+    "edit": "+0.10 m along the wall normal (dx, dy = [0.1, 0.0])",
+    "check": "room_area:3RVOHuji5CwfgoOiNz$pXQ",
+    "subject": "Gruppenbüro 3",
+    "family": "room_area",
+    "before": 37.1784,
+    "after": 36.6356,
+    "limit": 36.7,
+    "direction": "pass->fail",
+    "flip_margin": 0.064375,
+    "circulation_hops": 1,
+    "native_hops": 1,
+    "route_at_rest": null,
+    "route_after": null,
+    "other_value_changes": [
+     "opening_fit Window FE 3 tlg - DK-Fix im Rahmen-DK-2:6000 x 1500:2543679: 0.4250 -> 0.3250",
+     "room_area Gruppenbüro 2: 37.1784 -> 37.7211",
+     "route_distance Gruppenbüro 3: 10.6054 -> 10.5723",
+     "route_distance Gruppenbüro 2: 9.1342 -> 9.1676",
+     "window_ratio Gruppenbüro 3: 0.3793 -> 0.3849",
+     "window_ratio Gruppenbüro 2: 0.3793 -> 0.3738"
+    ]
+   },
+   {
+    "hop": "d=2",
+    "margin": 0.02,
+    "wall": "3LJODRGPbDdfXHXShFL8Z_",
+    "wall_name": "Wall Basiswand:STB 200:2435715",
+    "storey": "B01_OKRD",
+    "edit": "-0.10 m along the wall normal (dx, dy = [0.1, -0.0])",
+    "check": "opening_fit:3LJODRGPbDdfXHXShFL8U8",
+    "subject": "Door TU DF 1 - Rahmenstock flächenbündig:DL - 1000 x 2000:2434549",
+    "family": "opening_fit",
+    "before": 0.055,
+    "after": -0.045,
+    "limit": [
+     -0.02,
+     0.1494
+    ],
+    "direction": "pass->fail",
+    "flip_margin": 0.025,
+    "circulation_hops": 2,
+    "native_hops": 2,
+    "route_at_rest": null,
+    "route_after": null,
+    "other_value_changes": [
+     "room_area Putzmittel: 10.3350 -> 10.5950",
+     "route_distance Putzmittel: 4.3642 -> 4.3182"
+    ]
+   }
+  ],
+  "run_seconds": 122
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "model": "DCR LOD300 Arch",
+ "room_variant": "A_bonsai",
+ "candidates": 99,
+ "tries": [
+  {
+   "wall": "Wall",
+   "regen_errors": []
+  }
+ ],
+ "result": {
+  "model": "DCR LOD300 Arch",
+  "joins_added_by_inference": [],
+  "fills_moved_explicitly": [
+   "IfcDoor Door",
+   "IfcDoor Door"
+  ],
+  "repair": {
+   "model": "DCR LOD300 Arch",
+   "axis_repointed": 1746,
+   "body_repointed": 1746
+  },
+  "wall": {
+   "name": "Wall",
+   "guid": "3gj0oAZB5FXBK8n8U8SJwq",
+   "cls": "IfcWallStandardCase",
+   "layers": 1,
+   "thickness_m": 0.3,
+   "normal": [
+    1.0,
+    0.0
+   ],
+   "axis_A": [
+    [
+     3.15,
+     27.150000000000002
+    ],
+    [
+     3.15,
+     17.85
+    ]
+   ],
+   "axis_B": [
+    [
+     3.35,
+     27.150000000000002
+    ],
+    [
+     3.35,
+     17.85
+    ]
+   ],
+   "axis_shift_m": 0.2
+  },
+  "regen_errors": [],
+  "joins": [
+   {
+    "wall": "Wall",
+    "on_W": "ATEND",
+    "on_partner": "ATSTART",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wall",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wall",
+    "on_W": "ATPATH",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   },
+   {
+    "wall": "Wall",
+    "on_W": "ATSTART",
+    "on_partner": "ATEND",
+    "end_to_moved_axis_m": 0.0,
+    "partner_has_layers": true
+   }
+  ],
+  "rooms_bounding_W": [
+   {
+    "name": "607 NORTH GREENHOUSE",
+    "bounds_W": true,
+    "shared_len": 0.0776,
+    "expected_dA": -0.0155,
+    "dA": -0.0131,
+    "ratio": 0.8444,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 110.6263
+   },
+   {
+    "name": "601 SOUTH GREENHOUSE",
+    "bounds_W": true,
+    "shared_len": 0.0776,
+    "expected_dA": -0.0155,
+    "dA": -0.0131,
+    "ratio": 0.8444,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 220.7082
+   },
+   {
+    "name": "602 ELEVATOR LOBBY",
+    "bounds_W": true,
+    "shared_len": 9.091,
+    "expected_dA": -1.8182,
+    "dA": -1.8162,
+    "ratio": 0.9989,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 49.301
+   },
+   {
+    "name": "604 ELEVATORS",
+    "bounds_W": true,
+    "shared_len": 6.01,
+    "expected_dA": 1.202,
+    "dA": 1.2,
+    "ratio": 0.9983,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 18.0
+   },
+   {
+    "name": "- LEVEL 6",
+    "bounds_W": true,
+    "shared_len": 0.0776,
+    "expected_dA": -0.0155,
+    "dA": -0.0131,
+    "ratio": 0.8444,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 220.7082
+   },
+   {
+    "name": "605 SHAFT 1",
+    "bounds_W": true,
+    "shared_len": 1.21,
+    "expected_dA": 0.242,
+    "dA": 0.24,
+    "ratio": 0.9917,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 3.6
+   },
+   {
+    "name": "603 SHAFT 2",
+    "bounds_W": true,
+    "shared_len": 1.21,
+    "expected_dA": 0.242,
+    "dA": 0.24,
+    "ratio": 0.9917,
+    "drift_A_vs_D0": 0.0,
+    "area_A": 3.6
+   }
+  ],
+  "other_rooms_same_level": {
+   "n": 4,
+   "changed": []
+  },
+  "hosted_moved": [
+   {
+    "el": "IfcOpeningElement None",
+    "shift": [
+     0.2,
+     0.0
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcDoor Door",
+    "shift": [
+     0.2,
+     0.0
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcOpeningElement None",
+    "shift": [
+     0.2,
+     0.0
+    ],
+    "along_n": 0.2
+   },
+   {
+    "el": "IfcDoor Door",
+    "shift": [
+     0.2,
+     0.0
+    ],
+    "along_n": 0.2
+   }
+  ]
+ },
+ "seconds": 44.0
+}

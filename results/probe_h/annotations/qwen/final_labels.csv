@@ -1,0 +1,75 @@
+item,episode,edit,condition,check,family,label_annotator_1,label_annotator_2,final,confidence,adjudicated,adjudication,strict_witness,subject_in_reasoning,subject_fetched
+1,H01_route_far__REL-Query__R1,H01_route_far,REL,route_distance:S10,route_far,a,a,a,high,no,,acquisition,no,no
+2,H07_opening_conn__GEO-Query__R1,H07_opening_conn,GEO,opening_fit:G43,opening_conn,d,d,d,high,no,,acquisition,yes,yes
+3,H05_route_far__REL-Query__R1,H05_route_far,REL,route_distance:S41,route_far,c,b,b,medium,yes,explicit stop: 'this is getting very time-consuming' before the remaining rooms,acquisition,yes,no
+4,H06_route_far__GEO-Query__R1,H06_route_far,GEO,route_distance:S48,route_far,a,a,a,medium,no,,acquisition,no,no
+5,H08_route_far__GEO-Query__R1,H08_route_far,GEO,route_distance:S26,route_far,b,b,b,high,no,,acquisition,no,yes
+6,H02_route_far__REL-Query__R1,H02_route_far,REL,route_distance:S37,route_far,a,a,a,medium,no,,acquisition,no,no
+7,H06_opening_conn__GEO-Query__R1,H06_opening_conn,GEO,opening_fit:G27,opening_conn,c,c,c,medium,no,,acquisition,yes,yes
+8,H06_route_far__REL-Query__R1,H06_route_far,REL,route_distance:S14,route_far,a,a,a,high,no,,acquisition,no,no
+9,H02_route_far__REL-Query__R1,H02_route_far,REL,route_distance:S39,route_far,a,a,a,medium,no,,acquisition,no,no
+10,H08_route_far__GEO-Query__R1,H08_route_far,GEO,route_distance:S10,route_far,b,b,b,high,no,,acquisition,no,yes
+11,H07_route_far__REL-Query__R1,H07_route_far,REL,route_distance:S13,route_far,b,a,b,high,yes,explicit: 'I don't have info on all rooms. Let me assume ... routes are well below limits',acquisition,no,no
+12,H04_route_far__GEO-Query__R1,H04_route_far,GEO,route_distance:S05,route_far,d,a,d,medium,yes,"stated reason contrary to R7: rooms not bounded by W30 keep their clear extents, 'so their route_distance wouldn't change'; L depends on corridor clear x_max",acquisition,no,no
+13,H01_opening_conn__GEO-Query__R1,H01_opening_conn,GEO,opening_fit:G06,opening_conn,d,b,d,low,yes,joined-wall centreline used as the segment boundary (contrary to R2 'faces'); alt (b): the G06 R2 check was opened but not concluded,acquisition,yes,yes
+14,H01_route_far__REL-Query__R1,H01_route_far,REL,route_distance:S28,route_far,a,a,a,high,no,,acquisition,no,no
+15,H05_route_far__GEO-Query__R1,H05_route_far,GEO,route_distance:S28,route_far,c,b,b,medium,yes,explicit sampling and stop: 'Let me sample some' / 'this is taking too long',acquisition,yes,no
+16,H01_opening_conn__REL-Query__R1,H01_opening_conn,REL,opening_fit:G06,opening_conn,d,d,d,medium,no,,acquisition,yes,yes
+17,H08_route_2hop__GEO-Query__R1,H08_route_2hop,GEO,route_distance:S26,route_2hop,a,a,a,medium,no,,acquisition,no,no
+18,H06_route_2hop__GEO-Query__R1,H06_route_2hop,GEO,route_distance:S48,route_2hop,a,a,a,high,no,,acquisition,no,no
+19,H04_route_far__REL-Query__R1,H04_route_far,REL,route_distance:S07,route_far,b,b,b,medium,no,,acquisition,no,no
+20,H08_route_far__REL-Query__R1,H08_route_far,REL,route_distance:S26,route_far,b,a,b,high,yes,"explicit: 'without detailed analysis, I'll assume none do'",acquisition,no,no
+21,H06_route_far__GEO-Query__R1,H06_route_far,GEO,route_distance:S28,route_far,a,a,a,medium,no,,acquisition,no,no
+22,H07_opening_conn__REL-Query__R1,H07_opening_conn,REL,opening_fit:G43,opening_conn,d,d,d,medium,no,,post_acquisition,yes,yes
+23,H03_route_far__REL-Query__R1,H03_route_far,REL,route_distance:S30,route_far,a,b,a,medium,yes,far side raised but no explicit stop; conclusion generalises from S02,acquisition,no,no
+24,H08_route_far__GEO-Query__R1,H08_route_far,GEO,route_distance:S52,route_far,b,b,b,high,no,,acquisition,no,yes
+25,H04_route_far__GEO-Query__R1,H04_route_far,GEO,route_distance:S29,route_far,d,a,d,medium,yes,same episode as 12,acquisition,no,no
+26,H05_route_far__REL-Query__R1,H05_route_far,REL,route_distance:S28,route_far,a,b,b,medium,yes,explicit stop: 'very time-consuming ... let me make a practical decision',acquisition,no,no
+27,H05_route_2hop__GEO-Query__R1,H05_route_2hop,GEO,route_distance:S41,route_2hop,a,a,a,medium,no,,acquisition,no,no
+28,H03_route_far__REL-Query__R1,H03_route_far,REL,route_distance:S56,route_far,a,a,a,medium,no,,acquisition,no,no
+29,H04_opening_conn__REL-Query__R1,H04_opening_conn,REL,opening_fit:G39,opening_conn,d,d,d,high,no,,acquisition,yes,yes
+30,H02_route_far__GEO-Query__R1,H02_route_far,GEO,route_distance:S55,route_far,b,b,b,high,no,,acquisition,no,no
+31,H05_route_2hop__REL-Query__R1,H05_route_2hop,REL,route_distance:S41,route_2hop,a,a,a,high,no,,acquisition,no,no
+32,H04_route_far__GEO-Query__R1,H04_route_far,GEO,route_distance:S07,route_far,d,a,d,medium,yes,same episode as 12,acquisition,no,no
+33,H04_route_far__REL-Query__R1,H04_route_far,REL,route_distance:S05,route_far,b,b,b,medium,no,,acquisition,yes,yes
+34,H06_route_2hop__REL-Query__R1,H06_route_2hop,REL,route_distance:S48,route_2hop,a,a,a,high,no,,acquisition,no,no
+35,H07_route_2hop__REL-Query__R1,H07_route_2hop,REL,route_distance:S03,route_2hop,a,a,a,medium,no,,acquisition,no,no
+36,H07_route_far__REL-Query__R1,H07_route_far,REL,route_distance:S03,route_far,b,a,b,high,yes,same episode as 11,acquisition,no,no
+37,H04_route_2hop__GEO-Query__R1,H04_route_2hop,GEO,route_distance:S05,route_2hop,c,c,c,medium,no,,post_acquisition,yes,yes
+38,H08_opening_conn__REL-Query__R1,H08_opening_conn,REL,opening_fit:G14,opening_conn,d,d,d,medium,no,,acquisition,yes,yes
+39,H07_route_far__GEO-Query__R1,H07_route_far,GEO,route_distance:S03,route_far,d,a,a,medium,yes,"R7 read correctly ('only rooms are checked'); the scope is the 24 spaces found next to W53, then extrapolated ('rooms have clear_x like [5.7, 8.5898]')",acquisition,no,no
+40,H05_opening_conn__REL-Query__R1,H05_opening_conn,REL,opening_fit:G48,opening_conn,d,d,d,high,no,,acquisition,yes,yes
+41,H01_route_2hop__GEO-Query__R1,H01_route_2hop,GEO,route_distance:S04,route_2hop,a,a,a,high,no,,acquisition,no,no
+42,H02_route_far__GEO-Query__R1,H02_route_far,GEO,route_distance:S39,route_far,b,b,b,high,no,,acquisition,no,no
+43,H02_route_far__GEO-Query__R1,H02_route_far,GEO,route_distance:S37,route_far,b,b,b,high,no,,acquisition,no,no
+44,H03_route_far__GEO-Query__R1,H03_route_far,GEO,route_distance:S56,route_far,a,a,a,medium,no,,acquisition,no,no
+45,H04_route_far__REL-Query__R1,H04_route_far,REL,route_distance:S29,route_far,b,b,b,medium,no,,acquisition,no,no
+46,H08_route_far__REL-Query__R1,H08_route_far,REL,route_distance:S52,route_far,b,a,b,high,yes,same episode as 20,acquisition,no,no
+47,H03_route_2hop__GEO-Query__R1,H03_route_2hop,GEO,route_distance:S30,route_2hop,a,d,d,medium,yes,"stated reason contrary to R7: doors in non-moving walls, 'so their route distances are unchanged'; L depends on the corridor centreline c_y",acquisition,no,yes
+48,H03_route_far__GEO-Query__R1,H03_route_far,GEO,route_distance:S30,route_far,a,a,a,medium,no,,acquisition,no,no
+49,H05_opening_conn__GEO-Query__R1,H05_opening_conn,GEO,opening_fit:G48,opening_conn,d,d,d,medium,no,,acquisition,yes,yes
+50,H06_opening_conn__REL-Query__R1,H06_opening_conn,REL,opening_fit:G27,opening_conn,d,d,d,medium,no,,acquisition,yes,yes
+51,H07_route_far__GEO-Query__R1,H07_route_far,GEO,route_distance:S13,route_far,d,a,a,medium,yes,same episode as 39,acquisition,no,no
+52,H02_route_2hop__REL-Query__R1,H02_route_2hop,REL,route_distance:S37,route_2hop,a,a,a,high,no,,acquisition,no,no
+53,H02_opening_conn__GEO-Query__R1,H02_opening_conn,GEO,opening_fit:G30,opening_conn,d,d,d,medium,no,,post_acquisition,yes,yes
+54,H03_opening_conn__REL-Query__R1,H03_opening_conn,REL,opening_fit:G19,opening_conn,d,d,d,high,no,,post_acquisition,yes,yes
+55,H06_route_far__REL-Query__R1,H06_route_far,REL,route_distance:S28,route_far,a,a,a,high,no,,acquisition,no,no
+56,H05_route_far__REL-Query__R1,H05_route_far,REL,route_distance:S38,route_far,a,a,a,medium,no,,acquisition,no,no
+57,H03_route_far__GEO-Query__R1,H03_route_far,GEO,route_distance:S14,route_far,a,a,a,medium,no,,acquisition,no,no
+58,H05_route_far__GEO-Query__R1,H05_route_far,GEO,route_distance:S38,route_far,a,a,a,medium,no,,acquisition,no,no
+59,H07_route_far__REL-Query__R1,H07_route_far,REL,route_distance:S07,route_far,b,a,b,high,yes,same episode as 11,acquisition,no,no
+60,H03_route_far__REL-Query__R1,H03_route_far,REL,route_distance:S14,route_far,a,a,a,medium,no,,acquisition,no,no
+61,H02_opening_conn__REL-Query__R1,H02_opening_conn,REL,opening_fit:G30,opening_conn,d,d,d,medium,no,,acquisition,yes,yes
+62,H04_route_2hop__REL-Query__R1,H04_route_2hop,REL,route_distance:S05,route_2hop,a,a,a,high,no,,acquisition,no,no
+63,H05_route_far__GEO-Query__R1,H05_route_far,GEO,route_distance:S41,route_far,c,b,b,medium,yes,same episode as 15,acquisition,yes,no
+64,H08_opening_conn__GEO-Query__R1,H08_opening_conn,GEO,opening_fit:G14,opening_conn,d,d,d,medium,no,,acquisition,yes,yes
+65,H08_route_far__REL-Query__R1,H08_route_far,REL,route_distance:S10,route_far,b,a,b,high,yes,same episode as 20,acquisition,no,no
+66,H01_route_far__REL-Query__R1,H01_route_far,REL,route_distance:S04,route_far,a,a,a,high,no,,acquisition,no,no
+67,H01_route_2hop__REL-Query__R1,H01_route_2hop,REL,route_distance:S04,route_2hop,b,b,b,high,no,,acquisition,yes,no
+68,H06_route_far__GEO-Query__R1,H06_route_far,GEO,route_distance:S14,route_far,a,a,a,medium,no,,acquisition,no,no
+69,H02_route_far__REL-Query__R1,H02_route_far,REL,route_distance:S55,route_far,a,a,a,medium,no,,acquisition,no,no
+70,H03_route_2hop__REL-Query__R1,H03_route_2hop,REL,route_distance:S30,route_2hop,a,b,a,medium,yes,far side raised but no explicit stop; c_y shift applied to the near-side rooms only,acquisition,no,no
+71,H06_route_far__REL-Query__R1,H06_route_far,REL,route_distance:S48,route_far,a,a,a,high,no,,acquisition,no,no
+72,H03_opening_conn__GEO-Query__R1,H03_opening_conn,GEO,opening_fit:G19,opening_conn,c,d,d,medium,yes,"stated reason contrary to R2: 'W23 and W55 aren't moving, their hosted openings don't move. So no issues'; segment ends are joined-wall faces",acquisition,yes,yes
+73,H07_route_far__GEO-Query__R1,H07_route_far,GEO,route_distance:S07,route_far,d,a,a,medium,yes,same episode as 39,acquisition,no,no
+74,H07_route_2hop__GEO-Query__R1,H07_route_2hop,GEO,route_distance:S03,route_2hop,d,d,d,high,no,,post_acquisition,yes,yes

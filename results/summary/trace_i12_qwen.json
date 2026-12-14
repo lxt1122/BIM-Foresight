@@ -1,0 +1,291 @@
+{
+ "note": "the candidate list is a prompt suffix, not a tool: no tool result contains it",
+ "list_quality": {
+  "I1": {
+   "route_2hop": {
+    "n_items": 24,
+    "size_mean": 146,
+    "size_median": 146.0,
+    "targets_in_list": 24,
+    "targets": 24,
+    "recall": 1.0,
+    "precision_mean": 0.0068,
+    "precision_pooled": 0.0068
+   },
+   "primary": {
+    "n_items": 32,
+    "size_mean": 195.5,
+    "size_median": 146.0,
+    "targets_in_list": 48,
+    "targets": 48,
+    "recall": 1.0,
+    "precision_mean": 0.0073,
+    "precision_pooled": 0.0077
+   },
+   "ctrl_route_2hop": {
+    "n_items": 20,
+    "size_mean": 146,
+    "size_median": 146.0,
+    "targets_in_list": 20,
+    "targets": 20,
+    "recall": 1.0
+   },
+   "controls": {
+    "n_items": 32,
+    "size_mean": 155.2,
+    "size_median": 146.0,
+    "targets_in_list": 38,
+    "targets": 38,
+    "recall": 1.0
+   },
+   "ctrl_route_far": {
+    "n_items": 4,
+    "size_mean": 344,
+    "size_median": 344.0,
+    "targets_in_list": 10,
+    "targets": 10,
+    "recall": 1.0
+   },
+   "ctrl_route_1hop": {
+    "n_items": 4,
+    "size_mean": 146,
+    "size_median": 146.0,
+    "targets_in_list": 4,
+    "targets": 4,
+    "recall": 1.0
+   },
+   "ctrl_opening_conn": {
+    "n_items": 4,
+    "size_mean": 22,
+    "size_median": 22.0,
+    "targets_in_list": 4,
+    "targets": 4,
+    "recall": 1.0
+   },
+   "route_far": {
+    "n_items": 8,
+    "size_mean": 344,
+    "size_median": 344.0,
+    "targets_in_list": 24,
+    "targets": 24,
+    "recall": 1.0,
+    "precision_mean": 0.0087,
+    "precision_pooled": 0.0087
+   }
+  },
+  "I2": {
+   "route_2hop": {
+    "n_items": 24,
+    "size_mean": 251,
+    "size_median": 251.0,
+    "targets_in_list": 24,
+    "targets": 24,
+    "recall": 1.0,
+    "precision_mean": 0.004,
+    "precision_pooled": 0.004
+   },
+   "primary": {
+    "n_items": 32,
+    "size_mean": 262.2,
+    "size_median": 251.0,
+    "targets_in_list": 48,
+    "targets": 48,
+    "recall": 1.0,
+    "precision_mean": 0.0055,
+    "precision_pooled": 0.0057
+   },
+   "ctrl_route_2hop": {
+    "n_items": 20,
+    "size_mean": 251,
+    "size_median": 251.0,
+    "targets_in_list": 20,
+    "targets": 20,
+    "recall": 1.0
+   },
+   "controls": {
+    "n_items": 32,
+    "size_mean": 231.5,
+    "size_median": 251.0,
+    "targets_in_list": 38,
+    "targets": 38,
+    "recall": 1.0
+   },
+   "ctrl_route_far": {
+    "n_items": 4,
+    "size_mean": 296,
+    "size_median": 296.0,
+    "targets_in_list": 10,
+    "targets": 10,
+    "recall": 1.0
+   },
+   "ctrl_route_1hop": {
+    "n_items": 4,
+    "size_mean": 251,
+    "size_median": 251.0,
+    "targets_in_list": 4,
+    "targets": 4,
+    "recall": 1.0
+   },
+   "ctrl_opening_conn": {
+    "n_items": 4,
+    "size_mean": 50,
+    "size_median": 50.0,
+    "targets_in_list": 4,
+    "targets": 4,
+    "recall": 1.0
+   },
+   "route_far": {
+    "n_items": 8,
+    "size_mean": 296,
+    "size_median": 296.0,
+    "targets_in_list": 24,
+    "targets": 24,
+    "recall": 1.0,
+    "precision_mean": 0.0101,
+    "precision_pooled": 0.0101
+   }
+  }
+ },
+ "offered_misses": {
+  "I1": {
+   "route_2hop": {
+    "missed_flips": 29,
+    "missed_not_in_list": 0,
+    "missed_in_list": 29,
+    "room_args_or_result": 5,
+    "door_args_or_result": 5,
+    "room_args": 0,
+    "door_args": 1,
+    "room_and_door_args_or_result": 2,
+    "room_and_door_args": 0
+   },
+   "primary": {
+    "missed_flips": 32,
+    "missed_not_in_list": 0,
+    "missed_in_list": 32,
+    "room_args_or_result": 5,
+    "door_args_or_result": 5,
+    "room_args": 0,
+    "door_args": 1,
+    "room_and_door_args_or_result": 2,
+    "room_and_door_args": 0
+   },
+   "route_far": {
+    "missed_flips": 3,
+    "missed_not_in_list": 0,
+    "missed_in_list": 3,
+    "room_args_or_result": 0,
+    "door_args_or_result": 0,
+    "room_args": 0,
+    "door_args": 0,
+    "room_and_door_args_or_result": 0,
+    "room_and_door_args": 0
+   }
+  },
+  "I2": {
+   "route_2hop": {
+    "missed_flips": 9,
+    "missed_not_in_list": 0,
+    "missed_in_list": 9,
+    "room_args_or_result": 5,
+    "door_args_or_result": 4,
+    "room_args": 1,
+    "door_args": 3,
+    "room_and_door_args_or_result": 3,
+    "room_and_door_args": 1
+   },
+   "primary": {
+    "missed_flips": 21,
+    "missed_not_in_list": 0,
+    "missed_in_list": 21,
+    "room_args_or_result": 8,
+    "door_args_or_result": 16,
+    "room_args": 4,
+    "door_args": 15,
+    "room_and_door_args_or_result": 6,
+    "room_and_door_args": 4
+   },
+   "route_far": {
+    "missed_flips": 12,
+    "missed_not_in_list": 0,
+    "missed_in_list": 12,
+    "room_args_or_result": 3,
+    "door_args_or_result": 12,
+    "room_args": 3,
+    "door_args": 12,
+    "room_and_door_args_or_result": 3,
+    "room_and_door_args": 3
+   }
+  }
+ },
+ "i2_corridor_reach": {
+  "tables_sha256": "8b48ccb2c96a9224104c367c1a5b1aebfdf5c8af3a87b071c0f5d6a47470dc12",
+  "n_tables": 2,
+  "by_cell": {
+   "route_2hop": {
+    "targets": 24,
+    "corridor_reached_by_table": [
+     24,
+     24
+    ],
+    "corridor_reached_by_any": 24,
+    "target_in_I2_list": 24
+   },
+   "primary": {
+    "targets": 48,
+    "corridor_reached_by_table": [
+     48,
+     48
+    ],
+    "corridor_reached_by_any": 48,
+    "target_in_I2_list": 48
+   },
+   "ctrl_route_2hop": {
+    "targets": 20,
+    "corridor_reached_by_table": [
+     20,
+     20
+    ],
+    "corridor_reached_by_any": 20,
+    "target_in_I2_list": 20
+   },
+   "controls": {
+    "targets": 34,
+    "corridor_reached_by_table": [
+     34,
+     34
+    ],
+    "corridor_reached_by_any": 34,
+    "target_in_I2_list": 34
+   },
+   "ctrl_route_far": {
+    "targets": 10,
+    "corridor_reached_by_table": [
+     10,
+     10
+    ],
+    "corridor_reached_by_any": 10,
+    "target_in_I2_list": 10
+   },
+   "ctrl_route_1hop": {
+    "targets": 4,
+    "corridor_reached_by_table": [
+     4,
+     4
+    ],
+    "corridor_reached_by_any": 4,
+    "target_in_I2_list": 4
+   },
+   "route_far": {
+    "targets": 24,
+    "corridor_reached_by_table": [
+     24,
+     24
+    ],
+    "corridor_reached_by_any": 24,
+    "target_in_I2_list": 24
+   }
+  },
+  "corridor_mismatch_with_bank": []
+ }
+}

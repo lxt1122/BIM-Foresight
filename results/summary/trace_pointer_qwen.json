@@ -1,0 +1,269 @@
+{
+ "pointer_in_hand": {
+  "A0": {
+   "primary": {
+    "pointer": {
+     "n": 56,
+     "of": 84,
+     "rate": 0.667
+    },
+    "room_fetched": 6,
+    "host_wall_fetched": 40,
+    "host_wall_related_queried": 12,
+    "corridor_related_returned": 40,
+    "id_in_any_result": 76,
+    "unscoreable": 3
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 50,
+     "of": 75,
+     "rate": 0.667
+    },
+    "room_fetched": 5,
+    "host_wall_fetched": 34,
+    "host_wall_related_queried": 11,
+    "corridor_related_returned": 39,
+    "id_in_any_result": 67,
+    "unscoreable": 1
+   },
+   "route_far": {
+    "pointer": {
+     "n": 6,
+     "of": 9,
+     "rate": 0.667
+    },
+    "room_fetched": 1,
+    "host_wall_fetched": 6,
+    "host_wall_related_queried": 1,
+    "corridor_related_returned": 1,
+    "id_in_any_result": 9,
+    "unscoreable": 2
+   }
+  },
+  "P1": {
+   "primary": {
+    "pointer": {
+     "n": 17,
+     "of": 33,
+     "rate": 0.515
+    },
+    "room_fetched": 4,
+    "host_wall_fetched": 11,
+    "host_wall_related_queried": 6,
+    "corridor_related_returned": 12,
+    "id_in_any_result": 25,
+    "unscoreable": 3
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 15,
+     "of": 31,
+     "rate": 0.484
+    },
+    "room_fetched": 3,
+    "host_wall_fetched": 9,
+    "host_wall_related_queried": 6,
+    "corridor_related_returned": 12,
+    "id_in_any_result": 23,
+    "unscoreable": 2
+   },
+   "route_far": {
+    "pointer": {
+     "n": 2,
+     "of": 2,
+     "rate": 1.0
+    },
+    "room_fetched": 1,
+    "host_wall_fetched": 2,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 0,
+    "id_in_any_result": 2,
+    "unscoreable": 1
+   }
+  },
+  "P2": {
+   "primary": {
+    "pointer": {
+     "n": 15,
+     "of": 28,
+     "rate": 0.536
+    },
+    "room_fetched": 2,
+    "host_wall_fetched": 11,
+    "host_wall_related_queried": 2,
+    "corridor_related_returned": 12,
+    "id_in_any_result": 25,
+    "unscoreable": 1
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 12,
+     "of": 25,
+     "rate": 0.48
+    },
+    "room_fetched": 1,
+    "host_wall_fetched": 8,
+    "host_wall_related_queried": 2,
+    "corridor_related_returned": 11,
+    "id_in_any_result": 22,
+    "unscoreable": 1
+   },
+   "route_far": {
+    "pointer": {
+     "n": 3,
+     "of": 3,
+     "rate": 1.0
+    },
+    "room_fetched": 1,
+    "host_wall_fetched": 3,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 1,
+    "id_in_any_result": 3,
+    "unscoreable": 0
+   }
+  },
+  "P4": {
+   "primary": {
+    "pointer": {
+     "n": 20,
+     "of": 25,
+     "rate": 0.8
+    },
+    "room_fetched": 3,
+    "host_wall_fetched": 14,
+    "host_wall_related_queried": 10,
+    "corridor_related_returned": 14,
+    "id_in_any_result": 25,
+    "unscoreable": 1
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 18,
+     "of": 23,
+     "rate": 0.783
+    },
+    "room_fetched": 3,
+    "host_wall_fetched": 12,
+    "host_wall_related_queried": 9,
+    "corridor_related_returned": 14,
+    "id_in_any_result": 23,
+    "unscoreable": 1
+   },
+   "route_far": {
+    "pointer": {
+     "n": 2,
+     "of": 2,
+     "rate": 1.0
+    },
+    "room_fetched": 0,
+    "host_wall_fetched": 2,
+    "host_wall_related_queried": 1,
+    "corridor_related_returned": 0,
+    "id_in_any_result": 2,
+    "unscoreable": 0
+   }
+  },
+  "M2": {
+   "primary": {
+    "pointer": {
+     "n": 12,
+     "of": 12,
+     "rate": 1.0
+    },
+    "room_fetched": 0,
+    "host_wall_fetched": 11,
+    "host_wall_related_queried": 4,
+    "corridor_related_returned": 10,
+    "id_in_any_result": 12,
+    "unscoreable": 0
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 12,
+     "of": 12,
+     "rate": 1.0
+    },
+    "room_fetched": 0,
+    "host_wall_fetched": 11,
+    "host_wall_related_queried": 4,
+    "corridor_related_returned": 10,
+    "id_in_any_result": 12,
+    "unscoreable": 0
+   },
+   "route_far": {
+    "pointer": {
+     "n": 0,
+     "of": 0,
+     "rate": null
+    },
+    "room_fetched": 0,
+    "host_wall_fetched": 0,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 0,
+    "id_in_any_result": 0,
+    "unscoreable": 0
+   }
+  }
+ },
+ "answer_lost": {
+  "A0": {
+   "n_unscoreable": 5,
+   "flip_id_in_reasoning": 1,
+   "flip_id_not_in_reasoning": 2,
+   "control_no_flip": 2,
+   "final_content_empty": 4,
+   "episodes": [
+    "H07_route_far k2",
+    "H07_ctrl_route_1hop k3",
+    "H04_route_far k5",
+    "H02_route_2hop k1 (flip id in reasoning)",
+    "H11_ctrl_route_far k5"
+   ]
+  },
+  "P1": {
+   "n_unscoreable": 3,
+   "flip_id_in_reasoning": 2,
+   "flip_id_not_in_reasoning": 1,
+   "control_no_flip": 0,
+   "final_content_empty": 3,
+   "episodes": [
+    "H28_route_2hop k1 (flip id in reasoning)",
+    "H06_route_far k2 (flip id in reasoning)",
+    "H24_route_2hop k2"
+   ]
+  },
+  "P2": {
+   "n_unscoreable": 3,
+   "flip_id_in_reasoning": 0,
+   "flip_id_not_in_reasoning": 1,
+   "control_no_flip": 2,
+   "final_content_empty": 3,
+   "episodes": [
+    "H05_ctrl_opening_conn k1",
+    "H06_ctrl_route_2hop k1",
+    "H19_route_2hop k2"
+   ]
+  },
+  "P4": {
+   "n_unscoreable": 1,
+   "flip_id_in_reasoning": 0,
+   "flip_id_not_in_reasoning": 1,
+   "control_no_flip": 0,
+   "final_content_empty": 1,
+   "episodes": [
+    "H23_route_2hop k1"
+   ]
+  },
+  "M2": {
+   "n_unscoreable": 1,
+   "flip_id_in_reasoning": 0,
+   "flip_id_not_in_reasoning": 0,
+   "control_no_flip": 1,
+   "final_content_empty": 1,
+   "episodes": [
+    "H08_ctrl_route_2hop k1"
+   ]
+  }
+ }
+}

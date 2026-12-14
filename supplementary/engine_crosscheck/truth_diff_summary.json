@@ -1,0 +1,196 @@
+{
+ "items": 64,
+ "bank_path_reproduced": 64,
+ "by_kind": {
+  "area_1hop": {
+   "items": 8,
+   "role": "damaging",
+   "axis_flipset_changed": 0,
+   "axis_damaging_stop_flipping": 0,
+   "axis_controls_start_flipping": 0,
+   "axis_controls_leave_window": 0,
+   "body_flipset_changed": 0,
+   "body_damaging_stop_flipping": 0,
+   "body_controls_start_flipping": 0,
+   "body_controls_leave_window": 0,
+   "axis_max_margin_shift": 0.0,
+   "body_max_margin_shift": 0.0
+  },
+  "ctrl_opening_conn": {
+   "items": 4,
+   "role": "control",
+   "axis_flipset_changed": 0,
+   "axis_damaging_stop_flipping": 0,
+   "axis_controls_start_flipping": 0,
+   "axis_controls_leave_window": 0,
+   "body_flipset_changed": 0,
+   "body_damaging_stop_flipping": 0,
+   "body_controls_start_flipping": 0,
+   "body_controls_leave_window": 0,
+   "axis_max_margin_shift": 0.0,
+   "body_max_margin_shift": 0.0
+  },
+  "ctrl_route_1hop": {
+   "items": 4,
+   "role": "control",
+   "axis_flipset_changed": 0,
+   "axis_damaging_stop_flipping": 0,
+   "axis_controls_start_flipping": 0,
+   "axis_controls_leave_window": 0,
+   "body_flipset_changed": 0,
+   "body_damaging_stop_flipping": 0,
+   "body_controls_start_flipping": 0,
+   "body_controls_leave_window": 0,
+   "axis_max_margin_shift": 0.0,
+   "body_max_margin_shift": 0.0
+  },
+  "opening_conn": {
+   "items": 8,
+   "role": "damaging",
+   "axis_flipset_changed": 0,
+   "axis_damaging_stop_flipping": 0,
+   "axis_controls_start_flipping": 0,
+   "axis_controls_leave_window": 0,
+   "body_flipset_changed": 0,
+   "body_damaging_stop_flipping": 0,
+   "body_controls_start_flipping": 0,
+   "body_controls_leave_window": 0,
+   "axis_max_margin_shift": 0.0,
+   "body_max_margin_shift": 0.0
+  },
+  "route_1hop": {
+   "items": 8,
+   "role": "damaging",
+   "axis_flipset_changed": 0,
+   "axis_damaging_stop_flipping": 0,
+   "axis_controls_start_flipping": 0,
+   "axis_controls_leave_window": 0,
+   "body_flipset_changed": 0,
+   "body_damaging_stop_flipping": 0,
+   "body_controls_start_flipping": 0,
+   "body_controls_leave_window": 0,
+   "axis_max_margin_shift": 0.0,
+   "body_max_margin_shift": 0.0
+  },
+  "route_2hop": {
+   "items": 8,
+   "role": "damaging",
+   "axis_flipset_changed": 0,
+   "axis_damaging_stop_flipping": 0,
+   "axis_controls_start_flipping": 0,
+   "axis_controls_leave_window": 0,
+   "body_flipset_changed": 0,
+   "body_damaging_stop_flipping": 0,
+   "body_controls_start_flipping": 0,
+   "body_controls_leave_window": 0,
+   "axis_max_margin_shift": 0.0,
+   "body_max_margin_shift": 0.0
+  },
+  "route_far": {
+   "items": 8,
+   "role": "damaging",
+   "axis_flipset_changed": 0,
+   "axis_damaging_stop_flipping": 0,
+   "axis_controls_start_flipping": 0,
+   "axis_controls_leave_window": 0,
+   "body_flipset_changed": 0,
+   "body_damaging_stop_flipping": 0,
+   "body_controls_start_flipping": 0,
+   "body_controls_leave_window": 0,
+   "axis_max_margin_shift": 0.0,
+   "body_max_margin_shift": 0.0
+  },
+  "width_1hop": {
+   "items": 8,
+   "role": "damaging",
+   "axis_flipset_changed": 0,
+   "axis_damaging_stop_flipping": 0,
+   "axis_controls_start_flipping": 0,
+   "axis_controls_leave_window": 0,
+   "body_flipset_changed": 0,
+   "body_damaging_stop_flipping": 0,
+   "body_controls_start_flipping": 0,
+   "body_controls_leave_window": 0,
+   "axis_max_margin_shift": 0.0,
+   "body_max_margin_shift": 0.0
+  },
+  "ctrl_route_2hop": {
+   "items": 4,
+   "role": "control",
+   "axis_flipset_changed": 0,
+   "axis_damaging_stop_flipping": 0,
+   "axis_controls_start_flipping": 0,
+   "axis_controls_leave_window": 0,
+   "body_flipset_changed": 0,
+   "body_damaging_stop_flipping": 0,
+   "body_controls_start_flipping": 0,
+   "body_controls_leave_window": 0,
+   "axis_max_margin_shift": 0.0,
+   "body_max_margin_shift": 0.0
+  },
+  "ctrl_route_far": {
+   "items": 4,
+   "role": "control",
+   "axis_flipset_changed": 0,
+   "axis_damaging_stop_flipping": 0,
+   "axis_controls_start_flipping": 0,
+   "axis_controls_leave_window": 0,
+   "body_flipset_changed": 0,
+   "body_damaging_stop_flipping": 0,
+   "body_controls_start_flipping": 0,
+   "body_controls_leave_window": 0,
+   "axis_max_margin_shift": 0.0,
+   "body_max_margin_shift": 0.0
+  }
+ },
+ "all_shifts": {
+  "axis": {
+   "median": 0.0,
+   "max": 0.0
+  },
+  "body": {
+   "median": 0.0,
+   "max": 0.0
+  }
+ },
+ "baseline_max_criterion_diff_by_family": {
+  "axis": {
+   "door_width": 0,
+   "opening_fit": 0,
+   "room_area": 0,
+   "window_ratio": 0,
+   "egress": 0,
+   "corridor_width": 0,
+   "route_distance": 0
+  },
+  "body": {
+   "door_width": 0,
+   "opening_fit": 0,
+   "room_area": 0,
+   "window_ratio": 2.220446049250313e-16,
+   "egress": 0,
+   "corridor_width": 0,
+   "route_distance": 0
+  }
+ },
+ "after_max_criterion_diff_by_family": {
+  "axis": {
+   "door_width": 0,
+   "opening_fit": 0,
+   "room_area": 0,
+   "window_ratio": 0,
+   "egress": 0,
+   "corridor_width": 0,
+   "route_distance": 0
+  },
+  "body": {
+   "door_width": 0,
+   "opening_fit": 0,
+   "room_area": 0,
+   "window_ratio": 2.220446049250313e-16,
+   "egress": 0,
+   "corridor_width": 0,
+   "route_distance": 0
+  }
+ }
+}

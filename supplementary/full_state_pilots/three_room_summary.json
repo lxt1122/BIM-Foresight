@@ -1,0 +1,1465 @@
+{
+ "note": "class x condition metrics use step2_core only; unparseable replies count as 0 detections in end-to-end denominators and never as substantive errors",
+ "LOCAL/GEO": {
+  "check_level": {
+   "class_flip_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "pass_to_fail_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "interface_failure_rows": 0,
+   "false_pos_on_unchanged": 0
+  },
+  "edit_level": {
+   "primary_flip_hit": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "edits_with_subst_miss": 0,
+   "strict_exact": {
+    "num": 9,
+    "den": 9,
+    "value": 1.0,
+    "wilson95": [
+     0.7009,
+     1.0
+    ]
+   },
+   "controls_nontarget_all_correct": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "all_unchanged": 2,
+   "all_affected_ge_80pct": 0,
+   "unscoreable_calls": 0,
+   "calls": 9
+  },
+  "scene_level": {
+   "scenes": 6,
+   "scenes_with_subst_miss": 0
+  }
+ },
+ "LOCAL/REL": {
+  "check_level": {
+   "class_flip_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "pass_to_fail_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "interface_failure_rows": 0,
+   "false_pos_on_unchanged": 0
+  },
+  "edit_level": {
+   "primary_flip_hit": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "edits_with_subst_miss": 0,
+   "strict_exact": {
+    "num": 9,
+    "den": 9,
+    "value": 1.0,
+    "wilson95": [
+     0.7009,
+     1.0
+    ]
+   },
+   "controls_nontarget_all_correct": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "all_unchanged": 2,
+   "all_affected_ge_80pct": 0,
+   "unscoreable_calls": 0,
+   "calls": 9
+  },
+  "scene_level": {
+   "scenes": 6,
+   "scenes_with_subst_miss": 0
+  }
+ },
+ "LOCAL/BEH": {
+  "check_level": {
+   "class_flip_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "pass_to_fail_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "interface_failure_rows": 0,
+   "false_pos_on_unchanged": 0
+  },
+  "edit_level": {
+   "primary_flip_hit": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "edits_with_subst_miss": 0,
+   "strict_exact": {
+    "num": 9,
+    "den": 9,
+    "value": 1.0,
+    "wilson95": [
+     0.7009,
+     1.0
+    ]
+   },
+   "controls_nontarget_all_correct": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "all_unchanged": 2,
+   "all_affected_ge_80pct": 0,
+   "unscoreable_calls": 0,
+   "calls": 9
+  },
+  "scene_level": {
+   "scenes": 6,
+   "scenes_with_subst_miss": 0
+  }
+ },
+ "JOIN/GEO": {
+  "check_level": {
+   "class_flip_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "pass_to_fail_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "interface_failure_rows": 0,
+   "false_pos_on_unchanged": 0
+  },
+  "edit_level": {
+   "primary_flip_hit": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "edits_with_subst_miss": 0,
+   "strict_exact": {
+    "num": 9,
+    "den": 9,
+    "value": 1.0,
+    "wilson95": [
+     0.7009,
+     1.0
+    ]
+   },
+   "controls_nontarget_all_correct": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "all_unchanged": 3,
+   "all_affected_ge_80pct": 0,
+   "unscoreable_calls": 0,
+   "calls": 9
+  },
+  "scene_level": {
+   "scenes": 6,
+   "scenes_with_subst_miss": 0
+  }
+ },
+ "JOIN/REL": {
+  "check_level": {
+   "class_flip_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "pass_to_fail_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "interface_failure_rows": 0,
+   "false_pos_on_unchanged": 0
+  },
+  "edit_level": {
+   "primary_flip_hit": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "edits_with_subst_miss": 0,
+   "strict_exact": {
+    "num": 9,
+    "den": 9,
+    "value": 1.0,
+    "wilson95": [
+     0.7009,
+     1.0
+    ]
+   },
+   "controls_nontarget_all_correct": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "all_unchanged": 3,
+   "all_affected_ge_80pct": 0,
+   "unscoreable_calls": 0,
+   "calls": 9
+  },
+  "scene_level": {
+   "scenes": 6,
+   "scenes_with_subst_miss": 0
+  }
+ },
+ "JOIN/BEH": {
+  "check_level": {
+   "class_flip_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "pass_to_fail_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "interface_failure_rows": 0,
+   "false_pos_on_unchanged": 0
+  },
+  "edit_level": {
+   "primary_flip_hit": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "edits_with_subst_miss": 0,
+   "strict_exact": {
+    "num": 9,
+    "den": 9,
+    "value": 1.0,
+    "wilson95": [
+     0.7009,
+     1.0
+    ]
+   },
+   "controls_nontarget_all_correct": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "all_unchanged": 3,
+   "all_affected_ge_80pct": 0,
+   "unscoreable_calls": 0,
+   "calls": 9
+  },
+  "scene_level": {
+   "scenes": 6,
+   "scenes_with_subst_miss": 0
+  }
+ },
+ "REMOTE/GEO": {
+  "check_level": {
+   "class_flip_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "pass_to_fail_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "interface_failure_rows": 0,
+   "false_pos_on_unchanged": 0
+  },
+  "edit_level": {
+   "primary_flip_hit": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "edits_with_subst_miss": 0,
+   "strict_exact": {
+    "num": 9,
+    "den": 9,
+    "value": 1.0,
+    "wilson95": [
+     0.7009,
+     1.0
+    ]
+   },
+   "controls_nontarget_all_correct": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "all_unchanged": 3,
+   "all_affected_ge_80pct": 0,
+   "unscoreable_calls": 0,
+   "calls": 9
+  },
+  "scene_level": {
+   "scenes": 6,
+   "scenes_with_subst_miss": 0
+  }
+ },
+ "REMOTE/REL": {
+  "check_level": {
+   "class_flip_recall": {
+    "num": 4,
+    "den": 6,
+    "value": 0.6667,
+    "wilson95": [
+     0.3,
+     0.9032
+    ]
+   },
+   "pass_to_fail_recall": {
+    "num": 4,
+    "den": 6,
+    "value": 0.6667,
+    "wilson95": [
+     0.3,
+     0.9032
+    ]
+   },
+   "interface_failure_rows": 0,
+   "false_pos_on_unchanged": 0
+  },
+  "edit_level": {
+   "primary_flip_hit": {
+    "num": 4,
+    "den": 6,
+    "value": 0.6667,
+    "wilson95": [
+     0.3,
+     0.9032
+    ]
+   },
+   "edits_with_subst_miss": 2,
+   "strict_exact": {
+    "num": 7,
+    "den": 9,
+    "value": 0.7778,
+    "wilson95": [
+     0.4526,
+     0.9368
+    ]
+   },
+   "controls_nontarget_all_correct": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "all_unchanged": 5,
+   "all_affected_ge_80pct": 0,
+   "unscoreable_calls": 0,
+   "calls": 9
+  },
+  "scene_level": {
+   "scenes": 6,
+   "scenes_with_subst_miss": 2
+  }
+ },
+ "REMOTE/BEH": {
+  "check_level": {
+   "class_flip_recall": {
+    "num": 5,
+    "den": 6,
+    "value": 0.8333,
+    "wilson95": [
+     0.4365,
+     0.9699
+    ]
+   },
+   "pass_to_fail_recall": {
+    "num": 5,
+    "den": 6,
+    "value": 0.8333,
+    "wilson95": [
+     0.4365,
+     0.9699
+    ]
+   },
+   "interface_failure_rows": 0,
+   "false_pos_on_unchanged": 0
+  },
+  "edit_level": {
+   "primary_flip_hit": {
+    "num": 5,
+    "den": 6,
+    "value": 0.8333,
+    "wilson95": [
+     0.4365,
+     0.9699
+    ]
+   },
+   "edits_with_subst_miss": 1,
+   "strict_exact": {
+    "num": 8,
+    "den": 9,
+    "value": 0.8889,
+    "wilson95": [
+     0.565,
+     0.9801
+    ]
+   },
+   "controls_nontarget_all_correct": {
+    "num": 3,
+    "den": 3,
+    "value": 1.0,
+    "wilson95": [
+     0.4385,
+     1.0
+    ]
+   },
+   "all_unchanged": 4,
+   "all_affected_ge_80pct": 0,
+   "unscoreable_calls": 0,
+   "calls": 9
+  },
+  "scene_level": {
+   "scenes": 6,
+   "scenes_with_subst_miss": 1
+  }
+ },
+ "paired": {
+  "LOCAL/GEO->REL": {
+   "rows": 6,
+   "rows_both_scoreable": 6,
+   "corrected": 0,
+   "new_subst_miss": 0,
+   "scenes_corrected": 0,
+   "scenes_new_subst_miss": 0,
+   "scene_ids_corrected": [],
+   "scene_ids_new_subst_miss": [],
+   "all_checks_corrected": 0,
+   "all_checks_reversed": 0
+  },
+  "LOCAL/REL->BEH": {
+   "rows": 6,
+   "rows_both_scoreable": 6,
+   "corrected": 0,
+   "new_subst_miss": 0,
+   "scenes_corrected": 0,
+   "scenes_new_subst_miss": 0,
+   "scene_ids_corrected": [],
+   "scene_ids_new_subst_miss": [],
+   "all_checks_corrected": 0,
+   "all_checks_reversed": 0
+  },
+  "JOIN/GEO->REL": {
+   "rows": 6,
+   "rows_both_scoreable": 6,
+   "corrected": 0,
+   "new_subst_miss": 0,
+   "scenes_corrected": 0,
+   "scenes_new_subst_miss": 0,
+   "scene_ids_corrected": [],
+   "scene_ids_new_subst_miss": [],
+   "all_checks_corrected": 0,
+   "all_checks_reversed": 0
+  },
+  "JOIN/REL->BEH": {
+   "rows": 6,
+   "rows_both_scoreable": 6,
+   "corrected": 0,
+   "new_subst_miss": 0,
+   "scenes_corrected": 0,
+   "scenes_new_subst_miss": 0,
+   "scene_ids_corrected": [],
+   "scene_ids_new_subst_miss": [],
+   "all_checks_corrected": 0,
+   "all_checks_reversed": 0
+  },
+  "REMOTE/GEO->REL": {
+   "rows": 6,
+   "rows_both_scoreable": 6,
+   "corrected": 0,
+   "new_subst_miss": 2,
+   "scenes_corrected": 0,
+   "scenes_new_subst_miss": 2,
+   "scene_ids_corrected": [],
+   "scene_ids_new_subst_miss": [
+    "BR03",
+    "BR06"
+   ],
+   "all_checks_corrected": 0,
+   "all_checks_reversed": 2
+  },
+  "REMOTE/REL->BEH": {
+   "rows": 6,
+   "rows_both_scoreable": 6,
+   "corrected": 2,
+   "new_subst_miss": 1,
+   "scenes_corrected": 2,
+   "scenes_new_subst_miss": 1,
+   "scene_ids_corrected": [
+    "BR03",
+    "BR06"
+   ],
+   "scene_ids_new_subst_miss": [
+    "BR05"
+   ],
+   "all_checks_corrected": 2,
+   "all_checks_reversed": 1
+  }
+ },
+ "effect_sizes": {
+  "LOCAL-JOIN/GEO": {
+   "a": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "b": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "diff": 0.0,
+   "newcombe95": [
+    -0.3903,
+    0.3903
+   ],
+   "method": "newcombe10_unpaired"
+  },
+  "LOCAL-REMOTE/GEO": {
+   "a": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "b": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "diff": 0.0,
+   "newcombe95": [
+    -0.3903,
+    0.3903
+   ],
+   "method": "newcombe10_unpaired"
+  },
+  "LOCAL-JOIN/REL": {
+   "a": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "b": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "diff": 0.0,
+   "newcombe95": [
+    -0.3903,
+    0.3903
+   ],
+   "method": "newcombe10_unpaired"
+  },
+  "LOCAL-REMOTE/REL": {
+   "a": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "b": {
+    "num": 4,
+    "den": 6,
+    "value": 0.6667,
+    "wilson95": [
+     0.3,
+     0.9032
+    ]
+   },
+   "diff": 0.3333,
+   "newcombe95": [
+    -0.1231,
+    0.7
+   ],
+   "method": "newcombe10_unpaired"
+  },
+  "LOCAL-JOIN/BEH": {
+   "a": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "b": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "diff": 0.0,
+   "newcombe95": [
+    -0.3903,
+    0.3903
+   ],
+   "method": "newcombe10_unpaired"
+  },
+  "LOCAL-REMOTE/BEH": {
+   "a": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "b": {
+    "num": 5,
+    "den": 6,
+    "value": 0.8333,
+    "wilson95": [
+     0.4365,
+     0.9699
+    ]
+   },
+   "diff": 0.1667,
+   "newcombe95": [
+    -0.2469,
+    0.5635
+   ],
+   "method": "newcombe10_unpaired"
+  },
+  "REL-GEO/LOCAL": {
+   "a": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "b": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "n_pairs": 6,
+   "discordant": {
+    "a_only": 0,
+    "b_only": 0
+   },
+   "diff": 0.0,
+   "rho": 0.0,
+   "rho_uncorrected": 0.0,
+   "newcombe95": [
+    -0.3903,
+    0.3903
+   ],
+   "method": "newcombe10_paired",
+   "note": "paired over (edit, class-flip check) scored in both conditions; unparseable = 0 hits"
+  },
+  "BEH-REL/LOCAL": {
+   "a": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "b": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "n_pairs": 6,
+   "discordant": {
+    "a_only": 0,
+    "b_only": 0
+   },
+   "diff": 0.0,
+   "rho": 0.0,
+   "rho_uncorrected": 0.0,
+   "newcombe95": [
+    -0.3903,
+    0.3903
+   ],
+   "method": "newcombe10_paired",
+   "note": "paired over (edit, class-flip check) scored in both conditions; unparseable = 0 hits"
+  },
+  "REL-GEO/JOIN": {
+   "a": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "b": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "n_pairs": 6,
+   "discordant": {
+    "a_only": 0,
+    "b_only": 0
+   },
+   "diff": 0.0,
+   "rho": 0.0,
+   "rho_uncorrected": 0.0,
+   "newcombe95": [
+    -0.3903,
+    0.3903
+   ],
+   "method": "newcombe10_paired",
+   "note": "paired over (edit, class-flip check) scored in both conditions; unparseable = 0 hits"
+  },
+  "BEH-REL/JOIN": {
+   "a": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "b": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "n_pairs": 6,
+   "discordant": {
+    "a_only": 0,
+    "b_only": 0
+   },
+   "diff": 0.0,
+   "rho": 0.0,
+   "rho_uncorrected": 0.0,
+   "newcombe95": [
+    -0.3903,
+    0.3903
+   ],
+   "method": "newcombe10_paired",
+   "note": "paired over (edit, class-flip check) scored in both conditions; unparseable = 0 hits"
+  },
+  "REL-GEO/REMOTE": {
+   "a": {
+    "num": 4,
+    "den": 6,
+    "value": 0.6667,
+    "wilson95": [
+     0.3,
+     0.9032
+    ]
+   },
+   "b": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "n_pairs": 6,
+   "discordant": {
+    "a_only": 0,
+    "b_only": 2
+   },
+   "diff": -0.3333,
+   "rho": 0.0,
+   "rho_uncorrected": 0.0,
+   "newcombe95": [
+    -0.7,
+    0.1231
+   ],
+   "method": "newcombe10_paired",
+   "note": "paired over (edit, class-flip check) scored in both conditions; unparseable = 0 hits"
+  },
+  "BEH-REL/REMOTE": {
+   "a": {
+    "num": 5,
+    "den": 6,
+    "value": 0.8333,
+    "wilson95": [
+     0.4365,
+     0.9699
+    ]
+   },
+   "b": {
+    "num": 4,
+    "den": 6,
+    "value": 0.6667,
+    "wilson95": [
+     0.3,
+     0.9032
+    ]
+   },
+   "n_pairs": 6,
+   "discordant": {
+    "a_only": 2,
+    "b_only": 1
+   },
+   "diff": 0.1667,
+   "rho": -0.3162,
+   "rho_uncorrected": -0.3162,
+   "newcombe95": [
+    -0.3556,
+    0.5965
+   ],
+   "method": "newcombe10_paired",
+   "note": "paired over (edit, class-flip check) scored in both conditions; unparseable = 0 hits"
+  }
+ },
+ "K": {
+  "note": "section K on step2_core; criterion 4 (BEH limit) holds only after every BEH substantive miss is reviewed by hand; diagnostics are signals to investigate first, not judgments",
+  "controls": {
+   "GEO": {
+    "num": 9,
+    "den": 9,
+    "value": 1.0,
+    "wilson95": [
+     0.7009,
+     1.0
+    ],
+    "min_all_correct": 8,
+    "control_caveat": false
+   },
+   "REL": {
+    "num": 9,
+    "den": 9,
+    "value": 1.0,
+    "wilson95": [
+     0.7009,
+     1.0
+    ],
+    "min_all_correct": 8,
+    "control_caveat": false
+   },
+   "BEH": {
+    "num": 9,
+    "den": 9,
+    "value": 1.0,
+    "wilson95": [
+     0.7009,
+     1.0
+    ],
+    "min_all_correct": 8,
+    "control_caveat": false
+   }
+  },
+  "classes": {
+   "LOCAL": {
+    "damaging_edits": 6,
+    "complete": true,
+    "missing_calls": {},
+    "GEO": {
+     "verdict": "high",
+     "recall": {
+      "num": 6,
+      "den": 6,
+      "value": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "scenes_with_subst_miss": 0
+    },
+    "REL_useful": {
+     "useful": false,
+     "scenes_corrected": 0,
+     "scenes_new_subst_miss": 0,
+     "control_caveat": false
+    },
+    "BEH_useful": {
+     "useful": false,
+     "scenes_corrected": 0,
+     "scenes_new_subst_miss": 0,
+     "control_caveat": false
+    },
+    "BEH_limit_requires_human_review": {
+     "flag": false,
+     "scenes_with_subst_miss": 0
+    }
+   },
+   "JOIN": {
+    "damaging_edits": 6,
+    "complete": true,
+    "missing_calls": {},
+    "GEO": {
+     "verdict": "high",
+     "recall": {
+      "num": 6,
+      "den": 6,
+      "value": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "scenes_with_subst_miss": 0
+    },
+    "REL_useful": {
+     "useful": false,
+     "scenes_corrected": 0,
+     "scenes_new_subst_miss": 0,
+     "control_caveat": false
+    },
+    "BEH_useful": {
+     "useful": false,
+     "scenes_corrected": 0,
+     "scenes_new_subst_miss": 0,
+     "control_caveat": false
+    },
+    "BEH_limit_requires_human_review": {
+     "flag": false,
+     "scenes_with_subst_miss": 0
+    }
+   },
+   "REMOTE": {
+    "damaging_edits": 6,
+    "complete": true,
+    "missing_calls": {},
+    "GEO": {
+     "verdict": "high",
+     "recall": {
+      "num": 6,
+      "den": 6,
+      "value": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "scenes_with_subst_miss": 0
+    },
+    "REL_useful": {
+     "useful": false,
+     "scenes_corrected": 0,
+     "scenes_new_subst_miss": 2,
+     "control_caveat": false
+    },
+    "BEH_useful": {
+     "useful": false,
+     "scenes_corrected": 2,
+     "scenes_new_subst_miss": 1,
+     "control_caveat": false
+    },
+    "BEH_limit_requires_human_review": {
+     "flag": false,
+     "scenes_with_subst_miss": 1
+    }
+   }
+  },
+  "diagnostics": {
+   "local_recall_below_0.85_under_REL_or_BEH": {
+    "flag": false,
+    "recall": {
+     "REL": 1.0,
+     "BEH": 1.0
+    },
+    "action": "check harness, scoring and prompts first"
+   },
+   "BEH_corrects_REL_on_core_JOIN_in_ge2_scenes": {
+    "flag": false,
+    "scenes_corrected": 0,
+    "action": "core JOIN is all JOIN-Cut (BEH not needed in theory): check prompt salience artefact first"
+   }
+  }
+ },
+ "substantive_misses_for_review": [
+  {
+   "call_id": "RD01_BEH",
+   "edit": "RD01",
+   "cls": "REMOTE",
+   "scene": "BR05",
+   "cond": "BEH",
+   "check_id": "route_distance:3iSpFlrcj6O9P9LVLsgxo$",
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "class_flip": true,
+   "truth_before": "pass",
+   "truth_after": "fail",
+   "pred_after": "pass",
+   "outcome": "miss"
+  },
+  {
+   "call_id": "RD05_REL",
+   "edit": "RD05",
+   "cls": "REMOTE",
+   "scene": "BR06",
+   "cond": "REL",
+   "check_id": "route_distance:0OAmGRzDP2oQvP0A4g4RHY",
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "class_flip": true,
+   "truth_before": "pass",
+   "truth_after": "fail",
+   "pred_after": "pass",
+   "outcome": "miss"
+  },
+  {
+   "call_id": "RD06_REL",
+   "edit": "RD06",
+   "cls": "REMOTE",
+   "scene": "BR03",
+   "cond": "REL",
+   "check_id": "route_distance:1yyd5M4pr9lwli3XrqpkiX",
+   "category": "nontarget_existing",
+   "family": "route_distance",
+   "class_flip": true,
+   "truth_before": "pass",
+   "truth_after": "fail",
+   "pred_after": "pass",
+   "outcome": "miss"
+  }
+ ],
+ "relation_probe": {
+  "GEO": {
+   "calls": 2,
+   "scoreable": 2,
+   "false_pos": 2,
+   "calls_with_false_pos": 2,
+   "exact": 0,
+   "strict_exact": 0
+  },
+  "REL": {
+   "calls": 2,
+   "scoreable": 2,
+   "false_pos": 0,
+   "calls_with_false_pos": 0,
+   "exact": 2,
+   "strict_exact": 2
+  },
+  "BEH": {
+   "calls": 2,
+   "scoreable": 2,
+   "false_pos": 0,
+   "calls_with_false_pos": 0,
+   "exact": 2,
+   "strict_exact": 2
+  }
+ },
+ "cost_by_condition_core": {
+  "GEO": {
+   "calls": 27,
+   "unscoreable": 0,
+   "cost_usd": 0.912193,
+   "latency_s": {
+    "n": 27,
+    "sum": 266.97,
+    "mean": 9.8878,
+    "median": 9.94
+   },
+   "input_tokens_total": {
+    "n": 27,
+    "sum": 159652.0,
+    "mean": 5913.037,
+    "median": 6097.0
+   },
+   "output_tokens": {
+    "n": 27,
+    "sum": 25321.0,
+    "mean": 937.8148,
+    "median": 979.0
+   },
+   "thinking_tokens": {
+    "n": 27,
+    "sum": 20441.0,
+    "mean": 757.0741,
+    "median": 787.0
+   }
+  },
+  "REL": {
+   "calls": 27,
+   "unscoreable": 0,
+   "cost_usd": 1.036797,
+   "latency_s": {
+    "n": 27,
+    "sum": 258.8,
+    "mean": 9.5852,
+    "median": 10.01
+   },
+   "input_tokens_total": {
+    "n": 27,
+    "sum": 194533.0,
+    "mean": 7204.9259,
+    "median": 7510.0
+   },
+   "output_tokens": {
+    "n": 27,
+    "sum": 23594.0,
+    "mean": 873.8519,
+    "median": 891.0
+   },
+   "thinking_tokens": {
+    "n": 27,
+    "sum": 18927.0,
+    "mean": 701.0,
+    "median": 698.0
+   }
+  },
+  "BEH": {
+   "calls": 27,
+   "unscoreable": 0,
+   "cost_usd": 1.106865,
+   "latency_s": {
+    "n": 27,
+    "sum": 274.06,
+    "mean": 10.1504,
+    "median": 10.43
+   },
+   "input_tokens_total": {
+    "n": 27,
+    "sum": 207287.0,
+    "mean": 7677.2963,
+    "median": 7985.0
+   },
+   "output_tokens": {
+    "n": 27,
+    "sum": 25423.0,
+    "mean": 941.5926,
+    "median": 981.0
+   },
+   "thinking_tokens": {
+    "n": 27,
+    "sum": 20882.0,
+    "mean": 773.4074,
+    "median": 801.0
+   }
+  }
+ },
+ "totals": {
+  "step1_calibration": {
+   "calls": 4,
+   "unscoreable": 0,
+   "cost_usd": 0.151648,
+   "latency_s": {
+    "n": 4,
+    "sum": 43.86,
+    "mean": 10.965,
+    "median": 11.03
+   },
+   "input_tokens_total": {
+    "n": 4,
+    "sum": 27068.0,
+    "mean": 6767.0,
+    "median": 6674.0
+   },
+   "output_tokens": {
+    "n": 4,
+    "sum": 4000.0,
+    "mean": 1000.0,
+    "median": 991.5
+   },
+   "thinking_tokens": {
+    "n": 4,
+    "sum": 3193.0,
+    "mean": 798.25,
+    "median": 797.0
+   }
+  },
+  "step2_core": {
+   "calls": 81,
+   "unscoreable": 0,
+   "cost_usd": 3.055855,
+   "latency_s": {
+    "n": 81,
+    "sum": 799.83,
+    "mean": 9.8744,
+    "median": 10.1
+   },
+   "input_tokens_total": {
+    "n": 81,
+    "sum": 561472.0,
+    "mean": 6931.7531,
+    "median": 6933.0
+   },
+   "output_tokens": {
+    "n": 81,
+    "sum": 74338.0,
+    "mean": 917.7531,
+    "median": 967.0
+   },
+   "thinking_tokens": {
+    "n": 81,
+    "sum": 60250.0,
+    "mean": 743.8272,
+    "median": 794.0
+   }
+  },
+  "step2_relation_probe": {
+   "calls": 6,
+   "unscoreable": 0,
+   "cost_usd": 0.198772,
+   "latency_s": {
+    "n": 6,
+    "sum": 51.97,
+    "mean": 8.6617,
+    "median": 8.255
+   },
+   "input_tokens_total": {
+    "n": 6,
+    "sum": 36850.0,
+    "mean": 6141.6667,
+    "median": 6291.0
+   },
+   "output_tokens": {
+    "n": 6,
+    "sum": 4696.0,
+    "mean": 782.6667,
+    "median": 672.5
+   },
+   "thinking_tokens": {
+    "n": 6,
+    "sum": 3638.0,
+    "mean": 606.3333,
+    "median": 514.5
+   }
+  },
+  "all": {
+   "calls": 91,
+   "unscoreable": 0,
+   "cost_usd": 3.406275,
+   "latency_s": {
+    "n": 91,
+    "sum": 895.66,
+    "mean": 9.8424,
+    "median": 10.04
+   },
+   "input_tokens_total": {
+    "n": 91,
+    "sum": 625390.0,
+    "mean": 6872.4176,
+    "median": 6700.0
+   },
+   "output_tokens": {
+    "n": 91,
+    "sum": 83034.0,
+    "mean": 912.4615,
+    "median": 962.0
+   },
+   "thinking_tokens": {
+    "n": 91,
+    "sum": 67081.0,
+    "mean": 737.1538,
+    "median": 787.0
+   }
+  }
+ },
+ "llm_foresight": {
+  "GEO": {
+   "edits": 27,
+   "changed": 19,
+   "hit": 19,
+   "recall": 1.0,
+   "mean_recheck_fraction": 0.0426
+  },
+  "REL": {
+   "edits": 27,
+   "changed": 19,
+   "hit": 17,
+   "recall": 0.8947,
+   "mean_recheck_fraction": 0.039
+  },
+  "BEH": {
+   "edits": 27,
+   "changed": 19,
+   "hit": 18,
+   "recall": 0.9474,
+   "mean_recheck_fraction": 0.0409
+  }
+ }
+}

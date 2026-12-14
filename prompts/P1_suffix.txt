@@ -1,0 +1,4 @@
+REASONING FORMAT (this replaces "reply with ONE JSON object and nothing else" above):
+when you have finished querying, first think step by step and write out your reasoning.
+Then end your reply with the ONE JSON object in the OUTPUT format above.
+Only the last JSON object in your reply is scored.

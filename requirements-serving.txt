@@ -1,0 +1,4 @@
+# Python 3.12, CUDA GPU: the vLLM server of the Qwen runs and the EOS diagnostic (supplementary/eos_sensitivity)
+vllm==0.32.0
+torch==2.13.0
+transformers==5.19.0

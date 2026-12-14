@@ -1,0 +1,149 @@
+{
+ "A": {
+  "ruleset": "A",
+  "candidates": 1660,
+  "trials": 1660,
+  "admitted_edits": 1041,
+  "rejected": {
+   "geometry": 172,
+   "openings_clear": 101,
+   "stacked duplicate (not evaluated)": 323,
+   "E4": 10,
+   "E2": 13
+  },
+  "stacked_groups": 1053,
+  "changed_checks_per_family": {
+   "route_distance": 1233,
+   "room_area": 500,
+   "window_ratio": 452,
+   "opening_fit": 366,
+   "corridor_width": 114,
+   "egress": 17
+  },
+  "changed_checks_per_hop": {
+   "d<=1": 1932,
+   "d=2": 506,
+   "d>=3": 178,
+   "d>=3 (native<3)": 58,
+   "unreached": 8
+  },
+  "changed_checks_family_x_hop": {
+   "corridor_width | d<=1": 114,
+   "egress | d<=1": 9,
+   "egress | unreached": 8,
+   "opening_fit | d=2": 366,
+   "room_area | d<=1": 500,
+   "route_distance | d<=1": 857,
+   "route_distance | d=2": 140,
+   "route_distance | d>=3": 178,
+   "route_distance | d>=3 (native<3)": 58,
+   "window_ratio | d<=1": 452
+  },
+  "impact_size": {
+   "min": 0,
+   "median": 1,
+   "mean": 2.58,
+   "max": 14,
+   "histogram": {
+    "0": 490,
+    "1": 99,
+    "2": 52,
+    "3": 57,
+    "4": 57,
+    "5": 40,
+    "6": 92,
+    "7": 62,
+    "8": 39,
+    "9": 9,
+    "10": 9,
+    "11": 11,
+    "12": 23,
+    "14": 1
+   }
+  },
+  "edits_with_a_change_at": {
+   "d<=1": 527,
+   "d=2": 277,
+   "d>=3": 59,
+   "d>=3 (native<3)": 58,
+   "unreached": 5
+  },
+  "edits_with_status_change": 176,
+  "tolerances": {
+   "length_m": 0.01,
+   "area_m2": 0.05,
+   "ratio": 0.005
+  },
+  "seconds": 2202
+ },
+ "B": {
+  "ruleset": "B",
+  "candidates": 1660,
+  "trials": 1660,
+  "admitted_edits": 1043,
+  "rejected": {
+   "geometry": 172,
+   "openings_clear": 101,
+   "stacked duplicate (not evaluated)": 333,
+   "E2": 10,
+   "E4": 1
+  },
+  "stacked_groups": 1053,
+  "changed_checks_per_family": {
+   "travel_adb": 479,
+   "window_ratio": 452,
+   "opening_fit": 366,
+   "corridor_width": 114,
+   "egress": 17
+  },
+  "changed_checks_per_hop": {
+   "d<=1": 911,
+   "d=2": 450,
+   "d>=3": 59,
+   "d>=3 (native<3)": 0,
+   "unreached": 8
+  },
+  "changed_checks_family_x_hop": {
+   "corridor_width | d<=1": 114,
+   "egress | d<=1": 9,
+   "egress | unreached": 8,
+   "opening_fit | d=2": 366,
+   "travel_adb | d<=1": 336,
+   "travel_adb | d=2": 84,
+   "travel_adb | d>=3": 59,
+   "window_ratio | d<=1": 452
+  },
+  "impact_size": {
+   "min": 0,
+   "median": 0,
+   "mean": 1.37,
+   "max": 10,
+   "histogram": {
+    "0": 589,
+    "1": 63,
+    "2": 129,
+    "3": 91,
+    "4": 112,
+    "5": 19,
+    "6": 13,
+    "7": 5,
+    "8": 21,
+    "10": 1
+   }
+  },
+  "edits_with_a_change_at": {
+   "d<=1": 358,
+   "d=2": 277,
+   "d>=3": 59,
+   "d>=3 (native<3)": 0,
+   "unreached": 5
+  },
+  "edits_with_status_change": 165,
+  "tolerances": {
+   "length_m": 0.01,
+   "area_m2": 0.05,
+   "ratio": 0.005
+  },
+  "seconds": 2456
+ }
+}

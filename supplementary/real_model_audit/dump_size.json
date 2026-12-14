@@ -1,0 +1,344 @@
+{
+ "context_windows": {
+  "sonnet_5_5": {
+   "model": "claude-sonnet-5-5",
+   "context_tokens": 1000000,
+   "max_output_tokens": 128000
+  },
+  "qwen3_5_27b": {
+   "model": "Qwen/Qwen3.5-27B @ 81a287ca",
+   "max_position_embeddings": 262144,
+   "source": "config.json at the pinned revision"
+  }
+ },
+ "buildings": [
+  {
+   "building": "MR18",
+   "kind": "procedural IFC4 (alias overlay)",
+   "files": 1,
+   "n_elements": 83,
+   "n_storeys": 1,
+   "dump": {
+    "calls": 5,
+    "chars": 23556,
+    "est_tokens": 5889,
+    "truncated_responses": 0,
+    "elements_returned": 83
+   },
+   "rel_dump": {
+    "calls": 83,
+    "chars": 60128,
+    "est_tokens": 15032,
+    "relation_items": 336
+   },
+   "load_s": 0.3,
+   "dump_share_sonnet_context": 0.0059,
+   "dump_share_qwen_context": 0.0225,
+   "dump_plus_rel_share_sonnet_context": 0.0209,
+   "dump_plus_rel_share_qwen_context": 0.0798
+  },
+  {
+   "building": "MR48",
+   "kind": "procedural IFC4 (alias overlay)",
+   "files": 1,
+   "n_elements": 218,
+   "n_storeys": 1,
+   "dump": {
+    "calls": 11,
+    "chars": 61795,
+    "est_tokens": 15449,
+    "truncated_responses": 0,
+    "elements_returned": 218
+   },
+   "rel_dump": {
+    "calls": 220,
+    "chars": 160178,
+    "est_tokens": 40045,
+    "relation_items": 896
+   },
+   "load_s": 0.7,
+   "dump_share_sonnet_context": 0.0154,
+   "dump_share_qwen_context": 0.0589,
+   "dump_plus_rel_share_sonnet_context": 0.0555,
+   "dump_plus_rel_share_qwen_context": 0.2117
+  },
+  {
+   "building": "MR96",
+   "kind": "procedural IFC4 (alias overlay)",
+   "files": 1,
+   "n_elements": 434,
+   "n_storeys": 1,
+   "dump": {
+    "calls": 19,
+    "chars": 123666,
+    "est_tokens": 30917,
+    "truncated_responses": 0,
+    "elements_returned": 434
+   },
+   "rel_dump": {
+    "calls": 438,
+    "chars": 320424,
+    "est_tokens": 80106,
+    "relation_items": 1792
+   },
+   "load_s": 1.2,
+   "dump_share_sonnet_context": 0.0309,
+   "dump_share_qwen_context": 0.1179,
+   "dump_plus_rel_share_sonnet_context": 0.111,
+   "dump_plus_rel_share_qwen_context": 0.4235
+  },
+  {
+   "building": "RWTH DigitalHub v2",
+   "kind": "real federated (IFC4)",
+   "files": 4,
+   "models": [
+    {
+     "model": "DigitalHub_FM-ARC_v2",
+     "schema": "IFC4",
+     "n_elements": 777
+    },
+    {
+     "model": "DigitalHub_FM-HZG_v2",
+     "schema": "IFC4",
+     "n_elements": 1795
+    },
+    {
+     "model": "DigitalHub_FM-LFT_v2",
+     "schema": "IFC4",
+     "n_elements": 1310
+    },
+    {
+     "model": "DigitalHub_FM-SAN_v2",
+     "schema": "IFC4",
+     "n_elements": 1010
+    }
+   ],
+   "n_elements": 4892,
+   "n_storeys": 12,
+   "elements_without_bbox": 8,
+   "ports_in_get_elements": 8497,
+   "duplicate_guids": 0,
+   "dump": {
+    "calls": 730,
+    "chars": 11540018,
+    "est_tokens": 2885005,
+    "truncated_responses": 533,
+    "elements_returned": 4892
+   },
+   "rel_dump": {
+    "calls": 4892,
+    "chars": 3197587,
+    "est_tokens": 799397,
+    "relation_items": 13654
+   },
+   "load_s": 292.6,
+   "geometry_s": 290.1,
+   "dump_share_sonnet_context": 2.885,
+   "dump_share_qwen_context": 11.0054,
+   "dump_plus_rel_share_sonnet_context": 3.6844,
+   "dump_plus_rel_share_qwen_context": 14.0549
+  },
+  {
+   "building": "DURAARK DCR LOD200",
+   "kind": "real federated (IFC2X3)",
+   "files": 3,
+   "models": [
+    {
+     "model": "NVW_DCR-LOD200_Arch",
+     "schema": "IFC2X3",
+     "n_elements": 1878
+    },
+    {
+     "model": "NVW_DCR-LOD200_Eng-CON-1",
+     "schema": "IFC2X3",
+     "n_elements": 479
+    },
+    {
+     "model": "NVW_DCR-LOD200_Eng-HVAC",
+     "schema": "IFC2X3",
+     "n_elements": 2278
+    }
+   ],
+   "n_elements": 4635,
+   "n_storeys": 24,
+   "elements_without_bbox": 26,
+   "ports_in_get_elements": 4520,
+   "duplicate_guids": 479,
+   "dump": {
+    "calls": 277,
+    "chars": 2650664,
+    "est_tokens": 662666,
+    "truncated_responses": 90,
+    "elements_returned": 4635
+   },
+   "rel_dump": {
+    "calls": 4653,
+    "chars": 3102422,
+    "est_tokens": 775606,
+    "relation_items": 14125
+   },
+   "load_s": 117.4,
+   "geometry_s": 114.2,
+   "dump_share_sonnet_context": 0.6627,
+   "dump_share_qwen_context": 2.5279,
+   "dump_plus_rel_share_sonnet_context": 1.4383,
+   "dump_plus_rel_share_qwen_context": 5.4866
+  }
+ ],
+ "compat": {
+  "dcr_lod200": {
+   "NVW_DCR-LOD200_Arch.ifc": {
+    "schema": "IFC2X3",
+    "counts": {
+     "IfcDistributionPort": 0,
+     "IfcRelConnectsPorts": 0,
+     "IfcRelConnectsPortToElement": 0,
+     "IfcRelNests": 0,
+     "IfcRelSpaceBoundary": 1719,
+     "IfcSpace": 89,
+     "IfcRelVoidsElement": 747,
+     "IfcRelFillsElement": 315,
+     "IfcRelConnectsPathElements": 345,
+     "IfcRelContainedInSpatialStructure": 8,
+     "IfcRelAggregates": 37,
+     "IfcRelSpaceBoundary_with_element": 1719,
+     "IfcRelNests_with_ports": 0,
+     "elements_with_ports_util_system": 0,
+     "ports_with_owner_element": 0,
+     "ports_connected": 0
+    }
+   },
+   "NVW_DCR-LOD200_Eng-CON-1.ifc": {
+    "schema": "IFC2X3",
+    "counts": {
+     "IfcDistributionPort": 0,
+     "IfcRelConnectsPorts": 0,
+     "IfcRelConnectsPortToElement": 0,
+     "IfcRelNests": 0,
+     "IfcRelSpaceBoundary": 0,
+     "IfcSpace": 0,
+     "IfcRelVoidsElement": 19,
+     "IfcRelFillsElement": 5,
+     "IfcRelConnectsPathElements": 104,
+     "IfcRelContainedInSpatialStructure": 8,
+     "IfcRelAggregates": 3,
+     "IfcRelSpaceBoundary_with_element": 0,
+     "IfcRelNests_with_ports": 0,
+     "elements_with_ports_util_system": 0,
+     "ports_with_owner_element": 0,
+     "ports_connected": 0
+    }
+   },
+   "NVW_DCR-LOD200_Eng-HVAC.ifc": {
+    "schema": "IFC2X3",
+    "counts": {
+     "IfcDistributionPort": 4520,
+     "IfcRelConnectsPorts": 2226,
+     "IfcRelConnectsPortToElement": 4520,
+     "IfcRelNests": 0,
+     "IfcRelSpaceBoundary": 0,
+     "IfcSpace": 0,
+     "IfcRelVoidsElement": 0,
+     "IfcRelFillsElement": 0,
+     "IfcRelConnectsPathElements": 0,
+     "IfcRelContainedInSpatialStructure": 6,
+     "IfcRelAggregates": 3,
+     "IfcRelSpaceBoundary_with_element": 0,
+     "IfcRelNests_with_ports": 0,
+     "elements_with_ports_util_system": 2272,
+     "ports_with_owner_element": 4520,
+     "ports_connected": 4452
+    }
+   }
+  },
+  "rwth_v2": {
+   "DigitalHub_FM-ARC_v2.ifc": {
+    "schema": "IFC4",
+    "counts": {
+     "IfcDistributionPort": 0,
+     "IfcRelConnectsPorts": 0,
+     "IfcRelConnectsPortToElement": 0,
+     "IfcRelNests": 0,
+     "IfcRelSpaceBoundary": 0,
+     "IfcSpace": 64,
+     "IfcRelVoidsElement": 244,
+     "IfcRelFillsElement": 109,
+     "IfcRelConnectsPathElements": 0,
+     "IfcRelContainedInSpatialStructure": 3,
+     "IfcRelAggregates": 14,
+     "IfcRelSpaceBoundary_with_element": 0,
+     "IfcRelNests_with_ports": 0,
+     "elements_with_ports_util_system": 0,
+     "ports_with_owner_element": 0,
+     "ports_connected": 0
+    }
+   },
+   "DigitalHub_FM-HZG_v2.ifc": {
+    "schema": "IFC4",
+    "counts": {
+     "IfcDistributionPort": 3760,
+     "IfcRelConnectsPorts": 1873,
+     "IfcRelConnectsPortToElement": 0,
+     "IfcRelNests": 1795,
+     "IfcRelSpaceBoundary": 0,
+     "IfcSpace": 0,
+     "IfcRelVoidsElement": 0,
+     "IfcRelFillsElement": 0,
+     "IfcRelConnectsPathElements": 0,
+     "IfcRelContainedInSpatialStructure": 3,
+     "IfcRelAggregates": 3,
+     "IfcRelSpaceBoundary_with_element": 0,
+     "IfcRelNests_with_ports": 1795,
+     "elements_with_ports_util_system": 1795,
+     "ports_with_owner_element": 3760,
+     "ports_connected": 3746
+    }
+   },
+   "DigitalHub_FM-LFT_v2.ifc": {
+    "schema": "IFC4",
+    "counts": {
+     "IfcDistributionPort": 2656,
+     "IfcRelConnectsPorts": 1310,
+     "IfcRelConnectsPortToElement": 0,
+     "IfcRelNests": 1310,
+     "IfcRelSpaceBoundary": 0,
+     "IfcSpace": 0,
+     "IfcRelVoidsElement": 0,
+     "IfcRelFillsElement": 0,
+     "IfcRelConnectsPathElements": 0,
+     "IfcRelContainedInSpatialStructure": 3,
+     "IfcRelAggregates": 3,
+     "IfcRelSpaceBoundary_with_element": 0,
+     "IfcRelNests_with_ports": 1310,
+     "elements_with_ports_util_system": 1310,
+     "ports_with_owner_element": 2656,
+     "ports_connected": 2620
+    }
+   },
+   "DigitalHub_FM-SAN_v2.ifc": {
+    "schema": "IFC4",
+    "counts": {
+     "IfcDistributionPort": 2081,
+     "IfcRelConnectsPorts": 1025,
+     "IfcRelConnectsPortToElement": 0,
+     "IfcRelNests": 992,
+     "IfcRelSpaceBoundary": 0,
+     "IfcSpace": 0,
+     "IfcRelVoidsElement": 24,
+     "IfcRelFillsElement": 0,
+     "IfcRelConnectsPathElements": 0,
+     "IfcRelContainedInSpatialStructure": 3,
+     "IfcRelAggregates": 3,
+     "IfcRelSpaceBoundary_with_element": 0,
+     "IfcRelNests_with_ports": 992,
+     "elements_with_ports_util_system": 992,
+     "ports_with_owner_element": 2081,
+     "ports_connected": 2050
+    }
+   }
+  },
+  "dcr_con2": "NVW_DCR-LOD200_Eng-CON-2.ifc skipped (misaligned)"
+ },
+ "tokenizer": "estimate only: characters / 4",
+ "model_calls": 0
+}

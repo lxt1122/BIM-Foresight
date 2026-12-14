@@ -1,0 +1,202 @@
+{
+ "pointer_in_hand": {
+  "A0": {
+   "primary": {
+    "pointer": {
+     "n": 60,
+     "of": 117,
+     "rate": 0.513
+    },
+    "room_fetched": 7,
+    "host_wall_fetched": 14,
+    "host_wall_related_queried": 4,
+    "corridor_related_returned": 55,
+    "id_in_any_result": 79,
+    "unscoreable": 0
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 58,
+     "of": 101,
+     "rate": 0.574
+    },
+    "room_fetched": 6,
+    "host_wall_fetched": 13,
+    "host_wall_related_queried": 4,
+    "corridor_related_returned": 55,
+    "id_in_any_result": 63,
+    "unscoreable": 0
+   },
+   "route_far": {
+    "pointer": {
+     "n": 2,
+     "of": 16,
+     "rate": 0.125
+    },
+    "room_fetched": 1,
+    "host_wall_fetched": 1,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 0,
+    "id_in_any_result": 16,
+    "unscoreable": 0
+   }
+  },
+  "P2": {
+   "primary": {
+    "pointer": {
+     "n": 24,
+     "of": 38,
+     "rate": 0.632
+    },
+    "room_fetched": 2,
+    "host_wall_fetched": 6,
+    "host_wall_related_queried": 3,
+    "corridor_related_returned": 24,
+    "id_in_any_result": 32,
+    "unscoreable": 0
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 24,
+     "of": 33,
+     "rate": 0.727
+    },
+    "room_fetched": 2,
+    "host_wall_fetched": 6,
+    "host_wall_related_queried": 3,
+    "corridor_related_returned": 24,
+    "id_in_any_result": 27,
+    "unscoreable": 0
+   },
+   "route_far": {
+    "pointer": {
+     "n": 0,
+     "of": 5,
+     "rate": 0.0
+    },
+    "room_fetched": 0,
+    "host_wall_fetched": 0,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 0,
+    "id_in_any_result": 5,
+    "unscoreable": 0
+   }
+  },
+  "P4": {
+   "primary": {
+    "pointer": {
+     "n": 15,
+     "of": 23,
+     "rate": 0.652
+    },
+    "room_fetched": 4,
+    "host_wall_fetched": 6,
+    "host_wall_related_queried": 3,
+    "corridor_related_returned": 13,
+    "id_in_any_result": 18,
+    "unscoreable": 0
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 14,
+     "of": 21,
+     "rate": 0.667
+    },
+    "room_fetched": 4,
+    "host_wall_fetched": 5,
+    "host_wall_related_queried": 3,
+    "corridor_related_returned": 13,
+    "id_in_any_result": 16,
+    "unscoreable": 0
+   },
+   "route_far": {
+    "pointer": {
+     "n": 1,
+     "of": 2,
+     "rate": 0.5
+    },
+    "room_fetched": 0,
+    "host_wall_fetched": 1,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 0,
+    "id_in_any_result": 2,
+    "unscoreable": 0
+   }
+  },
+  "M2": {
+   "primary": {
+    "pointer": {
+     "n": 21,
+     "of": 28,
+     "rate": 0.75
+    },
+    "room_fetched": 3,
+    "host_wall_fetched": 8,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 20,
+    "id_in_any_result": 24,
+    "unscoreable": 0
+   },
+   "route_2hop": {
+    "pointer": {
+     "n": 21,
+     "of": 28,
+     "rate": 0.75
+    },
+    "room_fetched": 3,
+    "host_wall_fetched": 8,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 20,
+    "id_in_any_result": 24,
+    "unscoreable": 0
+   },
+   "route_far": {
+    "pointer": {
+     "n": 0,
+     "of": 0,
+     "rate": null
+    },
+    "room_fetched": 0,
+    "host_wall_fetched": 0,
+    "host_wall_related_queried": 0,
+    "corridor_related_returned": 0,
+    "id_in_any_result": 0,
+    "unscoreable": 0
+   }
+  }
+ },
+ "answer_lost": {
+  "A0": {
+   "n_unscoreable": 0,
+   "flip_id_in_reasoning": 0,
+   "flip_id_not_in_reasoning": 0,
+   "control_no_flip": 0,
+   "final_content_empty": 0,
+   "episodes": []
+  },
+  "P2": {
+   "n_unscoreable": 0,
+   "flip_id_in_reasoning": 0,
+   "flip_id_not_in_reasoning": 0,
+   "control_no_flip": 0,
+   "final_content_empty": 0,
+   "episodes": []
+  },
+  "P4": {
+   "n_unscoreable": 0,
+   "flip_id_in_reasoning": 0,
+   "flip_id_not_in_reasoning": 0,
+   "control_no_flip": 0,
+   "final_content_empty": 0,
+   "episodes": []
+  },
+  "M2": {
+   "n_unscoreable": 0,
+   "flip_id_in_reasoning": 0,
+   "flip_id_not_in_reasoning": 0,
+   "control_no_flip": 0,
+   "final_content_empty": 0,
+   "episodes": []
+  }
+ }
+}

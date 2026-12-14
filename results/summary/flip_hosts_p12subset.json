@@ -1,0 +1,354 @@
+{
+ "H01_route_2hop": {
+  "route_distance:S04": {
+   "corridor": "S21",
+   "door": "D37",
+   "host_wall": "W54",
+   "room": "S04"
+  }
+ },
+ "H01_route_far": {
+  "route_distance:S04": {
+   "corridor": "S21",
+   "door": "D37",
+   "host_wall": "W54",
+   "room": "S04"
+  },
+  "route_distance:S10": {
+   "corridor": "S22",
+   "door": "D09",
+   "host_wall": "W45",
+   "room": "S10"
+  },
+  "route_distance:S28": {
+   "corridor": "S42",
+   "door": "D34",
+   "host_wall": "W55",
+   "room": "S28"
+  }
+ },
+ "H02_route_2hop": {
+  "route_distance:S37": {
+   "corridor": "S50",
+   "door": "D15",
+   "host_wall": "W33",
+   "room": "S37"
+  }
+ },
+ "H02_route_far": {
+  "route_distance:S37": {
+   "corridor": "S50",
+   "door": "D15",
+   "host_wall": "W33",
+   "room": "S37"
+  },
+  "route_distance:S39": {
+   "corridor": "S16",
+   "door": "D07",
+   "host_wall": "W65",
+   "room": "S39"
+  },
+  "route_distance:S55": {
+   "corridor": "S38",
+   "door": "D23",
+   "host_wall": "W52",
+   "room": "S55"
+  }
+ },
+ "H03_route_2hop": {
+  "route_distance:S30": {
+   "corridor": "S10",
+   "door": "D26",
+   "host_wall": "W18",
+   "room": "S30"
+  }
+ },
+ "H03_route_far": {
+  "route_distance:S14": {
+   "corridor": "S25",
+   "door": "D39",
+   "host_wall": "W54",
+   "room": "S14"
+  },
+  "route_distance:S30": {
+   "corridor": "S10",
+   "door": "D26",
+   "host_wall": "W18",
+   "room": "S30"
+  },
+  "route_distance:S56": {
+   "corridor": "S22",
+   "door": "D34",
+   "host_wall": "W03",
+   "room": "S56"
+  }
+ },
+ "H04_route_2hop": {
+  "route_distance:S05": {
+   "corridor": "S50",
+   "door": "D13",
+   "host_wall": "W61",
+   "room": "S05"
+  }
+ },
+ "H04_route_far": {
+  "route_distance:S05": {
+   "corridor": "S50",
+   "door": "D13",
+   "host_wall": "W61",
+   "room": "S05"
+  },
+  "route_distance:S07": {
+   "corridor": "S49",
+   "door": "D15",
+   "host_wall": "W03",
+   "room": "S07"
+  },
+  "route_distance:S29": {
+   "corridor": "S25",
+   "door": "D22",
+   "host_wall": "W16",
+   "room": "S29"
+  }
+ },
+ "H05_route_2hop": {
+  "route_distance:S41": {
+   "corridor": "S40",
+   "door": "D07",
+   "host_wall": "W31",
+   "room": "S41"
+  }
+ },
+ "H05_route_far": {
+  "route_distance:S28": {
+   "corridor": "S06",
+   "door": "D45",
+   "host_wall": "W34",
+   "room": "S28"
+  },
+  "route_distance:S38": {
+   "corridor": "S20",
+   "door": "D19",
+   "host_wall": "W23",
+   "room": "S38"
+  },
+  "route_distance:S41": {
+   "corridor": "S40",
+   "door": "D07",
+   "host_wall": "W31",
+   "room": "S41"
+  }
+ },
+ "H06_route_2hop": {
+  "route_distance:S48": {
+   "corridor": "S56",
+   "door": "D35",
+   "host_wall": "W47",
+   "room": "S48"
+  }
+ },
+ "H06_route_far": {
+  "route_distance:S14": {
+   "corridor": "S34",
+   "door": "D18",
+   "host_wall": "W04",
+   "room": "S14"
+  },
+  "route_distance:S28": {
+   "corridor": "S13",
+   "door": "D16",
+   "host_wall": "W54",
+   "room": "S28"
+  },
+  "route_distance:S48": {
+   "corridor": "S56",
+   "door": "D35",
+   "host_wall": "W47",
+   "room": "S48"
+  }
+ },
+ "H07_route_2hop": {
+  "route_distance:S03": {
+   "corridor": "S32",
+   "door": "D06",
+   "host_wall": "W24",
+   "room": "S03"
+  }
+ },
+ "H07_route_far": {
+  "route_distance:S03": {
+   "corridor": "S32",
+   "door": "D06",
+   "host_wall": "W24",
+   "room": "S03"
+  },
+  "route_distance:S07": {
+   "corridor": "S33",
+   "door": "D14",
+   "host_wall": "W29",
+   "room": "S07"
+  },
+  "route_distance:S13": {
+   "corridor": "S15",
+   "door": "D02",
+   "host_wall": "W55",
+   "room": "S13"
+  }
+ },
+ "H08_route_2hop": {
+  "route_distance:S26": {
+   "corridor": "S06",
+   "door": "D12",
+   "host_wall": "W58",
+   "room": "S26"
+  }
+ },
+ "H08_route_far": {
+  "route_distance:S10": {
+   "corridor": "S07",
+   "door": "D45",
+   "host_wall": "W60",
+   "room": "S10"
+  },
+  "route_distance:S26": {
+   "corridor": "S06",
+   "door": "D12",
+   "host_wall": "W58",
+   "room": "S26"
+  },
+  "route_distance:S52": {
+   "corridor": "S18",
+   "door": "D09",
+   "host_wall": "W43",
+   "room": "S52"
+  }
+ },
+ "H17_route_2hop": {
+  "route_distance:S23": {
+   "corridor": "S46",
+   "door": "D45",
+   "host_wall": "W05",
+   "room": "S23"
+  }
+ },
+ "H18_route_2hop": {
+  "route_distance:S21": {
+   "corridor": "S20",
+   "door": "D14",
+   "host_wall": "W47",
+   "room": "S21"
+  }
+ },
+ "H19_route_2hop": {
+  "route_distance:S50": {
+   "corridor": "S55",
+   "door": "D07",
+   "host_wall": "W47",
+   "room": "S50"
+  }
+ },
+ "H20_route_2hop": {
+  "route_distance:S27": {
+   "corridor": "S56",
+   "door": "D33",
+   "host_wall": "W65",
+   "room": "S27"
+  }
+ },
+ "H21_route_2hop": {
+  "route_distance:S12": {
+   "corridor": "S23",
+   "door": "D04",
+   "host_wall": "W07",
+   "room": "S12"
+  }
+ },
+ "H22_route_2hop": {
+  "route_distance:S56": {
+   "corridor": "S42",
+   "door": "D33",
+   "host_wall": "W45",
+   "room": "S56"
+  }
+ },
+ "H23_route_2hop": {
+  "route_distance:S43": {
+   "corridor": "S26",
+   "door": "D37",
+   "host_wall": "W61",
+   "room": "S43"
+  }
+ },
+ "H24_route_2hop": {
+  "route_distance:S24": {
+   "corridor": "S18",
+   "door": "D14",
+   "host_wall": "W08",
+   "room": "S24"
+  }
+ },
+ "H25_route_2hop": {
+  "route_distance:S11": {
+   "corridor": "S26",
+   "door": "D32",
+   "host_wall": "W34",
+   "room": "S11"
+  }
+ },
+ "H26_route_2hop": {
+  "route_distance:S39": {
+   "corridor": "S41",
+   "door": "D30",
+   "host_wall": "W57",
+   "room": "S39"
+  }
+ },
+ "H27_route_2hop": {
+  "route_distance:S01": {
+   "corridor": "S36",
+   "door": "D21",
+   "host_wall": "W65",
+   "room": "S01"
+  }
+ },
+ "H28_route_2hop": {
+  "route_distance:S03": {
+   "corridor": "S47",
+   "door": "D15",
+   "host_wall": "W44",
+   "room": "S03"
+  }
+ },
+ "H29_route_2hop": {
+  "route_distance:S55": {
+   "corridor": "S12",
+   "door": "D06",
+   "host_wall": "W11",
+   "room": "S55"
+  }
+ },
+ "H30_route_2hop": {
+  "route_distance:S18": {
+   "corridor": "S37",
+   "door": "D44",
+   "host_wall": "W57",
+   "room": "S18"
+  }
+ },
+ "H31_route_2hop": {
+  "route_distance:S49": {
+   "corridor": "S11",
+   "door": "D08",
+   "host_wall": "W33",
+   "room": "S49"
+  }
+ },
+ "H32_route_2hop": {
+  "route_distance:S25": {
+   "corridor": "S56",
+   "door": "D45",
+   "host_wall": "W12",
+   "room": "S25"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+item,episode,edit,condition,repeat,check,kind,label,confidence,pool
+1,H07_route_far__GEO-Query__R2,H07_route_far,GEO,R2,route_distance:S13,miss,a,medium,random
+2,H05_opening_conn__GEO-Query__R1,H05_opening_conn,GEO,R1,opening_fit:G48,miss,e,low,weak
+3,H03_route_far__GEO-Query__R2,H03_route_far,GEO,R2,route_distance:S14,miss,a,medium,random
+4,H07_ctrl_route_1hop__GEO-Query__R1,H07_ctrl_route_1hop,GEO,R1,route_distance:S07,FP,c,medium,random
+5,H08_route_2hop__REL-Query__R2,H08_route_2hop,REL,R2,route_distance:S26,miss,e,low,weak
+6,H03_route_far__REL-Query__R1,H03_route_far,REL,R1,route_distance:S30,miss,a,high,random
+7,H07_route_far__GEO-Query__R1,H07_route_far,GEO,R1,route_distance:S13,miss,a,high,random
+8,H08_route_2hop__REL-Query__R1,H08_route_2hop,REL,R1,route_distance:S26,miss,a,high,random
+9,H06_route_2hop__GEO-Query__R1,H06_route_2hop,GEO,R1,route_distance:S48,miss,c,low,weak
+10,H07_route_far__REL-Query__R2,H07_route_far,REL,R2,route_distance:S07,miss,a,high,random
+11,H03_route_far__REL-Query__R1,H03_route_far,REL,R1,route_distance:S14,miss,a,high,random
+12,H04_route_2hop__REL-Query__R1,H04_route_2hop,REL,R1,route_distance:S05,miss,a,high,random
+13,H07_route_2hop__GEO-Query__R1,H07_route_2hop,GEO,R1,route_distance:S03,miss,c,low,weak
+14,H01_route_2hop__REL-Query__R2,H01_route_2hop,REL,R2,route_distance:S04,miss,e,low,weak
+15,H06_route_2hop__GEO-Query__R2,H06_route_2hop,GEO,R2,route_distance:S48,miss,c,low,weak

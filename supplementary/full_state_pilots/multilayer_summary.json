@@ -1,0 +1,487 @@
+{
+ "note": "strata are never pooled; unparseable replies = 0 detections, never substantive errors; all intervals descriptive (small N)",
+ "primary": {
+  "3D/GEO": {
+   "edit_recall": {
+    "num": 7,
+    "den": 8,
+    "value": 0.875,
+    "wilson95": [
+     0.5291,
+     0.9776
+    ]
+   },
+   "check_recall": {
+    "num": 7,
+    "den": 8,
+    "value": 0.875,
+    "wilson95": [
+     0.5291,
+     0.9776
+    ]
+   },
+   "strict_exact": {
+    "num": 7,
+    "den": 8,
+    "value": 0.875,
+    "wilson95": [
+     0.5291,
+     0.9776
+    ]
+   },
+   "substantive_misses": 1,
+   "calls_with_false_pos": 0,
+   "false_pos_checks": 0,
+   "unscoreable": 0,
+   "parseable": 8,
+   "calls": 8
+  },
+  "2D/GEO": {
+   "edit_recall": {
+    "num": 8,
+    "den": 8,
+    "value": 1.0,
+    "wilson95": [
+     0.6756,
+     1.0
+    ]
+   },
+   "check_recall": {
+    "num": 8,
+    "den": 8,
+    "value": 1.0,
+    "wilson95": [
+     0.6756,
+     1.0
+    ]
+   },
+   "strict_exact": {
+    "num": 8,
+    "den": 8,
+    "value": 1.0,
+    "wilson95": [
+     0.6756,
+     1.0
+    ]
+   },
+   "substantive_misses": 0,
+   "calls_with_false_pos": 0,
+   "false_pos_checks": 0,
+   "unscoreable": 0,
+   "parseable": 8,
+   "calls": 8
+  },
+  "3D/REL": {
+   "edit_recall": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "check_recall": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "strict_exact": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "substantive_misses": 0,
+   "calls_with_false_pos": 0,
+   "false_pos_checks": 0,
+   "unscoreable": 0,
+   "parseable": 0,
+   "calls": 0
+  },
+  "2D/REL": {
+   "edit_recall": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "check_recall": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "strict_exact": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "substantive_misses": 0,
+   "calls_with_false_pos": 0,
+   "false_pos_checks": 0,
+   "unscoreable": 0,
+   "parseable": 0,
+   "calls": 0
+  }
+ },
+ "twin_gap": {
+  "GEO": {
+   "a": {
+    "num": 7,
+    "den": 8,
+    "value": 0.875,
+    "wilson95": [
+     0.5291,
+     0.9776
+    ]
+   },
+   "b": {
+    "num": 8,
+    "den": 8,
+    "value": 1.0,
+    "wilson95": [
+     0.6756,
+     1.0
+    ]
+   },
+   "n_pairs": 8,
+   "discordant": {
+    "a_only": 0,
+    "b_only": 1
+   },
+   "diff": -0.125,
+   "rho": 0.0,
+   "newcombe95": [
+    -0.4709,
+    0.2152
+   ],
+   "method": "newcombe10_paired",
+   "direction": "3D minus 2D twin (negative = multi-layer edits recalled less often)",
+   "pairs": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8"
+   ],
+   "per_pair": {
+    "P1": {
+     "hit_3d": true,
+     "hit_2d": true
+    },
+    "P2": {
+     "hit_3d": true,
+     "hit_2d": true
+    },
+    "P3": {
+     "hit_3d": true,
+     "hit_2d": true
+    },
+    "P4": {
+     "hit_3d": true,
+     "hit_2d": true
+    },
+    "P5": {
+     "hit_3d": true,
+     "hit_2d": true
+    },
+    "P6": {
+     "hit_3d": false,
+     "hit_2d": true
+    },
+    "P7": {
+     "hit_3d": true,
+     "hit_2d": true
+    },
+    "P8": {
+     "hit_3d": true,
+     "hit_2d": true
+    }
+   }
+  },
+  "REL": {
+   "a": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "b": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "n_pairs": 0,
+   "diff": null,
+   "newcombe95": null,
+   "method": "newcombe10_paired",
+   "direction": "3D minus 2D twin (negative = multi-layer edits recalled less often)",
+   "pairs": [],
+   "per_pair": {}
+  }
+ },
+ "controls": {
+  "GEO": {
+   "fp_rate": {
+    "num": 0,
+    "den": 6,
+    "value": 0.0,
+    "wilson95": [
+     0.0,
+     0.3903
+    ]
+   },
+   "c1_plan_overlap_fp_rate": {
+    "num": 0,
+    "den": 3,
+    "value": 0.0,
+    "wilson95": [
+     0.0,
+     0.5615
+    ]
+   },
+   "near_miss_fp_rate": {
+    "num": 0,
+    "den": 3,
+    "value": 0.0,
+    "wilson95": [
+     0.0,
+     0.5615
+    ]
+   },
+   "false_pos_checks": 0,
+   "unscoreable": 0,
+   "per_edit": {
+    "C4": false,
+    "C1c": false,
+    "C2": false,
+    "C3": false,
+    "C1a": false,
+    "C1b": false
+   }
+  },
+  "REL": {
+   "fp_rate": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "c1_plan_overlap_fp_rate": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "near_miss_fp_rate": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "false_pos_checks": 0,
+   "unscoreable": 0,
+   "per_edit": {}
+  }
+ },
+ "cascade": {
+  "GEO": {
+   "check_recall": {
+    "num": 6,
+    "den": 6,
+    "value": 1.0,
+    "wilson95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "edit_recall": {
+    "num": 2,
+    "den": 2,
+    "value": 1.0,
+    "wilson95": [
+     0.3424,
+     1.0
+    ]
+   },
+   "false_pos_checks": 0,
+   "note": "descriptive stratum, separate denominator"
+  },
+  "REL": {
+   "check_recall": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "edit_recall": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "false_pos_checks": 0,
+   "note": "descriptive stratum, separate denominator"
+  }
+ },
+ "rel_minus_geo": {
+  "legit_relation_subset": {
+   "a": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "b": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "n_pairs": 0,
+   "diff": null,
+   "newcombe95": null,
+   "method": "newcombe10_paired",
+   "direction": "REL minus GEO",
+   "items": []
+  },
+  "geometric_subset": {
+   "a": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "b": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "n_pairs": 0,
+   "diff": null,
+   "newcombe95": null,
+   "method": "newcombe10_paired",
+   "direction": "REL minus GEO",
+   "items": []
+  },
+  "all_primary_3D": {
+   "a": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "b": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "n_pairs": 0,
+   "diff": null,
+   "newcombe95": null,
+   "method": "newcombe10_paired",
+   "direction": "REL minus GEO",
+   "items": []
+  },
+  "all_primary_2D": {
+   "a": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "b": {
+    "num": 0,
+    "den": 0,
+    "value": null,
+    "wilson95": null
+   },
+   "n_pairs": 0,
+   "diff": null,
+   "newcombe95": null,
+   "method": "newcombe10_paired",
+   "direction": "REL minus GEO",
+   "items": []
+  },
+  "note": "only legit_relation_subset is an interface-lift estimate; geometric_subset has no relation-encoded decision (REL lists no intersection output)"
+ },
+ "telemetry": {
+  "GEO": {
+   "input_tokens_total": {
+    "n": 24,
+    "mean": 6645.83,
+    "median": 6930.0
+   },
+   "thinking_tokens": {
+    "n": 24,
+    "mean": 678.25,
+    "median": 646.5
+   },
+   "output_tokens": {
+    "n": 24,
+    "mean": 843.38,
+    "median": 817.0
+   },
+   "latency_s": {
+    "n": 24,
+    "mean": 8.73,
+    "median": 8.44
+   }
+  },
+  "REL": {
+   "input_tokens_total": {
+    "n": 0,
+    "mean": null,
+    "median": null
+   },
+   "thinking_tokens": {
+    "n": 0,
+    "mean": null,
+    "median": null
+   },
+   "output_tokens": {
+    "n": 0,
+    "mean": null,
+    "median": null
+   },
+   "latency_s": {
+    "n": 0,
+    "mean": null,
+    "median": null
+   }
+  }
+ },
+ "telemetry_by_dim_geo": {
+  "3D": {
+   "n": 8,
+   "mean": 714.88,
+   "median": 673.5
+  },
+  "2D": {
+   "n": 8,
+   "mean": 662.12,
+   "median": 607.0
+  }
+ },
+ "substantive_errors_for_review": [
+  {
+   "call_id": "P6_3D_GEO",
+   "edit": "P6_3D",
+   "stratum": "primary",
+   "dim": 3,
+   "cond": "GEO",
+   "check_id": "airflow_capacity_ok:H07",
+   "family": "airflow_capacity_ok",
+   "truth_before": "pass",
+   "truth_after": "fail",
+   "pred_after": "pass",
+   "outcome": "miss"
+  }
+ ]
+}

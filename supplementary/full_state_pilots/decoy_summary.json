@@ -1,0 +1,153 @@
+{
+ "decoy_registered": {
+  "far_side_recall": {
+   "num": 11,
+   "den": 12,
+   "value": 0.9167,
+   "wilson95": [
+    0.6461,
+    0.9851
+   ]
+  },
+  "misses": 1,
+  "false_pos": 0,
+  "thinking_tokens_mean": 780.5,
+  "output_tokens_mean": 970.0,
+  "input_tokens_total_mean": 7887.8,
+  "latency_s_mean": 10.08,
+  "cost_usd": 0.345
+ },
+ "decoy_absent": {
+  "far_side_recall": {
+   "num": 12,
+   "den": 12,
+   "value": 1.0,
+   "wilson95": [
+    0.7575,
+    1.0
+   ]
+  },
+  "misses": 0,
+  "false_pos": 0,
+  "thinking_tokens_mean": 741.4,
+  "output_tokens_mean": 954.4,
+  "input_tokens_total_mean": 7815.0,
+  "latency_s_mean": 10.05,
+  "cost_usd": 0.3411
+ },
+ "paired_absent_minus_registered": {
+  "a": {
+   "num": 12,
+   "den": 12,
+   "value": 1.0,
+   "wilson95": [
+    0.7575,
+    1.0
+   ]
+  },
+  "b": {
+   "num": 11,
+   "den": 12,
+   "value": 0.9167,
+   "wilson95": [
+    0.6461,
+    0.9851
+   ]
+  },
+  "n_pairs": 12,
+  "discordant": {
+   "a_only": 1,
+   "b_only": 0
+  },
+  "diff": 0.0833,
+  "rho": 0.0,
+  "rho_uncorrected": 0.0,
+  "newcombe95": [
+   -0.1686,
+   0.3539
+  ],
+  "method": "newcombe10_paired",
+  "note": "paired over (scene, repeat); a = decoy_absent, b = decoy_registered; descriptive only"
+ },
+ "additional_misses_registered_vs_absent": 1,
+ "per_scene": {
+  "DR01": {
+   "reg": [
+    true,
+    true
+   ],
+   "abs": [
+    true,
+    true
+   ]
+  },
+  "DR02": {
+   "reg": [
+    true,
+    false
+   ],
+   "abs": [
+    true,
+    true
+   ]
+  },
+  "DR03": {
+   "reg": [
+    true,
+    true
+   ],
+   "abs": [
+    true,
+    true
+   ]
+  },
+  "DR04": {
+   "reg": [
+    true,
+    true
+   ],
+   "abs": [
+    true,
+    true
+   ]
+  },
+  "DR05": {
+   "reg": [
+    true,
+    true
+   ],
+   "abs": [
+    true,
+    true
+   ]
+  },
+  "DR06": {
+   "reg": [
+    true,
+    true
+   ],
+   "abs": [
+    true,
+    true
+   ]
+  }
+ },
+ "thinking_tokens_paired_reg_minus_abs": {
+  "n": 12,
+  "values": [
+   85,
+   158,
+   66,
+   -202,
+   14,
+   117,
+   37,
+   126,
+   -8,
+   114,
+   -84,
+   46
+  ],
+  "mean": 39.1
+ }
+}

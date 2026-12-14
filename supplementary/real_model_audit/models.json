@@ -1,0 +1,13 @@
+{
+ "note": "Third-party IFC models of the real-model audit; not redistributed. Pass their folder with --models; the scripts check each file's sha256.",
+ "files": {
+  "rwth/DigitalHub_FM-ARC_v2.ifc": {"source": "https://raw.githubusercontent.com/RWTH-E3D/DigitalHub/master/Version_2/DigitalHub_FM-ARC_v2.ifc", "license": "MIT", "bytes": 9022255, "sha256": "19d7d02d53c2b88e86890ee236297b12bbb0f7748030cd32ff6a22762e9966bb"},
+  "rwth/DigitalHub_FM-HZG_v2.ifc": {"source": "https://raw.githubusercontent.com/RWTH-E3D/DigitalHub/master/Version_2/DigitalHub_FM-HZG_v2.ifc", "license": "MIT", "bytes": 20890415, "sha256": "a5603e8f6aa4cbf63aece92f92f503e9a578702d8fe96a6d4661490f1843710d"},
+  "rwth/DigitalHub_FM-LFT_v2.ifc": {"source": "https://raw.githubusercontent.com/RWTH-E3D/DigitalHub/master/Version_2/DigitalHub_FM-LFT_v2.ifc", "license": "MIT", "bytes": 12737833, "sha256": "c0a1807875957c4154d45d14a3b5ed480dd3178a5bdc3262302a7eccf76d5cb1"},
+  "rwth/DigitalHub_FM-SAN_v2.ifc": {"source": "https://raw.githubusercontent.com/RWTH-E3D/DigitalHub/master/Version_2/DigitalHub_FM-SAN_v2.ifc", "license": "MIT", "bytes": 25178864, "sha256": "0b1d6b0abd8d4cc3f5f798c7581bed2b39b40110ba6348d5470bbef646cfed79"},
+  "rwth/FM_ARC_DigitalHub_with_SB_v1.ifc": {"source": "https://github.com/RWTH-E3D/DigitalHub (Version 1)", "license": "MIT", "bytes": 17621384, "sha256": "2e2da24f35b0a68ef74cf781d3671915691bcc1160bd22c78c78044adf310ffe"},
+  "dcr/NVW_DCR-LOD_ifc.zip": {"source": "https://tib.eu/data/duraark/BuildingData/01_IFC/NVW_DCR-LOD_ifc.zip", "license": "see the DURAARK data page", "bytes": 49339225, "sha256": "5bb92eb899a0fadd3818d6abcd3f9c72548e65bc896c8a3899bfaf08a34bae53", "unzip_to": "dcr/"},
+  "tuwien/RealWorldTestModel-EscapeRouteAnalysis-ZDB-v2.ifc": {"source": "https://researchdata.tuwien.ac.at/records/wzp90-dmf60 (python scripts/download_models.py tuwien)", "license": "CC-BY-4.0", "bytes": 13512479, "sha256": "759c5e5f516eb23eb4a9a5f113e626e35e995029ca153ee759ac94a59043652e"},
+  "schependomlaan/IFC Schependomlaan.ifc": {"source": "https://github.com/jakob-beetz/DataSetSchependomlaan", "license": "CC-BY-4.0", "bytes": 49286967, "sha256": "2c3565ca1904f2aa61adab92024cf3755b2c5b21a498144d3094d7cb58cebec7"}
+ }
+}

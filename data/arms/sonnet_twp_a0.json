@@ -1,0 +1,7 @@
+[
+ {
+  "arm": "A0",
+  "repeats": 2,
+  "note": "TU Wien probe (TWP) A0 on Sonnet: the 23 TWP items of the Qwen TWP A0 run at k=2, Probe H identity (claude-sonnet-5-5, effort high), max_turns 30 from plan_twp.json; Sonnet keeps its own context / output limits (no Qwen max_tokens)"
+ }
+]

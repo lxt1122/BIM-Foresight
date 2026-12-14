@@ -1,0 +1,248 @@
+{
+ "runs": {
+  "mr48/qwen/a0": {
+   "family": "MR48",
+   "turns": 3159,
+   "premature": 4
+  },
+  "hx/qwen/a0": {
+   "family": "MR48",
+   "turns": 1531,
+   "premature": 0
+  },
+  "mr48/qwen/p1_p2": {
+   "family": "MR48",
+   "turns": 2521,
+   "premature": 4
+  },
+  "mr48/qwen/p4_m2": {
+   "family": "MR48",
+   "turns": 4422,
+   "premature": 2
+  },
+  "mr48/qwen/i1_i2": {
+   "family": "MR48",
+   "turns": 2465,
+   "premature": 4
+  },
+  "twp/qwen/a0_m2": {
+   "family": "TWP",
+   "turns": 1417,
+   "premature": 11
+  }
+ },
+ "families": {
+  "MR48": {
+   "turns": 14098,
+   "premature": 14,
+   "rate_pct": 0.1
+  },
+  "TWP": {
+   "turns": 1417,
+   "premature": 11,
+   "rate_pct": 0.78
+  }
+ },
+ "turns": [
+  {
+   "run": "mr48/qwen/a0",
+   "episode_id": "H07_route_far__REL-Query__R1__A0__k2",
+   "arm": "A0",
+   "turn": 4,
+   "role": "agent",
+   "completion_tokens": 31714
+  },
+  {
+   "run": "mr48/qwen/a0",
+   "episode_id": "H06_opening_conn__REL-Query__R1__A0__k2",
+   "arm": "A0",
+   "turn": 7,
+   "role": "agent",
+   "completion_tokens": 20475
+  },
+  {
+   "run": "mr48/qwen/a0",
+   "episode_id": "H04_route_far__REL-Query__R1__A0__k5",
+   "arm": "A0",
+   "turn": 5,
+   "role": "agent",
+   "completion_tokens": 30947
+  },
+  {
+   "run": "mr48/qwen/a0",
+   "episode_id": "H11_ctrl_route_far__REL-Query__R1__A0__k5",
+   "arm": "A0",
+   "turn": 11,
+   "role": "agent",
+   "completion_tokens": 27126
+  },
+  {
+   "run": "mr48/qwen/p1_p2",
+   "episode_id": "H06_route_far__REL-Query__R1__P1__k2",
+   "arm": "P1",
+   "turn": 12,
+   "role": "agent",
+   "completion_tokens": 64678
+  },
+  {
+   "run": "mr48/qwen/p1_p2",
+   "episode_id": "H28_route_2hop__REL-Query__R1__P1__k1",
+   "arm": "P1",
+   "turn": 8,
+   "role": "agent",
+   "completion_tokens": 20758
+  },
+  {
+   "run": "mr48/qwen/p1_p2",
+   "episode_id": "H24_route_2hop__REL-Query__R1__P1__k2",
+   "arm": "P1",
+   "turn": 4,
+   "role": "agent",
+   "completion_tokens": 49019
+  },
+  {
+   "run": "mr48/qwen/p1_p2",
+   "episode_id": "H19_route_2hop__REL-Query__R1__P2__k2",
+   "arm": "P2",
+   "turn": 10,
+   "role": "agent",
+   "completion_tokens": 30372
+  },
+  {
+   "run": "mr48/qwen/p4_m2",
+   "episode_id": "H23_route_2hop__REL-Query__R1__P4__k1",
+   "arm": "P4",
+   "turn": 9,
+   "role": "agent",
+   "completion_tokens": 29511
+  },
+  {
+   "run": "mr48/qwen/p4_m2",
+   "episode_id": "H08_ctrl_route_2hop__REL-Query__R1__M2__k1",
+   "arm": "M2",
+   "turn": 6,
+   "role": "agent",
+   "completion_tokens": 29736
+  },
+  {
+   "run": "mr48/qwen/i1_i2",
+   "episode_id": "H03_route_2hop__REL-Query__R1__I2__k1",
+   "arm": "I2",
+   "turn": 4,
+   "role": "agent",
+   "completion_tokens": 31733
+  },
+  {
+   "run": "mr48/qwen/i1_i2",
+   "episode_id": "H06_route_far__REL-Query__R1__I2__k2",
+   "arm": "I2",
+   "turn": 7,
+   "role": "agent",
+   "completion_tokens": 28380
+  },
+  {
+   "run": "mr48/qwen/i1_i2",
+   "episode_id": "H17_ctrl_route_2hop__REL-Query__R1__I2__k1",
+   "arm": "I2",
+   "turn": 7,
+   "role": "agent",
+   "completion_tokens": 34868
+  },
+  {
+   "run": "mr48/qwen/i1_i2",
+   "episode_id": "H06_ctrl_route_2hop__REL-Query__R1__I2__k2",
+   "arm": "I2",
+   "turn": 9,
+   "role": "agent",
+   "completion_tokens": 33950
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP13_sa_d3_ctrl__REL-Query__R1__M2__k2",
+   "arm": "M2",
+   "turn": 15,
+   "role": "critic",
+   "completion_tokens": 59325
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP02_rd_d1__REL-Query__R1__M2__k1",
+   "arm": "M2",
+   "turn": 8,
+   "role": "agent",
+   "completion_tokens": 39814
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP03_sa_d3__REL-Query__R1__A0__k1",
+   "arm": "A0",
+   "turn": 13,
+   "role": "agent",
+   "completion_tokens": 67878
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP03_sa_d3__REL-Query__R1__M2__k2",
+   "arm": "M2",
+   "turn": 10,
+   "role": "agent",
+   "completion_tokens": 74312
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP08_cw_d1__REL-Query__R1__M2__k1",
+   "arm": "M2",
+   "turn": 7,
+   "role": "agent",
+   "completion_tokens": 79316
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP08_cw_d1__REL-Query__R1__M2__k2",
+   "arm": "M2",
+   "turn": 20,
+   "role": "critic",
+   "completion_tokens": 97292
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP07_sa_d3__REL-Query__R1__M2__k2",
+   "arm": "M2",
+   "turn": 27,
+   "role": "critic",
+   "completion_tokens": 74113
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP04_sa_d3_ctrl__REL-Query__R1__M2__k1",
+   "arm": "M2",
+   "turn": 15,
+   "role": "critic",
+   "completion_tokens": 36573
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP14_cw_d1__REL-Query__R1__M2__k1",
+   "arm": "M2",
+   "turn": 6,
+   "role": "agent",
+   "completion_tokens": 89489
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP04_sa_d3__REL-Query__R1__M2__k1",
+   "arm": "M2",
+   "turn": 6,
+   "role": "agent",
+   "completion_tokens": 35418
+  },
+  {
+   "run": "twp/qwen/a0_m2",
+   "episode_id": "TWP10_cw_d1__REL-Query__R1__A0__k2",
+   "arm": "A0",
+   "turn": 7,
+   "role": "agent",
+   "completion_tokens": 54263
+  }
+ ]
+}
