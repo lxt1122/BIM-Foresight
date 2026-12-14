@@ -3,6 +3,8 @@
 Code, benchmark data and per-episode results of the paper: a diagnostic benchmark that asks an LLM agent to foresee,
 before an edit runs, which compliance checks of an IFC building model the edit will break.
 
+Paper: [paper/BIM-Foresight.pdf](paper/BIM-Foresight.pdf)
+
 ![Pipeline (Figure 2)](paper/fig2_pipeline.png)
 
 ## Overview
@@ -31,7 +33,8 @@ prompts/        system prompt and every arm's prompt text, verbatim
 results/        per-episode scores behind every number (probe_h, mr48, hx, twp), the summary JSONs, and examples/:
                 four example traces (one hit and one miss per model on H01_route_2hop)
 scripts/        build_benchmark, run_agent, score_run, compare_arms, download_models, slurm/ templates
-paper/          one script per table and figure; make_all.py rebuilds them into paper/out/
+paper/          the paper (BIM-Foresight.pdf) and one script per table and figure; make_all.py rebuilds them into
+                paper/out/
 supplementary/  appendix numbers: full-state pilots, Probe T, real-model audit, engine cross-check, EOS diagnostic,
                 rule consistency (scripts, stored inputs and result JSONs)
 tests/          unit and regression tests
